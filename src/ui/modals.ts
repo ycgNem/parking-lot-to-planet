@@ -1674,6 +1674,12 @@ export class Modals {
         game.applySettings();
       });
 
+      const hints = el("input", { type: "checkbox" });
+      hints.checked = settings.tutorial.show;
+      hints.addEventListener("change", () => {
+        settings.tutorial.show = hints.checked;
+      });
+
       const saveText = el("textarea", { rows: "3", placeholder: "Paste a save here to import it", spellcheck: "false" });
       const status = el("span", { class: "muted" });
       return el(
@@ -1683,6 +1689,21 @@ export class Modals {
         slider("Music", settings.musicVolume, (v) => (settings.musicVolume = v)),
         el("label", { class: "field" }, el("span", { text: "Numbers" }), notation),
         el("label", { class: "field" }, el("span", { text: "Reduced motion" }), motion),
+        el("label", { class: "field" }, el("span", { text: "Tutorial hints" }), hints),
+        el(
+          "div",
+          { class: "row" },
+          el("button", {
+            class: "btn",
+            text: "Start the tutorial over",
+            title: "Shows every hint again, from the first one.",
+            onclick: () => {
+              settings.tutorial = { show: true, done: [] };
+              hints.checked = true;
+              this.close();
+            },
+          }),
+        ),
         el("h3", { text: "Save" }),
         el("p", { class: "muted", text: "The game saves itself every 30 seconds and when you leave." }),
         saveText,

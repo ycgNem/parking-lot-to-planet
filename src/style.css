@@ -80,9 +80,24 @@ h3 {
   /* One column that never grows past the window, however long the top bar's text is. */
   grid-template-columns: minmax(0, 1fr);
   height: 100%;
+  position: relative;
+  z-index: 1;
+  /* Darkens the site's colours behind the panels without hiding them. */
   background:
-    linear-gradient(rgba(27, 28, 34, 0.86), rgba(27, 28, 34, 0.94)),
-    var(--asphalt-700);
+    radial-gradient(ellipse 70% 60% at 50% 38%, rgba(16, 17, 22, 0.2), rgba(16, 17, 22, 0.72) 100%),
+    linear-gradient(rgba(16, 17, 22, 0.25), rgba(16, 17, 22, 0.45));
+}
+
+/* A blurred copy of the site's backdrop, cross-faded from barren to alive like the scene. */
+.ambient {
+  position: fixed;
+  inset: -60px;
+  width: calc(100% + 120px);
+  height: calc(100% + 120px);
+  z-index: 0;
+  pointer-events: none;
+  image-rendering: auto;
+  filter: blur(26px) saturate(1.35) brightness(0.78);
 }
 
 /* ------------------------------------------------------------ helpers */
@@ -298,6 +313,8 @@ h3 {
   display: flex;
   flex-direction: column;
   gap: 10px;
+  align-self: start;
+  max-height: 100%;
   min-height: 0;
   overflow-y: auto;
   scrollbar-width: thin;
@@ -679,11 +696,119 @@ h3 {
 .patch-panel {
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  width: 100%;
-  max-width: 1030px;
-  min-height: 96px;
+  gap: 8px;
+  flex: 0 1 auto;
+  max-width: 100%;
+  min-height: 0;
   overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--asphalt-500) transparent;
+}
+
+.patch-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* One card per patch, along the bottom of the panel. */
+.patch-strip {
+  display: grid;
+  gap: 6px;
+}
+
+.patch-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  column-gap: 6px;
+  row-gap: 2px;
+  align-items: center;
+  padding: 3px 6px 4px;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  background: var(--asphalt-900);
+  border: var(--px) solid var(--asphalt-500);
+  min-width: 0;
+}
+
+.patch-card-empty {
+  width: 24px;
+  height: 24px;
+}
+
+.patch-card b,
+.patch-card-label {
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.patch-card b {
+  font-size: 14px;
+}
+
+.patch-card-label {
+  grid-column: 1 / -1;
+  font-size: 12px;
+  color: var(--asphalt-200);
+}
+
+.patch-card .bar {
+  grid-column: 1 / -1;
+  height: 8px;
+}
+
+.patch-card:hover {
+  border-color: var(--green-500);
+}
+
+.patch-card.selected {
+  border-color: var(--cream);
+  background: var(--asphalt-700);
+}
+
+.patch-card.next .patch-card-label {
+  color: var(--earth-200);
+}
+
+.patch-card.waiting {
+  border-color: var(--yellow);
+}
+
+.patch-card.waiting .patch-card-label {
+  color: var(--yellow);
+}
+
+.patch-detail .habitats.compact .habitat {
+  padding: 4px 8px;
+}
+
+.patch-detail .habitats.compact .habitat span {
+  display: none;
+}
+
+.patch-detail .habitats.compact .habitat .icon {
+  width: 24px;
+  height: 24px;
+}
+
+/* In the patch panel the habitat cards put the name beside the icon and keep the blurb short;
+   the whole blurb is in the tooltip. */
+.patch-detail .habitat .icon {
+  grid-row: auto;
+}
+
+.patch-detail .habitat span {
+  grid-column: 1 / -1;
+  font-size: 12px;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
 }
 
 .habitats {
@@ -1258,6 +1383,12 @@ textarea {
 
 /* ------------------------------------------------------ small screens */
 
+@media (max-width: 1540px) {
+  .layout {
+    grid-template-columns: 280px minmax(0, 1fr) 300px;
+  }
+}
+
 @media (max-width: 1180px) {
   .layout {
     grid-template-columns: 270px minmax(0, 1fr) 290px;
@@ -1273,8 +1404,21 @@ textarea {
     overflow: auto;
   }
 
+  /* One column that scrolls as a page: the scene, then the patch panel, then the two side panels. */
+  #app {
+    height: auto;
+    min-height: 100%;
+  }
+
   .layout {
     grid-template-columns: 1fr;
+  }
+
+  .left,
+  .right {
+    align-self: stretch;
+    max-height: none;
+    overflow: visible;
   }
 
   .center {
@@ -1328,4 +1472,164 @@ textarea {
 .medal .sprite-box {
   width: auto;
   min-width: 52px;
+}
+
+/* ----------------------------------------------------------- tutorial */
+
+/* Above the page, below dialogs and toasts. Only the bubble takes clicks. */
+.coach {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 15;
+}
+
+.coach-ring {
+  position: fixed;
+  border: var(--px) solid var(--yellow);
+  box-shadow:
+    0 0 0 var(--px) rgba(16, 17, 22, 0.65),
+    0 0 18px rgba(232, 197, 71, 0.5);
+  animation: coach-pulse 1.4s ease-in-out infinite;
+}
+
+@keyframes coach-pulse {
+  50% {
+    box-shadow:
+      0 0 0 var(--px) rgba(16, 17, 22, 0.65),
+      0 0 32px rgba(232, 197, 71, 0.9);
+  }
+}
+
+/* A fingertip sweeping back and forth, for "hold and drag". */
+.coach-finger {
+  display: none;
+  position: absolute;
+  top: 50%;
+  width: 20px;
+  height: 20px;
+  margin: -10px 0 0 -10px;
+  border-radius: 50%;
+  background: var(--cream);
+  border: var(--px) solid var(--asphalt-900);
+  box-shadow: 0 0 0 var(--px) rgba(242, 234, 211, 0.35);
+}
+
+.coach-ring.sweeping .coach-finger {
+  display: block;
+  animation: coach-sweep 1.6s ease-in-out infinite;
+}
+
+@keyframes coach-sweep {
+  0%,
+  100% {
+    left: 14%;
+  }
+  50% {
+    left: 86%;
+  }
+}
+
+.coach-bubble {
+  position: fixed;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: max-content;
+  max-width: 300px;
+  padding: 10px 12px;
+  pointer-events: auto;
+  background: var(--cream);
+  color: var(--asphalt-900);
+  border: var(--px) solid var(--asphalt-900);
+  box-shadow:
+    0 0 0 var(--px) var(--yellow),
+    0 8px 24px rgba(0, 0, 0, 0.45);
+}
+
+/* The arrow: a diamond half tucked under the bubble's edge, pointing at the target. */
+.coach-bubble::after {
+  content: "";
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  background: var(--cream);
+  border: var(--px) solid var(--asphalt-900);
+  transform: rotate(45deg);
+}
+
+.coach-bubble:not([class*="side-"])::after {
+  display: none;
+}
+
+.coach-bubble.side-above::after {
+  bottom: -10px;
+  left: calc(var(--arrow-x, 50%) - 10px);
+  border-top: none;
+  border-left: none;
+}
+
+.coach-bubble.side-below::after {
+  top: -10px;
+  left: calc(var(--arrow-x, 50%) - 10px);
+  border-bottom: none;
+  border-right: none;
+}
+
+.coach-bubble.side-left::after {
+  right: -10px;
+  top: calc(var(--arrow-y, 50%) - 10px);
+  border-bottom: none;
+  border-left: none;
+}
+
+.coach-bubble.side-right::after {
+  left: -10px;
+  top: calc(var(--arrow-y, 50%) - 10px);
+  border-top: none;
+  border-right: none;
+}
+
+.coach-text {
+  font-size: 16px;
+  line-height: 1.3;
+}
+
+.coach-foot {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.coach-count {
+  margin-right: auto;
+  font-size: 13px;
+  color: var(--asphalt-500);
+}
+
+.coach-skip {
+  padding: 0;
+  font: inherit;
+  font-size: 13px;
+  color: var(--asphalt-500);
+  text-decoration: underline;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.coach-skip:hover {
+  color: var(--asphalt-900);
+}
+
+.reduced-motion .coach-ring,
+.reduced-motion .coach-finger {
+  animation: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .coach-ring,
+  .coach-finger {
+    animation: none;
+  }
 }

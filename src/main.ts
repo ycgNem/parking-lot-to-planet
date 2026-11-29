@@ -9,11 +9,13 @@ import { BALANCE } from "./data/balance";
 import { SITES } from "./data/content";
 import { loadGame, type SaveStore } from "./save/save";
 import { litChains } from "./sim/foodweb";
+import { Ambient } from "./ui/ambient";
 import { loadAssets } from "./ui/assets";
 import { AudioPlayer } from "./ui/audio";
 import { Game } from "./ui/game";
 import { Modals } from "./ui/modals";
 import { Scene } from "./ui/scene";
+import { Tutorial } from "./ui/tutorial";
 import { View } from "./ui/view";
 
 const AUTOSAVE_SECONDS = 30;
@@ -61,6 +63,13 @@ async function main(): Promise<void> {
   modals = new Modals(document.body, game);
   view = new View(app, game, modals);
   const scene = new Scene(view.canvas, assets);
+  const ambientCanvas = document.createElement("canvas");
+  ambientCanvas.className = "ambient";
+  ambientCanvas.setAttribute("aria-hidden", "true");
+  document.body.prepend(ambientCanvas);
+  const ambient = new Ambient(ambientCanvas, assets);
+  const dialogsForTutorial = modals;
+  const tutorial = new Tutorial(game, view, () => dialogsForTutorial.isOpen);
   game.scene = scene;
 
   // Dev builds expose the controller for play-testing from the console.
@@ -99,6 +108,8 @@ async function main(): Promise<void> {
           dt,
         );
         audio.setLife(scene.lifeLevel);
+        ambient.draw(SITES[game.state.run.siteId].backdrop, scene.lifeLevel);
+        tutorial.update();
         const wildTarget = litChains(game.state.run).length > 0 ? 1 : 0;
         wild += (wildTarget - wild) * Math.min(1, dt * 0.4);
         if (Math.abs(wildTarget - wild) < 0.005) wild = wildTarget;

@@ -72,9 +72,9 @@
       40,
       56
     ],
-    "imageId": "66c67788-756f-50ea-9934-cbd38b88c38a",
-    "attempts": 3,
-    "notes": "Calm layered dark gray fill with small stones, same style as soil_3/4 (attempt 2, a busier cobble texture, is kept in art/attempts). 2px dither strip at the very bottom."
+    "imageId": "9a67f5bc-7831-5250-bfec-4647d663b2bd",
+    "attempts": 7,
+    "notes": "Warm redo (2026-11-29): created with Pro Flash against anchor_40x56 with an 11-colour palette (soil ramp without its darkest step, rust, yellow, cream, four grays). Pale ochre and tan fill in calm horizontal strata with small gray gravel, pale pebbles and rust-orange brick chips; paler and poorer than soil_1-4, and calm enough that mirrored neighbours do not form chevrons. w1 had big outlined brick chunks and a gray band on top, w2 and w4 wavier layers that zigzag when mirrored. The gray original is kept as soil_0__pre_warm. 7 attempts in all: 3 original, 4 warm."
   },
   "soil_1": {
     "status": "done",
@@ -83,9 +83,9 @@
       40,
       56
     ],
-    "imageId": "33d03bea-27b8-5dbc-98a1-8265ec9bb9a6",
-    "attempts": 3,
-    "notes": "Brown topsoil is the top ~13px; layered gray fill below."
+    "imageId": "0c982ca7-d677-5e0f-8b74-6899fb0a7aa1",
+    "attempts": 5,
+    "notes": "Warm redo (2026-11-29): a Pro Flash edit of the warm soil_0 (with source-colour correction) that swaps its top ~10px for a band of medium-brown topsoil, so the fill below is the same pale ochre as soil_0 and the tiers read in order. w2 (no correction) had a blotchier band. Snapped by Lab distance to every palette colour but the greens. The gray original is kept as soil_1__pre_warm."
   },
   "soil_2": {
     "status": "done",
@@ -94,9 +94,9 @@
       40,
       56
     ],
-    "imageId": "0253898b-e8e5-515e-a169-1b3de2456ecd",
-    "attempts": 3,
-    "notes": "Brown loam is the top ~30px; dark gray fill below."
+    "imageId": "4caca06e-5c00-59dd-82ef-542856969957",
+    "attempts": 5,
+    "notes": "Warm redo (2026-11-29): a Pro Flash edit of the warm soil_0 that swaps its top ~22px for layered brown loam, with the same pale ochre fill below. w1 (with source-colour correction) only reached a third of the way down. Snapped by Lab distance to every palette colour but the greens. The gray original is kept as soil_2__pre_warm."
   },
   "soil_3": {
     "status": "done",
@@ -105,9 +105,9 @@
       40,
       56
     ],
-    "imageId": "2cba91b8-fb04-535f-a3c6-ee573a6bec3e",
-    "attempts": 2,
-    "notes": "Calmer, smoother style than soil_0..2 (layered, few stones); thin gravel band in the bottom 4px."
+    "imageId": "4a1b9fb0-8a77-5d3a-be3e-6ea718c7bbc4",
+    "attempts": 3,
+    "notes": "Calmer, smoother style than soil_0..2 (layered, few stones). Warm fix (2026-11-29): one Pro Flash edit swapped the gray gravel band in the bottom 4px for pale ochre fill, matching the fill under soil_0-2. Snapped by Lab distance to every palette colour but the greens. The gray-banded original is kept as soil_3__pre_warm."
   },
   "soil_4": {
     "status": "done",
@@ -149,9 +149,9 @@
       256,
       144
     ],
-    "imageId": "4d052d23-f4d7-51df-af89-37f5ed746069",
-    "attempts": 5,
-    "notes": "Generated at 256x176 and cropped so the ground line (first earth row) is y=88. Earth below is flat #4a3222. imageId is the uncropped 256x176 source. [cropped from row 38 of a 256x? source, bottom 6 rows repeat the plain earth band]"
+    "imageId": "e1fca97e-9888-57e7-9b01-b6f24ec3ab16",
+    "attempts": 14,
+    "notes": "Warm redo (2026-11-29) after a player found the gray first screen dead. Three Pro Flash edits of the shipped gray backdrop (kept as bg_parking_lot_barren__pre_warm), each keeping the composition: w3 (c22ab873) recoloured it to a blue sky, cream clouds, warm tan wall and rusty fence and lamp; w6 (c9a6f2b5) brightened the wall to sun-bleached cream and added four big graffiti shapes, rust streaks and a small yellow sign on the fence; w8 (this) aged the graffiti into faded, peeling paint. Pixen edits (w1, w4, w5, w7) moved the ground line or painted letters and were rejected. w9 (d575b168), a palette-locked clean-up pass for the fence mesh and wall speckle, bleached the wall almost white and turned two graffiti pieces letter-like, so w8 stays. Lines up with parking_lot_alive at a 50% blend (art/preview/warm_eval_bg_parking_lot_barren__w8.png). 14 attempts in all: 5 original, 9 warm. [palette-snapped by Lab distance to every colour but the greens, rows 88-143 (plain earth band) copied from bg_parking_lot_barren__pre_warm.png]"
   },
   "pavement_cracked": {
     "status": "done",
@@ -655,9 +655,9 @@
       256,
       144
     ],
-    "imageId": "36bcc86b-c926-5071-94ca-28d8e05819d6",
-    "attempts": 4,
-    "notes": "Generated at 256x176 and cropped so the ground line (first earth row) is y=88. Low bank (railing top y=38), skyline above. Earth below is flat #4a3222. imageId is the uncropped source. [cropped from row 34 of a 256x? source, bottom 2 rows repeat the plain earth band]"
+    "imageId": "8f5a326c-8036-5af0-85e1-25aa583f1bac",
+    "attempts": 7,
+    "notes": "Warm redo (2026-11-29): a Pro Flash edit of the shipped gray backdrop (kept as bg_canal_barren__pre_warm), same composition: blue sky with cream clouds, pale cream skyline, sun-bleached cream coping under a rusty railing, warm tan bank with soft shading, rust-ringed pipe with a rust streak (w1, 018f2a6f). w1 had two small gray-blue scribbles that could read as letters; a Pro Flash inpaint of those two areas only (this, w3) painted them over with plain concrete, leaving a few gray pixels on the right panel. w2 (86fe576d), an edit adding big graffiti blobs and jagged cream highlights, was messier and rejected. Lines up with canal_alive at a 50% blend (art/preview/warm_eval_bg_canal_barren__w3.png). 7 attempts in all: 4 original, 3 warm. [palette-snapped by Lab distance to every colour but the greens, rows 88-143 (plain earth band) copied from bg_canal_barren__pre_warm.png]"
   },
   "ui_button": {
     "status": "done",
@@ -790,9 +790,9 @@
       256,
       144
     ],
-    "imageId": "eb645357-a8fd-51bb-89cd-eb595b1ab1b3",
-    "attempts": 2,
-    "notes": "Generated at 256x176 (attempt 1), then one edit pass to turn the plank-like wall into brick (attempt 2); cropped so the top row of the concrete roof slab is y=88. Slab band is rows 88-99, brick below. imageId is the uncropped 256x176 edit. [cropped from row 14 of a 256x? source, palette-snapped]"
+    "imageId": "6952aafe-ad7d-5bf1-9e34-7d3e24222d35",
+    "attempts": 3,
+    "notes": "Warm redo (2026-11-29): one Pro Flash edit of the shipped gray backdrop (kept as bg_rooftop_barren__pre_warm), same composition: blue sky with cream clouds, pale cream and gray tower blocks with a few lit windows, rust-orange water tank, rusty vents, warm brick parapet. The gray concrete slab and brick below the ground line are the shipped rows unchanged, so the sides of the roof still match the roof ground sprites and the alive backdrop. Lines up with rooftop_alive at a 50% blend (art/preview/warm_eval_bg_rooftop_barren__w1.png). 3 attempts in all: 2 original, 1 warm. [palette-snapped by Lab distance to every colour but the greens, rows 88-143 (plain earth band) copied from bg_rooftop_barren__pre_warm.png]"
   },
   "bg_brownfield_barren": {
     "status": "done",
@@ -803,7 +803,7 @@
     ],
     "imageId": "2abe89ec-5798-5a66-acd8-96c85128e0a6",
     "attempts": 2,
-    "notes": "Generated at 256x176 (attempt 1 had green weeds), then one edit pass to remove all green (attempt 2); cropped so the first earth row is y=88. Earth below is flat #2a1d16. imageId is the uncropped 256x176 edit. [cropped from row 27 of a 256x? source, palette-snapped]"
+    "notes": "Generated at 256x176 (attempt 1 had green weeds), then one edit pass to remove all green (attempt 2); cropped so the first earth row is y=88. Earth below is flat #2a1d16. imageId is the uncropped 256x176 edit. [cropped from row 27 of a 256x? source, palette-snapped] Reviewed in the warm pass of 2026-11-29 and left as it is: it already reads brown, rust and cream rather than gray, and its hazy sky suits the poisoned site."
   },
   "bg_rail_yard_barren": {
     "status": "done",
@@ -812,9 +812,9 @@
       256,
       144
     ],
-    "imageId": "1fb7be86-b96f-5cae-bdfd-3888840972d2",
-    "attempts": 2,
-    "notes": "Generated at 256x176 (attempt 1 had green weeds and mottled earth), then one edit pass to remove all green and flatten the earth (attempt 2); cropped so the first earth row is y=88 (row 88 is a two-brown topsoil edge, flat #4a3222 from row 89). imageId is the uncropped 256x176 edit. [cropped from row 29 of a 256x? source, palette-snapped]"
+    "imageId": "a670dfb5-7fd9-5a61-8668-abd2c2aacd35",
+    "attempts": 3,
+    "notes": "Warm redo (2026-11-29): one Pro Flash edit of the shipped gray backdrop (kept as bg_rail_yard_barren__pre_warm), same composition: blue sky with cream clouds, pale cream distant city, brown and rust-orange wagons, sand engine shed with a rusty roof, rusty gantry and warm wooden poles. Lines up with rail_yard_alive at a 50% blend (art/preview/warm_eval_bg_rail_yard_barren__w1.png). The space inside the signal gantry came out as a flat cream block, which reads as a far building or cloud. 3 attempts in all: 2 original, 1 warm. [palette-snapped by Lab distance to every colour but the greens, rows 88-143 (plain earth band) copied from bg_rail_yard_barren__pre_warm.png]"
   },
   "bg_rooftop_alive": {
     "status": "done",

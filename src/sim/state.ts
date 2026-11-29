@@ -30,7 +30,7 @@ import {
 } from "../data/types";
 import { resolve, type Resolved } from "./modifiers";
 
-export const SAVE_VERSION = 3;
+export const SAVE_VERSION = 4;
 
 export interface Patch {
   open: boolean;
@@ -203,6 +203,13 @@ export interface Settings {
   musicVolume: number;
   notation: Notation;
   reducedMotion: boolean;
+  /** The first-run hints: whether they show, and the ids of the ones already done or dismissed. */
+  tutorial: TutorialSettings;
+}
+
+export interface TutorialSettings {
+  show: boolean;
+  done: string[];
 }
 
 export interface GameState {
@@ -405,6 +412,12 @@ export function createGame(seed: number, now: number): GameState {
     parked: null,
     rng,
     lastTick: now,
-    settings: { sfxVolume: 0.6, musicVolume: 0.4, notation: "short", reducedMotion: false },
+    settings: {
+      sfxVolume: 0.6,
+      musicVolume: 0.4,
+      notation: "short",
+      reducedMotion: false,
+      tutorial: { show: true, done: [] },
+    },
   };
 }

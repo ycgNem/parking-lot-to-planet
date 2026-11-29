@@ -135,6 +135,25 @@ describe("save", () => {
     expect(serialize(deserialize(serialize(state), 0))).toBe(serialize(state));
   });
 
+  it("turns the tutorial on for a version 3 save still on its first site, and off for one past it", () => {
+    const fresh = JSON.parse(serialize(played())) as { version: number; meta: Record<string, unknown>; settings: Record<string, unknown> };
+    fresh.version = 3;
+    delete fresh.settings.tutorial;
+    fresh.meta.handovers = 0;
+    expect(deserialize(JSON.stringify(fresh), 0).settings.tutorial).toEqual({ show: true, done: [] });
+    fresh.meta.handovers = 4;
+    expect(deserialize(JSON.stringify(fresh), 0).settings.tutorial).toEqual({ show: false, done: [] });
+  });
+
+  it("keeps the tutorial's progress, and repairs it", () => {
+    const state = played();
+    state.settings.tutorial = { show: false, done: ["sweep", "meadow"] };
+    expect(deserialize(serialize(state), 0).settings.tutorial).toEqual({ show: false, done: ["sweep", "meadow"] });
+    const raw = JSON.parse(serialize(state)) as { settings: Record<string, unknown> };
+    raw.settings.tutorial = { show: "yes", done: ["sweep", "sweep", 4, "<script>", null] };
+    expect(deserialize(JSON.stringify(raw), 0).settings.tutorial).toEqual({ show: true, done: ["sweep"] });
+  });
+
   it("has a migration for every earlier version, and refuses a version without one", () => {
     for (let version = 1; version < SAVE_VERSION; version++) expect(MIGRATIONS[version], String(version)).toBeTypeOf("function");
     expect(() => deserialize(JSON.stringify({ version: 0 }), 0)).toThrow(/migration/);

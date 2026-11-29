@@ -31,9 +31,13 @@ One persistent layout. Changing sites swaps the central scene; nothing else move
 | Area | Content |
 |---|---|
 | **Top bar** | Site name and rule, run time, Seeds, and buttons for Handover, Seed Bank, Ledger, Food Web (once Wildlife is owned), Achievements, Breakdown and Settings (each opens a dialog). |
-| **Center** | The site, drawn as a **side cutaway** at 256×144, integer-scaled: sky and backdrop above, the site's patches along the ground line (four, six or eight), soil and roots below. Under it, the **selected patch**: habitat picker, soil level, maturity, Tend. |
+| **Center** | The site, drawn as a **side cutaway** at 256×144, as large as the window allows: a whole-number scale where that fills the room, otherwise quarter steps. Sky and backdrop above, the site's patches along the ground line (four, six or eight), soil and roots below. Under it, the **selected patch** (habitat picker, soil level, maturity, Tend) and a **card for every patch** with its habitat, soil and progress; a click selects it. |
 | **Left** | Biomass (large), Nutrients, Water bar, per-second rates, the **bottleneck line**, active buffs and cultivars, and the five Ecosystem Functions with progress on every requirement. |
 | **Right** | Organism shop: ×1, ×10 or Max. |
+
+Behind the panels the page shows a soft, blurred copy of the site's backdrop, cross-faded from barren to alive with the scene, so the whole screen greens up as the site recovers. Motes of dust and seed fluff drift through the scene's light, joined by pollen once it lives.
+
+**First run.** A short tutorial points at one thing at a time: sweep the rubble, make the patch a Meadow, plant Pioneer Grass, watch Biomass grow, and the goal (the four Functions). Two tips wait for their moment: the first Arrival, and the first Handover. Each step ends when the player does it, so nobody reads ahead; there is a Skip button, and Settings can turn the hints off or start them over. A save from before the tutorial existed gets it only if it has not handed a site over yet.
 
 The side cutaway is deliberate: roots, fungi, worms and canopy are the mechanics, so the view has to show below and above the ground. The scene always shows what you own: a patch only looks as grown as what is planted in it.
 

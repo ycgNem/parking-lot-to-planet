@@ -28,8 +28,14 @@ import { maturityFactor } from "../sim/rates";
 import { bannedHabitats, organismGrows, organismUnlocked, type Patch } from "../sim/state";
 import { requirementProgress } from "../sim/step";
 import { el, icon, setAttr, setClass, setHidden, setText } from "./dom";
+
+/** Room kept under the scene for the patch panel: the habitat picker and the patch strip. */
+const PATCH_PANEL_ROOM = 262;
+
+/** Things on the page the tutorial can point at. */
+export type Anchor = "biomass" | "functions" | "handover" | "strip" | `shop:${OrganismId}` | `habitat:${HabitatId}`;
 import type { BuyAmount, Game, Tone } from "./game";
-import { patchAt, SCENE_H, SCENE_W } from "./layout";
+import { patchAt, SCENE_H, SCENE_W, type Rect } from "./layout";
 import type { Modals } from "./modals";
 import { bottleneckAdvice, groundName, organismEffect, plantsMissing, requirementLines } from "./text";
 
@@ -90,10 +96,18 @@ export class View {
   private readonly teaser = el("div", { class: "shop-teaser muted" });
   private readonly amountButtons = new Map<BuyAmount, HTMLButtonElement>();
 
-  // Patch panel
+  // Patch panel: the selected patch above, a card for every patch below.
   private readonly patchPanel = el("section", { class: "panel patch-panel" });
+  private readonly patchDetail = el("div", { class: "patch-detail" });
+  private readonly patchStrip = el("div", { class: "patch-strip" });
   private patchSignature = "";
   private patchLive: (() => void) | null = null;
+  private stripSignature = "";
+  private stripLive: (() => void) | null = null;
+
+  private readonly layoutEl: HTMLElement;
+  private readonly heroEl: HTMLElement;
+  private readonly functionsHead = el("h3", { text: "Ecosystem Functions" });
 
   private chipSignature = "";
   private sweepFloat = { at: 0 };
@@ -186,20 +200,27 @@ export class View {
       ),
     );
 
-    root.replaceChildren(
-      top,
-      el(
-        "main",
-        { class: "layout" },
-        this.buildLeft(),
-        el("div", { class: "center" }, this.sceneWrap, this.patchPanel),
-        this.buildRight(),
-      ),
-      this.toasts,
+    this.heroEl = el(
+      "div",
+      { class: "hero", title: "Everything alive on the site. Plants make it; you spend it on more plants." },
+      el("div", { class: "hero-label" }, icon("icons/res_biomass.png", 32), el("span", { text: "Biomass" })),
+      this.biomass,
+      this.biomassRate,
     );
+    this.patchPanel.append(this.patchDetail, this.patchStrip);
+    this.layoutEl = el(
+      "main",
+      { class: "layout" },
+      this.buildLeft(),
+      el("div", { class: "center" }, this.sceneWrap, this.patchPanel),
+      this.buildRight(),
+    );
+    root.replaceChildren(top, this.layoutEl, this.toasts);
 
     this.bindScene();
     window.addEventListener("resize", () => this.fitScene());
+    // The top bar wraps onto a second line late in the game, which changes the room left for the scene.
+    if (typeof ResizeObserver !== "undefined") new ResizeObserver(() => this.fitScene()).observe(this.layoutEl);
     this.fitScene();
   }
 
@@ -229,13 +250,7 @@ export class View {
     return el(
       "aside",
       { class: "panel left" },
-      el(
-        "div",
-        { class: "hero", title: "Everything alive on the site. Plants make it; you spend it on more plants." },
-        el("div", { class: "hero-label" }, icon("icons/res_biomass.png", 32), el("span", { text: "Biomass" })),
-        this.biomass,
-        this.biomassRate,
-      ),
+      this.heroEl,
       el(
         "div",
         {
@@ -263,7 +278,7 @@ export class View {
       el("div", { class: "resource-foot" }, this.waterRate),
       this.adviceBox,
       this.chips,
-      el("h3", { text: "Ecosystem Functions" }),
+      this.functionsHead,
       functions,
     );
   }
@@ -311,13 +326,45 @@ export class View {
 
   // ---------------------------------------------------------------- scene
 
+  /**
+   * Sizes the scene to the room the layout leaves, keeping enough under it for the patch panel. A
+   * whole-number scale keeps every pixel the same size, so it is used unless it would leave a lot of
+   * the room empty; then the scale goes up in quarter steps instead.
+   */
   private fitScene(): void {
     const center = this.sceneWrap.parentElement;
-    const width = center ? center.clientWidth : window.innerWidth;
-    const height = window.innerHeight * 0.6;
-    this.scale = Math.max(2, Math.min(Math.floor(width / SCENE_W), Math.floor(height / SCENE_H)));
+    if (!center) return;
+    const frame = 6;
+    const style = getComputedStyle(this.layoutEl);
+    const padding = parseFloat(style.paddingTop) + parseFloat(style.paddingBottom);
+    const width = center.clientWidth - frame;
+    // Measured from the window, not the layout: on a narrow screen the layout grows with its content.
+    const top = this.layoutEl.getBoundingClientRect().top + window.scrollY;
+    const height = window.innerHeight - top - padding - PATCH_PANEL_ROOM - frame;
+    const fit = Math.min(width / SCENE_W, height / SCENE_H);
+    const whole = Math.floor(fit);
+    const scale = whole >= 2 && whole / fit >= 0.88 ? whole : Math.floor(fit * 4) / 4;
+    this.scale = Math.max(2, scale);
     this.sceneWrap.style.width = `${SCENE_W * this.scale}px`;
     this.sceneWrap.style.height = `${SCENE_H * this.scale}px`;
+    this.patchPanel.style.width = `${SCENE_W * this.scale + frame}px`;
+  }
+
+  /** Where a rectangle of the scene (in scene pixels) is on the page. */
+  sceneBox(rect: Rect): DOMRect {
+    const box = this.canvas.getBoundingClientRect();
+    const k = box.width / SCENE_W;
+    return new DOMRect(box.left + rect.x * k, box.top + rect.y * k, rect.w * k, rect.h * k);
+  }
+
+  /** An element the tutorial can point at, or null when it is not on the page right now. */
+  anchor(name: Anchor): HTMLElement | null {
+    if (name === "biomass") return this.heroEl;
+    if (name === "functions") return this.functionsHead;
+    if (name === "handover") return this.handoverButton.hidden ? null : this.handoverButton;
+    if (name === "strip") return this.patchStrip;
+    if (name.startsWith("shop:")) return this.shopRows.get(name.slice(5) as OrganismId)?.row ?? null;
+    return this.patchDetail.querySelector<HTMLElement>(`[data-habitat="${name.slice(8)}"]`);
   }
 
   private toScene(event: PointerEvent): { x: number; y: number } {
@@ -595,6 +642,65 @@ export class View {
       this.patchLive = this.buildPatchPanel();
     }
     this.patchLive?.();
+    const strip = `${run.siteId}:${index}:${run.patches.map((p) => (p.open ? (p.habitat ?? "o") : "c")).join(",")}`;
+    if (strip !== this.stripSignature) {
+      this.stripSignature = strip;
+      this.stripLive = this.buildPatchStrip();
+    }
+    this.stripLive?.();
+  }
+
+  /** A card for every patch on the site: what it is, how far along, and a click to select it. */
+  private buildPatchStrip(): () => void {
+    const game = this.game;
+    const run = game.state.run;
+    const next = run.patches.findIndex((p) => !p.open);
+    const lives: (() => void)[] = [];
+    const cards = run.patches.map((patch, index) => {
+      const label = el("span", { class: "patch-card-label" });
+      const fill = el("div", { class: `bar-fill ${patch.open ? "growth" : "rubble"}` });
+      const habitat = patch.habitat;
+      const pic = !patch.open
+        ? icon("ground/rubble_a.png", 24)
+        : habitat
+          ? icon(`icons/hab_${habitat}.png`, 24)
+          : el("span", { class: "layout-empty patch-card-empty" });
+      const name = patch.open && habitat ? HABITATS[habitat].name : `Patch ${index + 1}`;
+      const card = el(
+        "button",
+        {
+          class: `patch-card${game.selected === index ? " selected" : ""}${index === next ? " next" : ""}${patch.open && !habitat ? " waiting" : ""}`,
+          title: `Patch ${index + 1}`,
+          onclick: () => {
+            game.selected = index;
+            this.updatePatchPanel();
+          },
+        },
+        pic,
+        el("b", { text: name }),
+        label,
+        el("div", { class: "bar" }, fill),
+      );
+      lives.push(() => {
+        if (!patch.open) {
+          const done = patch.rubbleMax > 0 ? 1 - patch.rubble / patch.rubbleMax : 1;
+          fill.style.width = `${(done * 100).toFixed(1)}%`;
+          setText(label, index === next ? `${formatPercent(done)} swept` : "Under rubble");
+        } else if (!habitat) {
+          fill.style.width = "0%";
+          setText(label, "Choose a habitat");
+        } else {
+          fill.style.width = `${(patch.maturity * 100).toFixed(1)}%`;
+          setText(label, `Soil ${patch.soil} · ${patch.maturity >= 1 ? "mature" : `${formatPercent(patch.maturity)} grown`}`);
+        }
+      });
+      return card;
+    });
+    this.patchStrip.style.gridTemplateColumns = `repeat(${run.patches.length}, minmax(0, 1fr))`;
+    this.patchStrip.replaceChildren(...cards);
+    return () => {
+      for (const live of lives) live();
+    };
   }
 
   /** Rebuilds the patch panel for the current selection and returns a function that updates its numbers. */
@@ -602,16 +708,17 @@ export class View {
     const game = this.game;
     const run = game.state.run;
     const index = game.selected;
-    const panel = this.patchPanel;
+    const panel = this.patchDetail;
     const patch = index === null ? undefined : run.patches[index];
 
     if (index === null || !patch) {
       panel.replaceChildren(
+        el("h3", { text: `${SITES[run.siteId].name}: ${run.patches.length} patches` }),
         el("p", {
           class: "muted",
           text: run.patches.every((patch) => patch.open)
-            ? "Click a patch in the scene to select it."
-            : "Click a patch in the scene to select it. Hold and drag across the ground to sweep.",
+            ? "Click a patch here or in the scene to look after it."
+            : "Hold and drag across the ground to sweep the rubble away. Click a patch here or in the scene to look after it.",
         }),
       );
       return null;
@@ -643,7 +750,8 @@ export class View {
       };
     }
 
-    const picker = el("div", { class: "habitats" });
+    // Once a patch has a habitat, changing it is rare: the picker shrinks to a row of names.
+    const picker = el("div", { class: patch.habitat ? "habitats compact" : "habitats" });
     // A habitat no site of this region can grow is not offered at all; one this site alone lacks says so.
     for (const id of regionHabitats(SITES[run.siteId].region)) {
       const def = HABITATS[id];
@@ -654,6 +762,7 @@ export class View {
           "button",
           {
             class: `habitat ${current ? "current" : ""}`,
+            "data-habitat": id,
             title: def.blurb,
             disabled: !current && state !== "ok",
             onclick: () => void this.chooseHabitat(index, id),
@@ -670,7 +779,11 @@ export class View {
     if (!patch.habitat) {
       panel.replaceChildren(
         el("h3", { text: `Patch ${index + 1}: cleared ground` }),
-        el("p", { class: "muted", text: "Choose what this patch becomes. You can change it later, but its soil and growth start over." }),
+        el("p", {
+          class: "muted",
+          text: "Choose what it becomes. You can change it later.",
+          title: "Changing a patch later starts its soil and growth over.",
+        }),
         ...(poison ? [poison.node] : []),
         picker,
       );

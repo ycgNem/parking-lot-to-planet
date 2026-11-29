@@ -33,6 +33,7 @@ import {
   type RunRecord,
   type RunState,
   type Settings,
+  type TutorialSettings,
 } from "../sim/state";
 
 export const SAVE_KEY = "parking-lot-to-planet/save";
@@ -48,7 +49,7 @@ export interface SaveStore {
 type Json = Record<string, unknown>;
 
 /** Steps that upgrade a raw save from version N to N + 1. Add one whenever the saved shape changes. */
-export const MIGRATIONS: Record<number, (raw: Json) => Json> = { 1: migrateV1, 2: migrateV2 };
+export const MIGRATIONS: Record<number, (raw: Json) => Json> = { 1: migrateV1, 2: migrateV2, 3: migrateV3 };
 
 /** Version 1 (the first slice) had no contamination, animals, cultivar redraws or achievements. */
 function migrateV1(raw: Json): Json {
@@ -75,6 +76,18 @@ function migrateV2(raw: Json): Json {
   const handovers = typeof meta.handovers === "number" ? meta.handovers : ledger.length;
   meta.regionHandovers = { urban: handovers };
   return { ...raw, version: 3, meta };
+}
+
+/**
+ * Version 4 added the first-run tutorial. A player who has already handed a site over knows the
+ * basics, so it starts switched off for them and on for anyone still on their first site.
+ */
+function migrateV3(raw: Json): Json {
+  const meta = isObject(raw.meta) ? raw.meta : {};
+  const handovers = typeof meta.handovers === "number" ? meta.handovers : 0;
+  const settings: Json = isObject(raw.settings) ? { ...raw.settings } : {};
+  settings.tutorial = { show: handovers === 0, done: [] };
+  return { ...raw, version: 4, settings };
 }
 
 /** Turns a state into a JSON string. Decimals are stored as tagged strings so they can be revived. */
@@ -359,6 +372,14 @@ function reviveRun(saved: unknown): RunState {
   };
 }
 
+function reviveTutorial(saved: unknown, fresh: TutorialSettings): TutorialSettings {
+  const raw = isObject(saved) ? saved : {};
+  const done = Array.isArray(raw.done)
+    ? raw.done.filter((id): id is string => typeof id === "string" && /^[a-zA-Z]{1,24}$/.test(id)).slice(0, 32)
+    : [];
+  return { show: typeof raw.show === "boolean" ? raw.show : fresh.show, done: [...new Set(done)] };
+}
+
 function reviveSettings(saved: unknown, fresh: Settings): Settings {
   const raw = isObject(saved) ? saved : {};
   return {
@@ -366,6 +387,7 @@ function reviveSettings(saved: unknown, fresh: Settings): Settings {
     musicVolume: Math.min(1, num(raw.musicVolume, fresh.musicVolume, 0)),
     notation: raw.notation === "scientific" ? "scientific" : "short",
     reducedMotion: typeof raw.reducedMotion === "boolean" ? raw.reducedMotion : fresh.reducedMotion,
+    tutorial: reviveTutorial(raw.tutorial, fresh.tutorial),
   };
 }
 

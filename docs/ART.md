@@ -15,7 +15,7 @@ Cozy, readable, a little melancholy at the start and lush by the end. Closer to 
 - **Three-step shading** per material. Light from the top left.
 - **No anti-aliasing, no gradients.** Dithering only inside soil.
 - **Medium detail.** A sprite must read at 1× scale.
-- The world starts in asphalt grays and ends in greens. **Saturation is progress**: barren assets use the gray and brown ramps almost exclusively.
+- The world starts barren and ends green. **Green is progress**: barren assets have no green in them at all, but they are sunny, not gray. A barren site has a blue sky, cream and ochre walls, old paint and rust, and pale ochre fill underground; gray is kept for asphalt, concrete and gravel. A first screen of gray on gray reads as dead rather than as waiting (a player said so), so the colour comes from the sky, the city and the ground, and the green arrives with the player's plants.
 
 ---
 
@@ -115,6 +115,7 @@ Statuses: `todo` → `done` (reviewed in the scene) or `weak` (shipped, worth an
 - M1 cost 627 generations for 74 assets, including the anchor candidates and every retry: about 8.5 per asset.
 - M2 cost 676 generations for 58 assets, about 11.7 per asset. Animals are the expensive kind: a 16×16 creature that reads at 1× took two or three attempts on average. 3,010 subscription generations were left afterwards.
 - M3's Dry Country batch cost 557 generations for 51 assets (49 images, 2 music tracks), about 10.9 per asset. Ground pieces (145 for 15) and backdrops (144 for 10) were the expensive kinds: a ground edit often lands a row low or drops a layer, and every backdrop pass is 9 generations. Tiny animals took up to five attempts; passing only the wanted ramps as the palette fixed colour drift that prompts could not. Site badges keep their frame only when edited on a white background. 2,453 subscription generations were left afterwards.
+- The warm redo of four Urban barren backdrops (Parking Lot, Canal, Rooftop, Rail Yard) and `soil_0`, after a player found the gray first screen dead, cost 114 generations: nine 9-generation Pro Flash edits of the gray backdrops themselves (so each still lines up with its alive version) plus one 9-generation inpaint, four 5-generation `soil_0` attempts, and four 1-generation Pixen edits, all rejected because Pixen moves the ground line or paints letters. Snap these backdrops by Lab distance to the palette without the greens (`artkit.py --snapwarm`): the plain RGB snap turns cream clouds yellow-green and blue sky gray. Copy the shipped rows from y=88 down back in (`--earthfrom=`) so the ground stays exactly what the alive backdrop expects. Then `soil_1` and `soil_2`, still gray underneath, made the tiers read backwards, so they were redone as 5-generation Pro Flash edits of the warm `soil_0` (two each), and one more edit swapped `soil_3`'s gray gravel band for ochre fill: 25 generations, 139 for the whole redo. Editing the tier below keeps the fill identical from tier to tier. 2,314 subscription generations were left afterwards.
 
 ---
 
@@ -154,4 +155,5 @@ An asset is `done` only when all of these hold:
 - [ ] Outline and light direction match the anchor.
 - [ ] Stages of the same object line up at the base and do not jump.
 - [ ] Music loop points are recorded and the seam is clean.
-- [ ] Barren assets are gray; living assets are green.
+- [ ] Barren assets have no green but are not gray all over (§1); living assets are green.
+- [ ] Tiers of one thing read in order: soil darkens and deepens from `soil_0` to `soil_4`, never going grayer on the way.

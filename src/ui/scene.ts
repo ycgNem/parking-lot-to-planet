@@ -187,6 +187,7 @@ export class Scene {
 
     ctx.clearRect(0, 0, SCENE_W, SCENE_H);
     this.drawBackdrop(state, dt);
+    if (!still) this.drawMotes(time);
 
     const meadows = this.patchesOf(run.patches, "meadow");
     const wetlands = this.patchesOf(run.patches, "wetland");
@@ -560,6 +561,35 @@ export class Scene {
       const y = (i * 53 + time * 260) % GROUND_Y;
       ctx.fillRect(Math.round(x), Math.round(y), 1, 3);
     }
+  }
+
+  /**
+   * Motes drifting slowly through the light above the ground: dust and seed fluff over barren ground,
+   * with pollen joining them as the site comes alive. Each one's path comes from its index and the
+   * time, so nothing is stored.
+   */
+  private drawMotes(time: number): void {
+    const { ctx } = this;
+    const life = this.life;
+    const count = 16 + Math.round(life * 18);
+    for (let i = 0; i < count; i++) {
+      const phase = i * 7.31;
+      const speed = 2 + ((i * 13) % 7);
+      const x = Math.round(((i * 53 + time * speed) % (SCENE_W + 20)) - 10);
+      const y = Math.round(6 + ((i * 37) % (GROUND_Y - 20)) + Math.sin(time * 0.6 + phase) * 4);
+      const twinkle = Math.sin(time * 1.2 + phase * 2);
+      if (twinkle < -0.4) continue;
+      ctx.globalAlpha = 0.3 + 0.5 * Math.max(0, twinkle);
+      ctx.fillStyle = life > 0.3 && i % 3 === 0 ? LEAF[2] ?? CREAM : i % 4 === 1 ? YELLOW : CREAM;
+      if (i % 5 === 0) {
+        // Seed fluff: a little cross.
+        ctx.fillRect(x - 1, y, 3, 1);
+        ctx.fillRect(x, y - 1, 1, 3);
+      } else {
+        ctx.fillRect(x, y, 1, 1);
+      }
+    }
+    ctx.globalAlpha = 1;
   }
 
   private drawParticles(dt: number): void {

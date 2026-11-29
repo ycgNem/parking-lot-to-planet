@@ -6,6 +6,8 @@ contact sheets, pure translation, palette snap, copy into place, record.
   python -I art/tools/artkit.py sheet <name> <scale> <file>...   contact sheet -> art/preview/<name>.png
   python -I art/tools/artkit.py accept <id> <n> <status> <imageId> <attempts> <notes> [--bottom] [--snap] [--file=<override>]
         more accept flags: --snapbarren (snap to the palette without greens, blues and magenta, for barren art),
+        --snapwarm (Lab-distance snap to the palette without the greens, for the sunny barren backdrops),
+        --earthfrom=<file> (backdrop: copy rows 88 down from that file, after snapping),
         --srcbottom=<row> (leave out source rows from <row> down), --maskfrom=<file> (copy a sibling's transparent area),
         --croptop=<row>, --keepbottom=<h>, --canvas=<WxH>, --trim, --dx=<px>
 """
@@ -132,6 +134,44 @@ def snap(im, pal=None):
 
 BARREN_PAL = [c for c, h in zip(PAL, MAN["palette"]) if h not in (
     "#16301f", "#23512c", "#3a7a3a", "#62a544", "#9ccf5a", "#d3e88a", "#1d3550", "#2f6690", "#57a3c4", "#a6dbe6", "#c9457a")]
+# warm barren art (sunny but lifeless): every colour except the six greens, so nothing snaps green
+WARM_PAL = [c for c, h in zip(PAL, MAN["palette"]) if h not in (
+    "#16301f", "#23512c", "#3a7a3a", "#62a544", "#9ccf5a", "#d3e88a")]
+
+
+def _lab(c):
+    def lin(u):
+        u /= 255
+        return ((u + 0.055) / 1.055) ** 2.4 if u > 0.04045 else u / 12.92
+    r, g, b = (lin(v) for v in c)
+    x = (0.4124 * r + 0.3576 * g + 0.1805 * b) / 0.95047
+    y = 0.2126 * r + 0.7152 * g + 0.0722 * b
+    z = (0.0193 * r + 0.1192 * g + 0.9505 * b) / 1.08883
+
+    def f(t):
+        return t ** (1 / 3) if t > 0.008856 else 7.787 * t + 16 / 116
+    fx, fy, fz = f(x), f(y), f(z)
+    return (116 * fy - 16, 500 * (fx - fy), 200 * (fy - fz))
+
+
+def snap_lab(im, pal):
+    """Nearest palette colour by CIELAB distance: unlike plain RGB distance it keeps pale cream
+    clouds cream instead of pale yellow-green, and dusty blues blue instead of gray."""
+    labs = [(c, _lab(c)) for c in pal]
+    px = im.load()
+    cache = {}
+    for yy in range(im.height):
+        for xx in range(im.width):
+            r, g, b, a = px[xx, yy]
+            if a < 128:
+                px[xx, yy] = (0, 0, 0, 0)
+                continue
+            k = (r, g, b)
+            if k not in cache:
+                lk = _lab(k)
+                cache[k] = min(labs, key=lambda cl: sum((p - q) ** 2 for p, q in zip(cl[1], lk)))[0]
+            px[xx, yy] = cache[k] + (255,)
+    return im
 
 
 def accept(aid, n, status, image_id, attempts, notes, flags):
@@ -213,6 +253,17 @@ def accept(aid, n, status, image_id, attempts, notes, flags):
     if "--snapbarren" in flags:
         im = snap(im, BARREN_PAL)
         extra.append("palette-snapped to the gray, soil, yellow, rust and cream colours only")
+    if "--snapwarm" in flags:
+        im = snap_lab(im, WARM_PAL)
+        extra.append("palette-snapped by Lab distance to every colour but the greens")
+    for fl in flags:
+        if fl.startswith("--earthfrom="):
+            # backdrop: rows from the ground line (y=88) down are copied from the named file (the
+            # shipped barren backdrop), so the plain earth band stays exactly what the alive one expects
+            src_e = Image.open(os.path.join(ROOT, fl.split("=", 1)[1])).convert("RGBA")
+            assert src_e.size == im.size
+            im.paste(src_e.crop((0, 88, im.width, im.height)), (0, 88))
+            extra.append("rows 88-" + str(im.height - 1) + " (plain earth band) copied from " + os.path.basename(fl.split("=", 1)[1]))
     if "--bottom" in flags:
         bbox = im.getchannel("A").getbbox()
         dy = im.height - bbox[3]
