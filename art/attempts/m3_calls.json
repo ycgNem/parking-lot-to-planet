@@ -1,0 +1,1908 @@
+{
+ "0671488d-e5cb-5173-b5ba-9aaf031a82a0": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:92b54b0c-97ec-4f13-9c85-2370a91e9326",
+   "description": "replace the asphalt slab with a hard packed crust of gray quarry gravel seen from the side, in exactly the same position and size: no yellow line, a flat 1 pixel light gray top edge, below it tightly packed small rounded pebbles and gravel stones in light, mid and dark gray with a few tan stones, darker gray bottom rows. Keep the perfectly straight flat top edge, full width, same height, transparent above",
+   "no_background": true
+  }
+ },
+ "8dad8038-19fc-5713-af31-c9170e6f5827": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. a full-grown stand of dry-country desert scrub growing from the bottom edge of the canvas and filling most of the canvas height: one gnarled mesquite tree with a twisted dark brown trunk and a small feathery green canopy, pale silver-green sagebrush clumps and one round green barrel cactus at its base, tufts of tan dry grass, transparent background",
+   "width": 40,
+   "height": 64,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:5b68afd7-f9c8-4e83-b2e9-39049e8f6b96"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "3a0f8a16-ba0d-508b-ade2-d368e85fa2a2": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. one small rounded pale silver-green sagebrush bush on a short gray woody stem, growing from the bottom edge, transparent background",
+   "width": 16,
+   "height": 16,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:3c257890-fa34-467e-81ee-b8e928b8e55c"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "a935768f-7153-5e8c-b208-83ff7f78363c": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. nine separate tiny quail arranged in a 3 by 3 grid with clear empty space between them, not touching. Each one standing, plump round gray-brown body, cream-streaked belly, a dark face and one curled black head plume bending forward over the beak, short legs, only about 9 pixels long and 9 pixels tall, all side view facing right, no ground, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:ea3de212-4eef-4823-9de8-a8e1a703517a"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "dd593e82-ca8b-5779-af9b-edee5bc08100": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. wide backdrop of an abandoned gravel quarry seen from the side, flat-on with no perspective: pale overcast gray sky, stepped gray-tan quarry walls with ledges behind, a rusted steel hopper tower and a long sloped conveyor belt, cone-shaped heaps of gray gravel, no plants and no green anywhere. A dead-flat perfectly straight horizontal ground line across the full width about two thirds of the way down the image. Everything below the line is one plain flat band of dark compacted earth with no objects, filling the image to the bottom edge. Empty foreground, muted grays, dusty tan and rust, lifeless",
+   "width": 256,
+   "height": 176,
+   "no_background": false,
+   "style_image": {
+    "url": "upload:fc9aa40f-8b02-42e3-b5b5-3c633180a6cc"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "2b93c53f-60e1-527e-93bc-544c265bdfdb": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:92b54b0c-97ec-4f13-9c85-2370a91e9326",
+   "description": "replace the asphalt slab with a hard packed crust of gray quarry gravel seen from the side, in exactly the same position and size: the yellow line becomes a flat 1 pixel pale cream-gray top edge on exactly the same pixel row, below it clearly separate small rounded pebbles in light gray and mid gray with dark gray gaps between them and a few tan stones, darker gray bottom rows. Crisp pixel art, not blurry. Keep the perfectly straight flat top edge, full width, same height, transparent above",
+   "no_background": true
+  }
+ },
+ "7f2a418c-0be9-5e12-8945-1a3903d5cb1e": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:92b54b0c-97ec-4f13-9c85-2370a91e9326",
+   "description": "replace the asphalt slab with a sun-baked crust of dry tan river sand seen from the side, in exactly the same position and size: the yellow line becomes a flat 1 pixel pale cream top edge on exactly the same pixel row, below it smooth light tan sand with thin darker tan horizontal ripple lines and a few small pebbles, darker brown bottom rows. Keep the perfectly straight flat top edge, full width, same height, transparent above",
+   "no_background": true
+  }
+ },
+ "b6353215-bf78-54d4-a657-7d49ebcd7ee0": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:92b54b0c-97ec-4f13-9c85-2370a91e9326",
+   "description": "replace the asphalt slab with a white salt crust seen from the side, in exactly the same position and size: the yellow line becomes a flat 1 pixel bright cream-white top edge on exactly the same pixel row, below it a thick layer of pale cream and light gray salt with thin gray polygon crack lines, then a band of tan mud in the bottom rows. Keep the perfectly straight flat top edge, full width, same height, transparent above",
+   "no_background": true
+  }
+ },
+ "678019b4-cce4-575e-917e-50799997ba15": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:92b54b0c-97ec-4f13-9c85-2370a91e9326",
+   "description": "replace the asphalt slab with a layer of wildfire ash seen from the side, in exactly the same position and size: the yellow line becomes a flat 1 pixel mid gray top edge on exactly the same pixel row, below it dark gray and black ash with pale gray flecks and a few short charred black sticks lying in it, almost black bottom rows. Keep the perfectly straight flat top edge, full width, same height, transparent above",
+   "no_background": true
+  }
+ },
+ "b9ebe9d2-71e4-5fe6-9a5c-29e9ffde8951": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:92b54b0c-97ec-4f13-9c85-2370a91e9326",
+   "description": "replace the asphalt slab with a slab of bare sandstone caprock seen from the side, in exactly the same position and size: the yellow line becomes a flat 1 pixel pale tan top edge on exactly the same pixel row, below it solid tan and rust-orange sandstone with thin horizontal darker brown strata lines, dark brown bottom rows. Keep the perfectly straight flat top edge, full width, same height, transparent above",
+   "no_background": true
+  }
+ },
+ "b8525fa6-ac15-5322-b6f1-f0e698daf02a": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "source_image_id": "8dad8038-19fc-5713-af31-c9170e6f5827",
+   "description": "the same desert scrub in exactly the same position, keep the mesquite tree, the round green cactus, the tan dry grass and the dirt base unchanged. Change only the gray clumps beside the trunk: they become leafy sagebrush bushes in pale silver-green, light yellow-green highlights on top and soft gray-green shadows below, clearly plants and not rocks. Transparent background"
+  }
+ },
+ "de7735a6-d96e-50c7-a3d6-dacc2551d6e1": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. one small rounded sagebrush bush growing from the bottom edge: a dome of many tiny leaves in pale yellow-green and soft silver gray-green with darker green shadow underneath, on a short gray woody stem, not white, not a rock, transparent background",
+   "width": 16,
+   "height": 16,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:3c257890-fa34-467e-81ee-b8e928b8e55c"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "266d2134-37c0-550b-8231-b94bb0cda61e": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. a low lumpy patch of dark living soil crust, dark brown and black bumps with a few tiny green and rust-orange lichen dots, only 5 pixels tall and the full width, hugging the bottom edge, the rest of the canvas empty, transparent background",
+   "width": 16,
+   "height": 16,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:3c257890-fa34-467e-81ee-b8e928b8e55c"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "d54a4ad1-e192-5886-90cf-06950f3a980c": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. one small round barrel cactus, mid green with vertical ribs and cream spines and one magenta flower on top, growing from the bottom edge, transparent background",
+   "width": 16,
+   "height": 16,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:3c257890-fa34-467e-81ee-b8e928b8e55c"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "749d0f13-35ef-5bf2-9917-eeb3fb6624c5": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. one small gnarled mesquite tree with a twisted dark brown trunk, a flat feathery green canopy and a few yellow seed pods hanging from it, growing from the bottom edge, transparent background",
+   "width": 16,
+   "height": 16,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:3c257890-fa34-467e-81ee-b8e928b8e55c"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "62ba90bf-754e-53b6-83fa-f8f158473a45": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. wide backdrop of a dry desert riverbed seen from the side, flat-on with no perspective: hazy pale sky, low eroded sandy tan banks with layered sediment behind, a broken gray concrete culvert pipe sticking out of the bank, one dead leafless cottonwood tree snag with bare gray branches, scattered dry boulders and pale sand, no plants and no green anywhere. A dead-flat perfectly straight horizontal ground line across the full width about two thirds of the way down the image. Everything below the line is one plain flat band of dark compacted earth with no objects, filling the image to the bottom edge. Empty foreground, dusty tans and grays, lifeless",
+   "width": 256,
+   "height": 176,
+   "no_background": false,
+   "style_image": {
+    "url": "upload:fc9aa40f-8b02-42e3-b5b5-3c633180a6cc"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "7fad99c1-cf8f-552d-abdb-a283ab590ecc": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. wide backdrop of an endless white salt pan seen from the side, flat-on with no perspective: washed-out pale sky, a dead-flat far horizon with a low line of gray distant mountains, the white-cream salt crust with dark polygon crack lines stretching back to the horizon, a line of leaning weathered gray wooden posts, no plants and no green anywhere. A dead-flat perfectly straight horizontal ground line across the full width about two thirds of the way down the image. Everything below the line is one plain flat band of dark compacted earth with no objects, filling the image to the bottom edge. Empty foreground, white, cream and pale gray, lifeless",
+   "width": 256,
+   "height": 176,
+   "no_background": false,
+   "style_image": {
+    "url": "upload:fc9aa40f-8b02-42e3-b5b5-3c633180a6cc"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "979b6897-7483-58f8-9120-6085eee3eba5": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. wide backdrop of a hillside after a wildfire seen from the side, flat-on with no perspective: smoky gray sky with a faint rust tint near the horizon, a gentle slope covered in pale gray ash, many black standing dead tree trunks with a few bare burnt branches, a burnt broken wooden fence line, no leaves, no plants and no green anywhere. A dead-flat perfectly straight horizontal ground line across the full width about two thirds of the way down the image. Everything below the line is one plain flat band of dark compacted earth with no objects, filling the image to the bottom edge. Empty foreground, black, ash gray and a little rust, lifeless",
+   "width": 256,
+   "height": 176,
+   "no_background": false,
+   "style_image": {
+    "url": "upload:fc9aa40f-8b02-42e3-b5b5-3c633180a6cc"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "5df36e6c-b913-5b44-9407-f6c0c23c15f2": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. wide backdrop of the flat top of a high rock mesa seen from the side, flat-on with no perspective: a huge pale washed-out sky filling most of the image, far flat-topped buttes very low on the horizon, bare windswept tan and rust sandstone rock with a few loose stones, one small stone cairn, no plants and no green anywhere. A dead-flat perfectly straight horizontal ground line across the full width about two thirds of the way down the image. Everything below the line is one plain flat band of dark compacted earth with no objects, filling the image to the bottom edge. Empty foreground, pale tan, gray and dull rust, lifeless",
+   "width": 256,
+   "height": 176,
+   "no_background": false,
+   "style_image": {
+    "url": "upload:fc9aa40f-8b02-42e3-b5b5-3c633180a6cc"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "0624ea03-6ad0-5b4c-812e-5a6ad2560042": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. game icon: a lumpy mound of dark living soil crust, dark brown bumps dotted with tiny green and rust-orange lichen, centered, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:ea3de212-4eef-4823-9de8-a8e1a703517a"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "fc714ccf-574e-5635-9bc6-49b1c50451ab": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. game icon: a rounded sagebrush bush, a dome of many tiny leaves in pale yellow-green and soft silver gray-green with darker green shadows, on a short gray woody stem, centered, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:ea3de212-4eef-4823-9de8-a8e1a703517a"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "3b132ac8-bd7f-5ccb-921a-2a58602f989c": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. game icon: a round barrel cactus, mid green with vertical ribs and cream spines and one magenta flower on top, centered, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:ea3de212-4eef-4823-9de8-a8e1a703517a"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "7ca2b071-3fe7-55a1-a782-3b2f3fece8c7": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. game icon: a gnarled mesquite tree with a twisted dark brown trunk, a flat feathery green canopy and yellow seed pods, centered, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:ea3de212-4eef-4823-9de8-a8e1a703517a"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "a39efc1a-c90d-5b89-98be-dfa07bbb4d40": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. game icon: a round badge with a dark rim showing tan desert ground under a pale blue sky with a pale silver-green sagebrush bush and a small green cactus, centered, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:ea3de212-4eef-4823-9de8-a8e1a703517a"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "a42d06cd-8cec-52d0-a762-df6fedeb18ea": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. game icon: two chain links joined together, sky blue metal with a cream highlight and a dark blue outline, centered, transparent background",
+   "width": 16,
+   "height": 16,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:3c257890-fa34-467e-81ee-b8e928b8e55c"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "9e1fc3c8-8114-5d2e-916b-71ea66dc94d0": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. nine separate tiny quail birds arranged in a 3 by 3 grid with clear empty space between them, not touching. Each one standing in profile: a plump round light gray body, a brown wing with cream streaks, a tan belly, a small black face with a cream stripe, a short dark beak, one black teardrop head plume curling forward from the top of the head, two short thin legs. No yellow. Only about 9 pixels long and 9 pixels tall, all side view facing right, no ground, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:ea3de212-4eef-4823-9de8-a8e1a703517a"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "790874d1-887f-5342-8f6c-b2b4f921dfcd": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. one tiny quail standing in profile: a plump round light gray body, a brown wing with cream streaks, a tan belly, a small black face with a cream stripe, a short dark beak, one black teardrop head plume curling forward from the top of the head, two short thin legs. No yellow. Very small: about 10 pixels long and 10 pixels tall, with empty space above it, side view facing right, standing on the bottom edge, no ground, transparent background",
+   "width": 16,
+   "height": 16,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:3c257890-fa34-467e-81ee-b8e928b8e55c"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "8cb46a91-20b9-5c97-9555-cc0a2b714ca4": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. nine separate small hawk moths arranged in a 3 by 3 grid with clear empty space between them, not touching. Each one hovering in flight with a thick gray-brown furry body, two narrow gray-brown front wings held up and two smaller rust-orange and cream hind wings spread, a long thin straight tongue at the front, only about 9 pixels wide, all side view facing right, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:ea3de212-4eef-4823-9de8-a8e1a703517a"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "8c123118-d55b-5b3a-b5c4-feb90a82f269": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. nine separate small black darkling beetles arranged in a 3 by 3 grid with clear empty space between them, not touching. Each one seen from the side doing a headstand: a long oval matte black body tilted with the head down low at the right and the tail end raised high at the left, a dark gray highlight on the back, six tiny thin legs, only about 8 pixels long, all facing right, no ground, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:ea3de212-4eef-4823-9de8-a8e1a703517a"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "d0f36a47-02a5-5b25-b042-fa9f986044d2": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. one tan jackrabbit sitting up on its haunches with two very long upright black-tipped ears, a lean body, a dark eye and a small tail, about 14 pixels tall including the ears, side view facing right, on the bottom edge, no ground, transparent background",
+   "width": 16,
+   "height": 16,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:3c257890-fa34-467e-81ee-b8e928b8e55c"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "f1515861-d4ad-5afd-be2d-b309dba37be8": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. four separate small lizards arranged in a 2 by 2 grid with clear empty space between them, not touching. Each one seen from the side, low to the ground: a slim tan body with rust-orange bands on the back, head raised a little at the right with a dark eye, four short bent legs and a long thin tail trailing to the left, about 11 pixels long and 4 pixels tall, all facing right, no ground, no shadow, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:ea3de212-4eef-4823-9de8-a8e1a703517a"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "724e9796-5377-5ddc-8c75-37cec3f7c885": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. one lean gray-tan coyote standing on four thin legs, tall pointed ears, a narrow muzzle, a cream chest and a bushy tail hanging down, about 20 pixels long, side view facing right, on the bottom edge, transparent background",
+   "width": 24,
+   "height": 16,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:3c257890-fa34-467e-81ee-b8e928b8e55c"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "31fe1d5d-47c9-5888-aff9-a2c857cbabd8": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. one tiny rust-red squirrel sitting upright in profile: a small round body, cream belly, one dark eye, a small pointed ear, front paws held up, and a bushy rust-red tail curled up behind its back. Very small: only about 10 pixels tall and 10 pixels wide, with empty space above it and at the sides, side view facing right, sitting on the bottom edge, no ground, transparent background",
+   "width": 16,
+   "height": 16,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:3c257890-fa34-467e-81ee-b8e928b8e55c"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "a8b113f6-a2d6-5405-8b49-6a4fe3a271cb": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. three separate tiny rust-red squirrels standing side by side in one row with clear empty space between them, not touching. Each one sitting upright in profile: small round body, cream belly, one dark eye, small pointed ear, and a big bushy rust-red tail curled up in an S shape behind its back. Each only about 10 pixels wide and 10 pixels tall, all side view facing right, sitting on the bottom edge, no ground, no shadow, transparent background",
+   "width": 48,
+   "height": 16,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:3c257890-fa34-467e-81ee-b8e928b8e55c"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "a655a6bd-fc82-584a-859b-dc7aa3c78b1b": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:d45cb101-af87-4c38-8cae-d2bdb2ece361",
+   "description": "Keep the dark gray rounded-square badge frame exactly the same, complete on all four sides. Change only the picture inside the frame: remove the water tank, antenna and rooftop, and show instead a gravel quarry: pale gray sky at the top, a stepped gray-tan quarry wall behind, and two cone-shaped heaps of gray gravel on flat gray ground along the bottom. Clean readable shapes, no text, transparent background outside the frame."
+  }
+ },
+ "d6e597e1-b97b-55e9-88eb-5a8f26c165c0": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:d45cb101-af87-4c38-8cae-d2bdb2ece361",
+   "description": "Keep the dark gray rounded-square badge frame exactly the same, complete on all four sides. Change only the picture inside the frame: remove the water tank, antenna and rooftop, and show instead a dry desert riverbed: pale blue sky at the top, low tan sandy banks on the left and right, and a pale cream dry sandy riverbed winding away between them to the horizon. Clean readable shapes, no text, transparent background outside the frame."
+  }
+ },
+ "e275b9b8-553a-5393-b6c3-764dfd701420": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:d45cb101-af87-4c38-8cae-d2bdb2ece361",
+   "description": "Keep the dark gray rounded-square badge frame exactly the same, complete on all four sides. Change only the picture inside the frame: remove the water tank, antenna and rooftop, and show instead a salt flat: pale blue sky over a perfectly flat far horizon with a thin line of gray mountains, and white-cream salt ground with dark polygon crack lines filling the lower half. Clean readable shapes, no text, transparent background outside the frame."
+  }
+ },
+ "782f87de-8b71-5723-8d97-e6ce2f45e858": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:d45cb101-af87-4c38-8cae-d2bdb2ece361",
+   "description": "Keep the dark gray rounded-square badge frame exactly the same, complete on all four sides. Change only the picture inside the frame: remove the water tank, antenna, rooftop and clouds, and show instead a burnt forest: a smoky pale gray sky, three black burnt bare tree trunks standing upright, and flat gray ash ground along the bottom. Clean readable shapes, no text, transparent background outside the frame."
+  }
+ },
+ "aa720a9d-7191-5931-b285-76f735c39b21": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:d45cb101-af87-4c38-8cae-d2bdb2ece361",
+   "description": "Keep the dark gray rounded-square badge frame exactly the same, complete on all four sides. Change only the picture inside the frame: remove the water tank, antenna and rooftop, and show instead a desert mesa: pale blue sky, one big flat-topped rust-orange rock butte with steep sides in the middle, and flat tan ground along the bottom. Clean readable shapes, no text, transparent background outside the frame."
+  }
+ },
+ "596f54c2-d26a-5e8f-959e-787f726ce8dc": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:7115be13-9a68-4055-bb2a-c9d02e3f6ca5",
+   "description": "the same scene restored to life: clear blue sky with soft clouds above the quarry, the quarry ledges grown over with pale sage-green bushes and yellow and magenta wildflowers, a small blue pond on the quarry floor in the distance, green vines climbing the rusted hopper tower, a few small birds flying. Keep the quarry walls, the hopper tower, the conveyor and the gravel heaps exactly the same shape and position. Keep the same composition with every object in exactly the same position and the same dead-flat ground line at the same height; the earth below the line is one plain flat band of rich brown with no objects and no plants. Pixel art, same style"
+  }
+ },
+ "f94da903-50e2-5cde-b840-ba92330c9e2f": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:92b54b0c-97ec-4f13-9c85-2370a91e9326",
+   "description": "replace the asphalt slab with a sun-baked crust of dry river sand seen from the side, exactly as tall and as wide as the asphalt slab and in exactly the same position: the yellow line becomes a flat 1 pixel pale cream top edge on exactly the same pixel row as the yellow line, below it light tan sand with several thin wavy darker tan horizontal ripple lines and a few small gray pebbles, darker brown bottom rows. Crisp pixel art. Keep the perfectly straight flat top edge, full width, same height, transparent above",
+   "no_background": true,
+   "seed": 11
+  }
+ },
+ "e520995f-bf48-52ce-af42-9d72c3d0c4bd": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:92b54b0c-97ec-4f13-9c85-2370a91e9326",
+   "description": "replace the asphalt slab with a white salt crust seen from the side, exactly as tall and as wide as the asphalt slab and in exactly the same position: the yellow line becomes a flat 1 pixel bright cream-white top edge on exactly the same pixel row as the yellow line, below it a thick layer of pale cream and light gray salt with thin gray polygon crack lines, then a band of tan mud in the bottom rows. Crisp pixel art. Keep the perfectly straight flat top edge, full width, same height, transparent above",
+   "no_background": true,
+   "seed": 11
+  }
+ },
+ "a0330b2a-5851-539e-b420-930b9c67ba81": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:92b54b0c-97ec-4f13-9c85-2370a91e9326",
+   "description": "replace the asphalt slab with a layer of wildfire ash seen from the side, exactly as tall and as wide as the asphalt slab and in exactly the same position: the yellow line becomes a flat 1 pixel mid gray top edge on exactly the same pixel row as the yellow line, below it dark gray ash with pale gray flecks and a few short charred black sticks lying in it, almost black bottom rows. Crisp pixel art. Keep the perfectly straight flat top edge, full width, same height, transparent above",
+   "no_background": true,
+   "seed": 11
+  }
+ },
+ "72546956-f151-537f-a0c5-6cf28a87f038": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:92b54b0c-97ec-4f13-9c85-2370a91e9326",
+   "description": "replace the asphalt slab with a slab of bare weathered sandstone caprock seen from the side, exactly as tall and as wide as the asphalt slab and in exactly the same position: the yellow line becomes a flat 1 pixel pale tan top edge on exactly the same pixel row as the yellow line, below it solid dusty tan sandstone with two thin dull rust-brown strata lines and a few short vertical hairline joints, dark brown bottom rows. Mostly tan and brown, only a little rust, not bright orange. Crisp pixel art. Keep the perfectly straight flat top edge, full width, same height, transparent above",
+   "no_background": true,
+   "seed": 11
+  }
+ },
+ "26f9faa9-2130-5321-b5fe-24c60deb8b35": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:c3132d5e-d250-4c8a-8455-27042369f349",
+   "description": "the same gravel crust in the same position and size, keep the whole crust, with two deep dark cracks splitting down through it and a tiny green sprout growing in one crack. Same flat top edge, same colors, full width, transparent above",
+   "no_background": true
+  }
+ },
+ "4f092322-9793-549f-acd4-274a7f065823": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:c3132d5e-d250-4c8a-8455-27042369f349",
+   "description": "the same gravel crust broken up into a loose scattered heap: separate piles of pebbles with narrow empty gaps cut down through the bed between them, a few loose stones on top. Same top height, same colors, same total width, transparent above and in the gaps",
+   "no_background": true
+  }
+ },
+ "76de0166-7807-5403-8fa7-1adcc5e878a6": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:23725472-ade5-4156-916b-6f6fab4476fa",
+   "description": "the same spot half grown, with no tree yet: remove the mesquite tree completely, trunk and canopy, leaving only empty transparent space above. Keep knee-high pale silver-green sagebrush clumps and one young round green cactus, everything about 30 pixels tall in total, with a little tan dry grass on the same dirt base at the bottom edge. Transparent background"
+  }
+ },
+ "dd8b926e-ef4c-5e7c-adeb-d571f904240b": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:23725472-ade5-4156-916b-6f6fab4476fa",
+   "description": "the same spot just planted: remove the tree, the bushes, the cactus and the dry grass, leaving only empty transparent space above. Only three tiny pale silver-green sagebrush seedlings about 10 pixels tall stand in a low strip of bare tan dirt along the bottom edge. Transparent background"
+  }
+ },
+ "2f7bb1f7-c1d2-5388-9075-d7c94a534808": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. game icon: one rounded leafy sagebrush bush, a soft dome of many small leaves in pale yellow-green and light green with darker green shadows underneath and a few silver-gray leaf tips, on a short gray-brown woody stem. A living green plant, not a crystal and not a rock. Centered, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:ea3de212-4eef-4823-9de8-a8e1a703517a"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "7b82935e-0c59-52b3-9dee-a6c46090a555": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. game icon: two thick oval chain links interlocked, one link lying horizontal and the other passing through it at an angle, each link a clear ring with a hole in the middle, sky blue metal with a cream highlight and a dark blue outline, centered, transparent background",
+   "width": 16,
+   "height": 16,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:3c257890-fa34-467e-81ee-b8e928b8e55c"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "9b612a42-b659-598f-8e8d-f0dea17a4109": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. game icon: a short diagonal chain of two joined links, like a chain link emoji, each link a rounded rectangle ring with an open hole, sky blue with a cream highlight on the upper left and a dark blue outline, centered, filling the canvas, transparent background",
+   "width": 16,
+   "height": 16,
+   "no_background": true,
+   "seed": 4,
+   "style_image": {
+    "url": "upload:3c257890-fa34-467e-81ee-b8e928b8e55c"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "b3e31327-4038-5e96-ade2-60d717421a9b": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. four separate hawk moths arranged in a 2 by 2 grid with clear empty space between them, not touching. Each moth hovering with its wings spread wide open: two long pointed gray-brown front wings swept back, two smaller bright rust-orange hind wings with a cream band below them, a thick torpedo-shaped body with dark and cream stripes, a head with two short antennae at the right. About 11 pixels wide and 9 pixels tall, all facing right, no ground, no shadow, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:ea3de212-4eef-4823-9de8-a8e1a703517a"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "d7e16b1d-5c19-5801-b5d8-50f20d435400": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. one jackrabbit sitting up on its haunches: dusty tan and light brown fur with a cream belly, two very long upright ears with black tips, a lean body, a dark eye and a small dark tail. Natural hare colours only: tan, brown, cream and black, no yellow, no orange and no green. About 14 pixels tall including the ears, side view facing right, on the bottom edge, no ground, transparent background",
+   "width": 16,
+   "height": 16,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:3c257890-fa34-467e-81ee-b8e928b8e55c"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "0c05febe-1c9a-57c1-93b3-a1f0985b77e2": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. four separate small desert lizards arranged in a 2 by 2 grid with clear empty space between them, not touching. Each one seen from the side, low to the ground: a slim sandy tan body with a cream belly and three small rust-brown bands across the back, head raised a little at the right with a dark eye, four short bent legs and a long thin tail trailing to the left. Dry earth colours only: tan, brown, cream and a little rust, no green, no yellow and no pink. About 12 pixels long and 5 pixels tall, all facing right, no ground, no shadow, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:ea3de212-4eef-4823-9de8-a8e1a703517a"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "64634e5f-8340-5dad-b5be-8ac4bdff3a81": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "source_image_id": "62ba90bf-754e-53b6-83fa-f8f158473a45",
+   "description": "the same scene with exactly the same composition, banks, culvert pipe, boulders, dead tree and the same flat ground line, but with a lifeless washed-out sky: replace all the blue sky with a flat hazy pale gray-cream overcast sky with faint pale clouds, no blue pixels anywhere. Also remove the thin gray border line along the left edge and the bottom edge so the picture runs right to the edges. Keep the flat plain dark brown earth band below the ground line unchanged with no texture and no objects. Pixel art, limited palette of grays, tans and browns"
+  }
+ },
+ "b8cf64c7-9a9e-5a51-b912-9fceb96610a3": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "source_image_id": "7fad99c1-cf8f-552d-abdb-a283ab590ecc",
+   "description": "the same scene with exactly the same composition, the same salt pan with crack lines, the same leaning wooden posts, the same distant gray mountains and the same flat ground line. Change only two things: remove the thin gray border line along the left edge and the bottom edge so the picture runs right to the edges, and make the strip of sky at the very top pale gray-cream like the rest of the sky, with no blue pixels anywhere. Keep the flat plain dark brown earth band below the ground line unchanged with no texture and no objects. Pixel art, limited palette of white, cream and grays"
+  }
+ },
+ "b5ec694f-8f88-5464-b494-7e56bd17e2a4": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:7115be13-9a68-4055-bb2a-c9d02e3f6ca5",
+   "description": "the same scene restored to life and much greener: a clear bright blue sky with soft white clouds above the quarry rim, every quarry ledge and terrace thickly overgrown with green grass, pale sage-green bushes and patches of yellow and magenta wildflowers so the walls are more green than gray, a few small green trees on the rim, a small bright blue pond on the quarry floor in the distance, green vines climbing the rusted hopper tower, a few small birds flying. Keep the quarry walls, the hopper tower, the conveyor and the gravel heaps exactly the same shape and position. Keep the same composition with every object in exactly the same position and the same dead-flat ground line at the same height; the earth below the line is one plain flat band of rich brown with no objects and no plants. Pixel art, same style",
+   "seed": 3
+  }
+ },
+ "11515433-2fb8-5e1a-a28b-3b3702869da5": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:fc4b6dee-15bb-4285-8a79-125cda64eb5c",
+   "description": "the same scene restored to life: a warm clear blue sky with soft white clouds and one small hawk soaring high in it, a dark green juniper tree and a green cactus with magenta flowers growing beside the stone cairn, tufts of green and pale sage scrub on the rock, the far buttes tinted green with scrub. Keep the buttes, the rock and the cairn exactly the same shape and position. Keep the same composition with every object in exactly the same position and the same dead-flat ground line at the same height; the earth below the line is one plain flat band of rich brown with no objects and no plants. Pixel art, same style"
+  }
+ },
+ "9e55bf17-46f2-5762-b872-4d043131ac4c": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:075a2475-05c1-4e33-9ebe-79aa94af6a75",
+   "description": "the same scene restored to life: a clear blue sky with soft white clouds, the same black burnt tree trunks still standing, the gray ash slope now covered in fresh bright green grass and low growth, many tall magenta fireweed flower spikes between the trunks, a few young green saplings, the fence still there. Keep every black trunk, the slope and the fence exactly the same shape and position. Keep the same composition with every object in exactly the same position and the same dead-flat ground line at the same height; the earth below the line is one plain flat band of rich brown with no objects and no plants. Pixel art, same style"
+  }
+ },
+ "0f9cba32-57db-5cc4-b5c7-01ec319677c9": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:d45cb101-af87-4c38-8cae-d2bdb2ece361",
+   "description": "Keep the thick dark gray rounded-square badge frame exactly the same, unbroken and complete on all four sides including the top edge. Change only the picture inside the frame: remove the water tank, antenna and rooftop, and show instead a gravel quarry: pale blue-gray sky at the top, a stepped tan and gray quarry wall with two ledges behind, and two cone-shaped heaps of gray gravel on flat gray ground along the bottom. Clean readable shapes, no text, transparent background outside the frame.",
+   "seed": 5
+  }
+ },
+ "978b1d0e-1bf4-5cc8-a878-bd76938b5824": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:d45cb101-af87-4c38-8cae-d2bdb2ece361",
+   "description": "Keep the thick dark gray rounded-square badge frame exactly the same, unbroken and complete on all four sides including the top edge. Change only the picture inside the frame: remove the water tank, antenna and rooftop, and show instead a dry desert riverbed: pale blue sky at the top, low tan sandy banks on the left and right, and a pale cream dry sandy riverbed winding away between them to the horizon. Clean readable shapes, no text, transparent background outside the frame.",
+   "seed": 5
+  }
+ },
+ "ac7c9415-485e-58c7-93ad-9e73acedc9e5": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:d45cb101-af87-4c38-8cae-d2bdb2ece361",
+   "description": "Keep the thick dark gray rounded-square badge frame exactly the same, unbroken and complete on all four sides including the top edge. Change only the picture inside the frame: remove the water tank, antenna and rooftop, and show instead a salt flat: pale blue sky over a perfectly flat far horizon with a thin line of gray mountains, and white-cream salt ground with dark polygon crack lines filling the lower half. Clean readable shapes, no text, transparent background outside the frame.",
+   "seed": 5
+  }
+ },
+ "3e0b85f4-4f54-5db4-9177-65f2f9759cfc": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:d45cb101-af87-4c38-8cae-d2bdb2ece361",
+   "description": "Keep the thick dark gray rounded-square badge frame exactly the same, unbroken and complete on all four sides. Change only the picture inside the frame: remove the water tank, antenna and rooftop, and show instead a gravel quarry: pale blue-gray sky at the top, a stepped tan and gray quarry wall with two ledges behind, and two cone-shaped heaps of gray gravel on flat gray ground along the bottom. Clean readable shapes, no text. Plain white background outside the frame.",
+   "no_background": false
+  }
+ },
+ "cba417bf-802b-5d98-a5d2-24179496eca6": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:d45cb101-af87-4c38-8cae-d2bdb2ece361",
+   "description": "Keep the thick dark gray rounded-square badge frame exactly the same, unbroken and complete on all four sides. Change only the picture inside the frame: remove the water tank, antenna and rooftop, and show instead a dry desert riverbed: pale blue sky at the top, low tan sandy banks on the left and right, and a pale cream dry sandy riverbed winding away between them to the horizon. Clean readable shapes, no text. Plain white background outside the frame.",
+   "no_background": false
+  }
+ },
+ "c958e2ed-d660-5098-9ee8-447987bbd939": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:d45cb101-af87-4c38-8cae-d2bdb2ece361",
+   "description": "Keep the thick dark gray rounded-square badge frame exactly the same, unbroken and complete on all four sides. Change only the picture inside the frame: remove the water tank, antenna and rooftop, and show instead a salt flat: pale blue sky over a perfectly flat far horizon with a thin line of gray mountains, and white-cream salt ground with dark polygon crack lines filling the lower half. Clean readable shapes, no text. Plain white background outside the frame.",
+   "no_background": false
+  }
+ },
+ "44828f74-9cff-58b5-8954-36a6644c91c6": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:d4a3a4e3-f9e0-48d1-863b-0fb04f893a7e",
+   "description": "the same sand crust in the same position and size, keep the whole crust, with two deep dark cracks splitting down through it and a tiny green sprout growing in one crack. Same flat top edge, same colors, full width, transparent above",
+   "no_background": true
+  }
+ },
+ "57035c1f-f032-50d1-881a-432a58ff27a3": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:d4a3a4e3-f9e0-48d1-863b-0fb04f893a7e",
+   "description": "the same sand crust cut into four separate crumbling blocks by three vertical empty gaps, each gap 2 pixels wide and running from the top edge all the way to the bottom edge, with a few loose sand grains on top. The four blocks keep the same pale cream top line at the same height and the same colors. Transparent above the crust and inside the three gaps",
+   "no_background": true
+  }
+ },
+ "2b5f7010-b98c-5600-849c-0802d0e66c2c": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:00fd73ff-d7f1-4c1d-aff9-5e2dc7f8268f",
+   "description": "the same salt crust in the same position and size, keep the whole crust, with two deep dark cracks splitting down through it and a tiny green sprout growing in one crack. Same flat top edge, same colors, full width, transparent above",
+   "no_background": true
+  }
+ },
+ "4055f278-65be-5215-81d0-b800b5ce313d": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:00fd73ff-d7f1-4c1d-aff9-5e2dc7f8268f",
+   "description": "the same salt crust cut into four separate plates by three vertical empty gaps, each gap 2 pixels wide and running from the top edge all the way to the bottom edge. The four plates keep the same cream-white top line at the same height, the same crack lines, the same tan mud band and the same colors. Transparent above the crust and inside the three gaps",
+   "no_background": true
+  }
+ },
+ "7bff5d71-a3fc-5424-a990-5b764d7e6a35": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:9b02bcf6-72c6-4182-88d1-d6c3ed81cb7d",
+   "description": "the same ash layer in the same position and size, keep the whole layer, with two deep cracks splitting down through it showing brown soil inside and a tiny bright green sprout growing in one crack. Same flat top edge, same colors, full width, transparent above",
+   "no_background": true
+  }
+ },
+ "497aa2b5-cfe2-58ca-9942-8cdf605cf3f1": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:9b02bcf6-72c6-4182-88d1-d6c3ed81cb7d",
+   "description": "the same ash layer cut into four separate low heaps by three vertical empty gaps, each gap 2 pixels wide and running from the top edge all the way to the bottom edge, with the charred sticks scattered. The heaps keep the same gray top line at the same height and the same colors. Transparent above the ash and inside the three gaps",
+   "no_background": true
+  }
+ },
+ "eda84782-1323-556a-95c9-6559fa3816dd": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:f176fa2a-8031-4fbb-80fc-c4419dfac25f",
+   "description": "replace the asphalt slab with a slab of bare desert sandstone caprock seen from the side, exactly as tall and as wide as the asphalt slab and in exactly the same position: the yellow line becomes a flat 1 pixel pale tan top edge on exactly the same pixel row as the yellow line, below it solid warm tan sandstone with one rust-orange layer band two pixels thick through the middle and thin uneven darker brown strata lines, a few small chips, dark brown bottom rows. Natural layered rock, no vertical lines, not wooden planks. Crisp pixel art. Keep the perfectly straight flat top edge, full width, same height, transparent above",
+   "no_background": true,
+   "seed": 7
+  }
+ },
+ "6a236ff6-92ad-5149-84aa-94ea6f19e20a": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:cd2d32b1-e945-4993-a068-a9a38eacbe3c",
+   "description": "the same scene restored to life: a clear blue sky with soft white clouds, the cottonwood tree in full green leaf with a round leafy crown on the same trunk and branches, the sandy banks covered in green grass and bushes, a thin thread of bright blue water running along the pale riverbed far back, green reeds beside the culvert pipe, a few small birds. Keep the banks, the culvert pipe, the boulders and the tree trunk exactly the same shape and position. Keep the same composition with every object in exactly the same position and the same dead-flat ground line at the same height; the earth below the line is one plain flat band of rich brown with no objects and no plants. Pixel art, same style"
+  }
+ },
+ "ca987922-958c-50f0-8b78-56d46696b8ba": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:a5339fb1-d66c-440e-8b5c-2288c5cff08c",
+   "description": "the same scene restored to life: a soft blue sky with a few white clouds, a shallow bright blue mirror of water lying in a band along the far horizon just below the mountains, low red and green salt-marsh plants growing in patches across the white salt, a few small white wading birds standing in the distance near the water. Keep the mountains, the horizon and the leaning wooden posts exactly the same shape and position. Keep the same composition with every object in exactly the same position and the same dead-flat ground line at the same height; the earth below the line is one plain flat band of rich brown with no objects and no plants. Pixel art, same style"
+  }
+ },
+ "117c8d6c-27a9-5fe0-8fc8-7b040f0748e5": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:6b4eb13d-ce07-4929-8c9a-eef818e51028",
+   "description": "the same scene restored to life: a warm clear blue sky with soft white clouds and one small brown hawk soaring high in it, one juniper tree with a brown trunk and rich mid-green foliage and one bright green cactus with magenta flowers growing beside the stone cairn, many tufts of bright green grass and pale yellow-green sagebrush across the rock, and the tops and slopes of the far buttes covered in green scrub. Use clear saturated greens, not gray. Keep the buttes, the rock and the cairn exactly the same shape and position. Keep the same composition with every object in exactly the same position and the same dead-flat ground line at the same height; the earth below the line is one plain flat band of rich brown with no objects and no plants. Pixel art, same style",
+   "seed": 2
+  }
+ },
+ "888e0ddf-4ee5-5cdd-baf7-f8447a97f091": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:d4a3a4e3-f9e0-48d1-863b-0fb04f893a7e",
+   "description": "the same sand crust, exactly as tall and as wide as it is now, with its pale cream top edge kept on exactly the same pixel row. Add two thin dark brown cracks splitting down through the sand from the top edge to the bottom, and one tiny green sprout with two leaves growing out of one crack. Keep everything else unchanged: same colors, full width, bottom rows unchanged, transparent above. Pixel art, same style",
+   "seed": 11
+  }
+ },
+ "b568a0bf-7320-592c-a7bc-e80eb29a670e": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:00fd73ff-d7f1-4c1d-aff9-5e2dc7f8268f",
+   "description": "the same white salt crust with the same tan sand layer under it, exactly as tall and as wide as it is now, top edge on exactly the same pixel row. Add two thin dark cracks splitting down through the white crust and through the tan sand layer to the bottom edge, and one tiny green sprout with two leaves growing out of one crack. Keep the tan sand layer along the whole bottom, full width. Keep everything else unchanged: same colors, transparent above only. Pixel art, same style",
+   "seed": 11
+  }
+ },
+ "4564e53c-abef-5313-912f-72537e654b0a": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:92b54b0c-97ec-4f13-9c85-2370a91e9326",
+   "description": "replace the asphalt slab with a slab of bare pale sandstone bedrock seen from the side, exactly as tall and as wide as the asphalt slab, top edge on exactly the same pixel row: remove the yellow line completely, a flat 1 pixel pale cream top edge, below it solid light tan stone with three thin horizontal darker brown strata lines running the full width and a few tiny dark pits, dark brown bottom rows. Tan, brown and cream colours only: no orange, no red, no yellow, no vertical lines, no planks. Keep the perfectly straight flat top edge, full width, transparent above. Pixel art, same style",
+   "seed": 23
+  }
+ },
+ "f87f07e5-1ba2-5c5a-87c3-e49de40c0e66": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:a5339fb1-d66c-440e-8b5c-2288c5cff08c",
+   "description": "the same scene restored to life: soft blue sky with a few clouds, a wide shallow blue lagoon of water lying across the far half of the flat below the mountains, and the near half of the flat covered by a bright green salt-marsh meadow: broad low mats of bright green saltgrass and red-and-green pickleweed with small pink flowers, with only a few patches of white salt left between them. A few white wading birds stand in the water. Green must clearly dominate the ground. Keep the mountains, the horizon and the leaning wooden posts exactly the same shape and position. Keep the same dead-flat ground line at the same height; the earth below the line is one plain flat band of rich brown with no objects and no plants. Pixel art, same style",
+   "seed": 7
+  }
+ },
+ "1b1ea1ce-e3e4-5d91-9ccc-be0f59366879": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. one tan-brown jackrabbit sitting up on its haunches with two very long upright ears with black tips, a lean light brown body with a cream belly, a dark eye and a small tail, about 14 pixels tall including the ears, side view facing right, on the bottom edge, no ground, transparent background",
+   "width": 16,
+   "height": 16,
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet",
+   "style_image": {
+    "url": "upload:3c257890-fa34-467e-81ee-b8e928b8e55c"
+   },
+   "seed": 5
+  }
+ },
+ "495806b2-291b-5c1f-b0ce-535a311d6411": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. four separate small jackrabbits arranged in a 2 by 2 grid with clear empty space between them, not touching. Each one a tan-brown hare sitting up on its haunches with two very long upright ears with black tips, a lean light brown body with a cream belly, a dark eye and a small tail, each only about 14 pixels tall including the ears, all side view facing right, no ground, transparent background",
+   "width": 48,
+   "height": 48,
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet",
+   "style_image": {
+    "url": "upload:3c257890-fa34-467e-81ee-b8e928b8e55c"
+   },
+   "seed": 5
+  }
+ },
+ "c3612660-69da-5f59-8b3b-bc4f24fe9371": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:00fd73ff-d7f1-4c1d-aff9-5e2dc7f8268f",
+   "description": "the same white salt crust with the same tan sand layer under it, unchanged in size and position. Add two thin dark gray cracks splitting down through the white crust and the tan sand layer, and one tiny green sprout with two leaves growing out of one crack on top. The tan sand layer stays solid and complete along the whole bottom edge from the left side to the right side. Plain white background above the crust. Pixel art, same style",
+   "no_background": false,
+   "seed": 3
+  }
+ },
+ "cbbcbbd9-6759-5d8f-bd52-878938491507": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:92b54b0c-97ec-4f13-9c85-2370a91e9326",
+   "description": "replace the asphalt slab with a slab of bare pale sandstone bedrock seen from the side, exactly as tall and as wide as the asphalt slab, with its top edge on exactly the same pixel row as the yellow line is now: remove the yellow line completely and put a flat 1 pixel pale cream top edge in its place, below it solid light tan stone with three thin horizontal darker brown strata lines running the full width and a few tiny dark pits, dark brown bottom rows. Tan, brown and cream colours only: no orange, no red, no yellow, no green, no vertical lines, no planks. Keep the perfectly straight flat top edge, full width, transparent above. Pixel art, same style",
+   "seed": 11
+  }
+ },
+ "8c82fdea-5e1b-5589-b960-8f728ac1fd21": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:a5339fb1-d66c-440e-8b5c-2288c5cff08c",
+   "description": "the same scene restored to life: soft blue sky with a few clouds, a wide shallow blue lagoon of water lying across the far half of the flat below the mountains, and the near half of the flat covered by a bright green salt-marsh meadow: broad low mats of bright green saltgrass and red-and-green pickleweed with small pink flowers, with a few patches of white salt left between them. A few white wading birds stand in the water. Green must clearly dominate the ground. Keep the mountains, the horizon and the leaning wooden posts exactly the same shape and position. Do not move the ground line: the meadow reaches down to exactly the same bottom row as the salt does now, and the plain flat band of rich brown earth below it starts on exactly the same row as now and stays unchanged, with no objects and no plants in it. Pixel art, same style",
+   "seed": 19
+  }
+ },
+ "f1f0f5fd-e51c-5233-9eae-8e8a8b32548b": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. nine separate small hawk moths arranged in a 3 by 3 grid with clear empty space between them, not touching. Each one a moth hovering in flight seen from the side: a thick gray-brown furry body, two long narrow gray-brown front wings swept up and back, one small bright rust-orange hind wing below them, a cream belly and a thin straight tongue reaching forward, each only about 10 pixels wide, all facing right, transparent background",
+   "width": 40,
+   "height": 40,
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#d9643a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet",
+   "style_image": {
+    "url": "upload:3c257890-fa34-467e-81ee-b8e928b8e55c"
+   },
+   "seed": 9
+  }
+ },
+ "7309c078-98cc-5a8d-b6be-51c0b1637978": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. one very small rust-red squirrel sitting upright holding a nut, with a big bushy tail curled up behind its back, a cream belly, a small round ear and a dark eye, only about 11 pixels tall, side view facing right, sitting on the bottom edge with empty space above it, no ground, transparent background",
+   "width": 16,
+   "height": 16,
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#d9643a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet",
+   "style_image": {
+    "url": "upload:3c257890-fa34-467e-81ee-b8e928b8e55c"
+   },
+   "seed": 5
+  }
+ },
+ "d5e3cfda-b012-5c5a-9f78-f3f18e730e04": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:347821ca-b3f5-4ffb-81ef-2c4fff39a498",
+   "description": "the same sandstone slab, exactly as tall and as wide as it is now, with its top edge kept on exactly the same pixel row. Add two deep dark brown jagged cracks splitting down through the stone from the top edge to the bottom, and one tiny green sprout with two leaves growing out of one crack. Keep everything else unchanged: same colors, same strata lines, full width, bottom rows unchanged, transparent above. Pixel art, same style",
+   "seed": 11
+  }
+ },
+ "80091e70-db12-50ba-969d-a39c3c0647c1": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:347821ca-b3f5-4ffb-81ef-2c4fff39a498",
+   "description": "the same sandstone slab broken into four separate blocks with narrow empty gaps running from the top edge to the bottom edge between them, the blocks slightly tilted and uneven, a few small chips of stone on top. Same top height, same colors, same strata lines, same total width, transparent above and in the gaps. Pixel art, same style",
+   "seed": 11
+  }
+ },
+ "f363a29a-8942-5e27-ab73-909978341670": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. nine separate tiny plump moths arranged in a 3 by 3 grid with clear empty space between them, not touching. Each one a chubby rounded furry tan-brown moth body held level, with two short broad triangular wings raised straight up above its back, a rust-orange band across the wings, cream stripes on the body and two small antennae at the front. Round and soft like a bumblebee: not a bird, not a plane, no beak, no tail. Each only about 9 pixels wide, all side view facing right, transparent background",
+   "width": 40,
+   "height": 40,
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#d9643a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet",
+   "style_image": {
+    "url": "upload:3c257890-fa34-467e-81ee-b8e928b8e55c"
+   },
+   "seed": 21
+  }
+ },
+ "0af1d5f4-a962-578f-bae2-586dc7145249": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:347821ca-b3f5-4ffb-81ef-2c4fff39a498",
+   "description": "the same sandstone slab, exactly as tall and as wide as it is now, with its top edge kept on exactly the same pixel row. Remove the two dark vertical lines and all the small vertical notches so the slab is one unbroken piece of layered stone: only long thin horizontal darker brown strata lines running the full width, and add a flat 1 pixel pale cream highlight along the top edge. Keep the same tan and brown colours and the same dark bottom rows, full width, transparent above. Pixel art, same style",
+   "seed": 11
+  }
+ },
+ "6e39423c-bc05-51e9-b015-4ad548180aa3": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. nine separate tiny sphinx moths arranged in a 3 by 3 grid with clear empty space between them, not touching. Each moth is shown with its wings spread wide open like a pinned moth, tilted to fly toward the right: two long narrow pointed gray-brown front wings with a pale cream stripe, two small bright rust-orange hind wings behind them, a thick tapered brown body with cream bands in the middle and two short antennae. Clearly an insect with a symmetrical triangular wing shape, not a bird. Each only about 10 pixels wide, transparent background",
+   "width": 40,
+   "height": 40,
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#d9643a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet",
+   "style_image": {
+    "url": "upload:3c257890-fa34-467e-81ee-b8e928b8e55c"
+   },
+   "seed": 33
+  }
+ },
+ "70a5d1bc-d90a-5de5-9abf-c268fdac26d5": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:92e2afcb-f077-4596-91b3-ceb6d3af3dc9",
+   "description": "the same sandstone slab, exactly as tall and as wide as it is now, with its top edge kept on exactly the same pixel row. Add two deep dark brown jagged cracks splitting down through the stone from the top edge to the bottom, and one tiny bright green sprout with two leaves growing up out of one crack. Keep everything else unchanged: same colors, same strata lines, full width, bottom rows unchanged, transparent above. Pixel art, same style",
+   "seed": 11
+  }
+ },
+ "bb83e3e7-2dae-547f-8e6b-2ba1771b7787": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:92e2afcb-f077-4596-91b3-ceb6d3af3dc9",
+   "description": "the same sandstone slab broken into four separate rough boulders of layered stone with narrow empty gaps running from the top edge to the bottom edge between them, the pieces uneven with chipped rounded corners, a few small stone chips lying on top. Same top height, same colors, same strata lines, same total width, transparent above and in the gaps. Pixel art, same style",
+   "seed": 11
+  }
+ }
+}

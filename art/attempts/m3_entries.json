@@ -1,0 +1,723 @@
+[
+ {
+  "id": "bg_gravel_pit_barren",
+  "milestone": "M3",
+  "size": [
+   256,
+   144
+  ],
+  "anchor": "full",
+  "transparent": false,
+  "file": "public/assets/backdrops/gravel_pit_barren.png",
+  "prompt": "wide backdrop of an abandoned gravel quarry seen from the side, flat-on with no perspective: pale overcast gray sky, stepped gray-tan quarry walls with ledges behind, a rusted steel hopper tower and a long sloped conveyor belt, cone-shaped heaps of gray gravel, no plants and no green anywhere. A dead-flat perfectly straight horizontal ground line across the full width about two thirds of the way down the image. Everything below the line is one plain flat band of dark compacted earth with no objects, filling the image to the bottom edge. Empty foreground, muted grays, dusty tan and rust, lifeless",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "bg_gravel_pit_alive",
+  "milestone": "M3",
+  "size": [
+   256,
+   144
+  ],
+  "anchor": "full",
+  "transparent": false,
+  "editOf": "bg_gravel_pit_barren",
+  "file": "public/assets/backdrops/gravel_pit_alive.png",
+  "prompt": "the same scene restored to life: clear blue sky with soft clouds, the quarry ledges grown over with pale sage-green bushes and yellow and magenta wildflowers, a small blue pond on the quarry floor in the distance, green vines on the rusted hopper tower, a few small birds flying. Keep the quarry walls, the hopper tower, the conveyor and the gravel heaps exactly the same shape and position. Keep the same composition with every object in exactly the same position and the same dead-flat ground line at the same height; the earth below the line is one plain flat band of rich brown with no objects and no plants. Pixel art, same style",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "bg_dry_wash_barren",
+  "milestone": "M3",
+  "size": [
+   256,
+   144
+  ],
+  "anchor": "full",
+  "transparent": false,
+  "file": "public/assets/backdrops/dry_wash_barren.png",
+  "prompt": "wide backdrop of a dry desert riverbed seen from the side, flat-on with no perspective: hazy pale sky, low eroded sandy tan banks with layered sediment behind, a broken gray concrete culvert pipe sticking out of the bank, one dead leafless cottonwood tree snag with bare gray branches, scattered dry boulders and pale sand, no plants and no green anywhere. A dead-flat perfectly straight horizontal ground line across the full width about two thirds of the way down the image. Everything below the line is one plain flat band of dark compacted earth with no objects, filling the image to the bottom edge. Empty foreground, dusty tans and grays, lifeless",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "bg_dry_wash_alive",
+  "milestone": "M3",
+  "size": [
+   256,
+   144
+  ],
+  "anchor": "full",
+  "transparent": false,
+  "editOf": "bg_dry_wash_barren",
+  "file": "public/assets/backdrops/dry_wash_alive.png",
+  "prompt": "the same scene restored to life: clear blue sky with soft clouds, the cottonwood tree in full green leaf, the sandy banks covered in green grass and bushes, a thin thread of blue water running along the riverbed far back, a few small birds. Keep the banks, the culvert, the boulders and the tree trunk exactly the same shape and position. Keep the same composition with every object in exactly the same position and the same dead-flat ground line at the same height; the earth below the line is one plain flat band of rich brown with no objects and no plants. Pixel art, same style",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "bg_salt_flat_barren",
+  "milestone": "M3",
+  "size": [
+   256,
+   144
+  ],
+  "anchor": "full",
+  "transparent": false,
+  "file": "public/assets/backdrops/salt_flat_barren.png",
+  "prompt": "wide backdrop of an endless white salt pan seen from the side, flat-on with no perspective: washed-out pale sky, a dead-flat far horizon with a low line of gray distant mountains, the white-cream salt crust with dark polygon crack lines stretching back to the horizon, a line of leaning weathered gray wooden posts, no plants and no green anywhere. A dead-flat perfectly straight horizontal ground line across the full width about two thirds of the way down the image. Everything below the line is one plain flat band of dark compacted earth with no objects, filling the image to the bottom edge. Empty foreground, white, cream and pale gray, lifeless",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "bg_salt_flat_alive",
+  "milestone": "M3",
+  "size": [
+   256,
+   144
+  ],
+  "anchor": "full",
+  "transparent": false,
+  "editOf": "bg_salt_flat_barren",
+  "file": "public/assets/backdrops/salt_flat_alive.png",
+  "prompt": "the same scene restored to life: soft blue sky with a few clouds, a shallow blue mirror of water lying along the far horizon below the mountains, low red and green salt-marsh plants growing in patches on the salt, a few white wading birds standing in the distance. Keep the mountains, the horizon and the wooden posts exactly the same shape and position. Keep the same composition with every object in exactly the same position and the same dead-flat ground line at the same height; the earth below the line is one plain flat band of rich brown with no objects and no plants. Pixel art, same style",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "bg_burn_scar_barren",
+  "milestone": "M3",
+  "size": [
+   256,
+   144
+  ],
+  "anchor": "full",
+  "transparent": false,
+  "file": "public/assets/backdrops/burn_scar_barren.png",
+  "prompt": "wide backdrop of a hillside after a wildfire seen from the side, flat-on with no perspective: smoky gray sky with a faint rust tint near the horizon, a gentle slope covered in pale gray ash, many black standing dead tree trunks with a few bare burnt branches, a burnt broken wooden fence line, no leaves, no plants and no green anywhere. A dead-flat perfectly straight horizontal ground line across the full width about two thirds of the way down the image. Everything below the line is one plain flat band of dark compacted earth with no objects, filling the image to the bottom edge. Empty foreground, black, ash gray and a little rust, lifeless",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "bg_burn_scar_alive",
+  "milestone": "M3",
+  "size": [
+   256,
+   144
+  ],
+  "anchor": "full",
+  "transparent": false,
+  "editOf": "bg_burn_scar_barren",
+  "file": "public/assets/backdrops/burn_scar_alive.png",
+  "prompt": "the same scene restored to life: clear blue sky with soft clouds, the same black burnt tree trunks still standing, fresh bright green growth covering the ash between them, tall magenta fireweed flowers, young green saplings. Keep every black trunk, the slope and the fence exactly the same shape and position. Keep the same composition with every object in exactly the same position and the same dead-flat ground line at the same height; the earth below the line is one plain flat band of rich brown with no objects and no plants. Pixel art, same style",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "bg_mesa_barren",
+  "milestone": "M3",
+  "size": [
+   256,
+   144
+  ],
+  "anchor": "full",
+  "transparent": false,
+  "file": "public/assets/backdrops/mesa_barren.png",
+  "prompt": "wide backdrop of the flat top of a high rock mesa seen from the side, flat-on with no perspective: a huge pale washed-out sky filling most of the image, far flat-topped buttes very low on the horizon, bare windswept tan and rust sandstone rock with a few loose stones, one small stone cairn, no plants and no green anywhere. A dead-flat perfectly straight horizontal ground line across the full width about two thirds of the way down the image. Everything below the line is one plain flat band of dark compacted earth with no objects, filling the image to the bottom edge. Empty foreground, pale tan, gray and dull rust, lifeless",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "bg_mesa_alive",
+  "milestone": "M3",
+  "size": [
+   256,
+   144
+  ],
+  "anchor": "full",
+  "transparent": false,
+  "editOf": "bg_mesa_barren",
+  "file": "public/assets/backdrops/mesa_alive.png",
+  "prompt": "the same scene restored to life: warm blue sky with soft clouds and one hawk soaring high, a dark green juniper tree and a flowering green cactus with magenta flowers growing beside the stone cairn, green scrub on the far buttes. Keep the buttes, the rock and the cairn exactly the same shape and position. Keep the same composition with every object in exactly the same position and the same dead-flat ground line at the same height; the earth below the line is one plain flat band of rich brown with no objects and no plants. Pixel art, same style",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "gravel_intact",
+  "milestone": "M3",
+  "size": [
+   40,
+   16
+  ],
+  "anchor": "40x16",
+  "transparent": true,
+  "file": "public/assets/ground/gravel_intact.png",
+  "prompt": "replace the asphalt slab with a hard packed crust of gray quarry gravel seen from the side, in exactly the same position and size: no yellow line, a flat 1 pixel light gray top edge, below it tightly packed small rounded pebbles and gravel stones in light, mid and dark gray with a few tan stones, darker gray bottom rows. Keep the perfectly straight flat top edge, full width, same height, transparent above",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "gravel_cracked",
+  "milestone": "M3",
+  "size": [
+   40,
+   16
+  ],
+  "anchor": "40x16",
+  "transparent": true,
+  "editOf": "gravel_intact",
+  "file": "public/assets/ground/gravel_cracked.png",
+  "prompt": "the same gravel crust in the same position and size, keep the whole crust, with two deep dark cracks splitting down through it and a tiny green sprout growing in one crack. Same flat top edge, same colors, full width, transparent above",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "gravel_broken",
+  "milestone": "M3",
+  "size": [
+   40,
+   16
+  ],
+  "anchor": "40x16",
+  "transparent": true,
+  "editOf": "gravel_intact",
+  "file": "public/assets/ground/gravel_broken.png",
+  "prompt": "the same gravel crust broken up into a loose scattered heap: separate piles of pebbles with narrow empty gaps cut down through the bed between them, a few loose stones on top. Same top height, same colors, same total width, transparent above and in the gaps",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "sand_intact",
+  "milestone": "M3",
+  "size": [
+   40,
+   16
+  ],
+  "anchor": "40x16",
+  "transparent": true,
+  "file": "public/assets/ground/sand_intact.png",
+  "prompt": "replace the asphalt slab with a sun-baked crust of dry tan river sand seen from the side, in exactly the same position and size: no yellow line, a flat 1 pixel pale cream top edge, below it smooth light tan sand with thin darker tan horizontal ripple lines and a few small pebbles, darker brown bottom rows. Keep the perfectly straight flat top edge, full width, same height, transparent above",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "sand_cracked",
+  "milestone": "M3",
+  "size": [
+   40,
+   16
+  ],
+  "anchor": "40x16",
+  "transparent": true,
+  "editOf": "sand_intact",
+  "file": "public/assets/ground/sand_cracked.png",
+  "prompt": "the same sand crust in the same position and size, keep the whole crust, with two deep dark cracks splitting down through it and a tiny green sprout growing in one crack. Same flat top edge, same colors, full width, transparent above",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "sand_broken",
+  "milestone": "M3",
+  "size": [
+   40,
+   16
+  ],
+  "anchor": "40x16",
+  "transparent": true,
+  "editOf": "sand_intact",
+  "file": "public/assets/ground/sand_broken.png",
+  "prompt": "the same sand crust broken into four separate crumbling blocks with narrow empty gaps running from the top edge to the bottom edge between them, loose sand grains on top. Same top height, same colors, same total width, transparent above and in the gaps",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "salt_intact",
+  "milestone": "M3",
+  "size": [
+   40,
+   16
+  ],
+  "anchor": "40x16",
+  "transparent": true,
+  "file": "public/assets/ground/salt_intact.png",
+  "prompt": "replace the asphalt slab with a white salt crust seen from the side, in exactly the same position and size: no yellow line, a flat 1 pixel bright cream-white top edge, below it a thick layer of pale cream and light gray salt with thin gray polygon crack lines, then a band of tan mud at the bottom rows. Keep the perfectly straight flat top edge, full width, same height, transparent above",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "salt_cracked",
+  "milestone": "M3",
+  "size": [
+   40,
+   16
+  ],
+  "anchor": "40x16",
+  "transparent": true,
+  "editOf": "salt_intact",
+  "file": "public/assets/ground/salt_cracked.png",
+  "prompt": "the same salt crust in the same position and size, keep the whole crust, with two deep dark cracks splitting down through it and a tiny green sprout growing in one crack. Same flat top edge, same colors, full width, transparent above",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "salt_broken",
+  "milestone": "M3",
+  "size": [
+   40,
+   16
+  ],
+  "anchor": "40x16",
+  "transparent": true,
+  "editOf": "salt_intact",
+  "file": "public/assets/ground/salt_broken.png",
+  "prompt": "the same salt crust broken into four separate plates with narrow empty gaps running from the top edge to the bottom edge between them, one plate tilted a little. Same top height, same colors, same total width, transparent above and in the gaps",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "ash_intact",
+  "milestone": "M3",
+  "size": [
+   40,
+   16
+  ],
+  "anchor": "40x16",
+  "transparent": true,
+  "file": "public/assets/ground/ash_intact.png",
+  "prompt": "replace the asphalt slab with a layer of wildfire ash seen from the side, in exactly the same position and size: no yellow line, a flat 1 pixel mid gray top edge, below it dark gray and black ash with pale gray flecks and a few short charred black sticks lying in it, almost black bottom rows. Keep the perfectly straight flat top edge, full width, same height, transparent above",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "ash_cracked",
+  "milestone": "M3",
+  "size": [
+   40,
+   16
+  ],
+  "anchor": "40x16",
+  "transparent": true,
+  "editOf": "ash_intact",
+  "file": "public/assets/ground/ash_cracked.png",
+  "prompt": "the same ash layer in the same position and size, keep the whole layer, with two deep cracks splitting down through it showing brown soil and a tiny bright green sprout growing in one crack. Same flat top edge, same colors, full width, transparent above",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "ash_broken",
+  "milestone": "M3",
+  "size": [
+   40,
+   16
+  ],
+  "anchor": "40x16",
+  "transparent": true,
+  "editOf": "ash_intact",
+  "file": "public/assets/ground/ash_broken.png",
+  "prompt": "the same ash layer broken up into separate low heaps with narrow empty gaps cut down through it between them, charred sticks scattered. Same top height, same colors, same total width, transparent above and in the gaps",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "rock_intact",
+  "milestone": "M3",
+  "size": [
+   40,
+   16
+  ],
+  "anchor": "40x16",
+  "transparent": true,
+  "file": "public/assets/ground/rock_intact.png",
+  "prompt": "replace the asphalt slab with a slab of bare sandstone caprock seen from the side, in exactly the same position and size: no yellow line, a flat 1 pixel pale tan top edge, below it solid tan and rust-orange sandstone with thin horizontal darker brown strata lines, dark brown bottom rows. Keep the perfectly straight flat top edge, full width, same height, transparent above",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "rock_cracked",
+  "milestone": "M3",
+  "size": [
+   40,
+   16
+  ],
+  "anchor": "40x16",
+  "transparent": true,
+  "editOf": "rock_intact",
+  "file": "public/assets/ground/rock_cracked.png",
+  "prompt": "the same sandstone slab in the same position and size, keep the whole slab, with two deep dark cracks splitting down through it and a tiny green sprout growing in one crack. Same flat top edge, same colors, full width, transparent above",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "rock_broken",
+  "milestone": "M3",
+  "size": [
+   40,
+   16
+  ],
+  "anchor": "40x16",
+  "transparent": true,
+  "editOf": "rock_intact",
+  "file": "public/assets/ground/rock_broken.png",
+  "prompt": "the same sandstone slab broken into four separate blocks with narrow empty gaps running from the top edge to the bottom edge between them. Same top height, same colors, same total width, transparent above and in the gaps",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "patch_scrub_3",
+  "milestone": "M3",
+  "size": [
+   40,
+   64
+  ],
+  "anchor": "40x56",
+  "transparent": true,
+  "file": "public/assets/patches/scrub_3.png",
+  "prompt": "a full-grown stand of dry-country desert scrub growing from the bottom edge of the canvas and filling most of the canvas height: one gnarled mesquite tree with a twisted dark brown trunk and a small feathery green canopy, pale silver-green sagebrush clumps and one round green barrel cactus at its base, tufts of tan dry grass, transparent background",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "patch_scrub_2",
+  "milestone": "M3",
+  "size": [
+   40,
+   64
+  ],
+  "anchor": "40x56",
+  "transparent": true,
+  "editOf": "patch_scrub_3",
+  "file": "public/assets/patches/scrub_2.png",
+  "prompt": "the same spot half grown, with no tree yet: remove the mesquite tree completely, leaving knee-high pale silver-green sagebrush clumps and one young round green cactus about 30 pixels tall in total, a little tan dry grass, on the same dirt base",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "patch_scrub_1",
+  "milestone": "M3",
+  "size": [
+   40,
+   64
+  ],
+  "anchor": "40x56",
+  "transparent": true,
+  "editOf": "patch_scrub_3",
+  "file": "public/assets/patches/scrub_1.png",
+  "prompt": "the same spot just planted: remove the tree, the bushes and the cactus, leaving three tiny pale silver-green sagebrush seedlings about 10 pixels tall in bare tan dirt",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "org_biocrust",
+  "milestone": "M3",
+  "size": [
+   16,
+   16
+  ],
+  "anchor": "16",
+  "transparent": true,
+  "file": "public/assets/organisms/biocrust.png",
+  "prompt": "a low lumpy patch of dark living soil crust, dark brown and black bumps with a few tiny green and rust-orange lichen dots, only 5 pixels tall and the full width, hugging the bottom edge, transparent background",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "org_sagebrush",
+  "milestone": "M3",
+  "size": [
+   16,
+   16
+  ],
+  "anchor": "16",
+  "transparent": true,
+  "file": "public/assets/organisms/sagebrush.png",
+  "prompt": "one small rounded pale silver-green sagebrush bush on a short gray woody stem, growing from the bottom edge, transparent background",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "org_succulent",
+  "milestone": "M3",
+  "size": [
+   16,
+   16
+  ],
+  "anchor": "16",
+  "transparent": true,
+  "file": "public/assets/organisms/succulent.png",
+  "prompt": "one small round barrel cactus, mid green with vertical ribs and cream spines and one magenta flower on top, growing from the bottom edge, transparent background",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "org_mesquite",
+  "milestone": "M3",
+  "size": [
+   16,
+   16
+  ],
+  "anchor": "16",
+  "transparent": true,
+  "file": "public/assets/organisms/mesquite.png",
+  "prompt": "one small gnarled mesquite tree with a twisted dark brown trunk, a flat feathery green canopy and a few yellow seed pods hanging from it, growing from the bottom edge, transparent background",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "icon_org_biocrust",
+  "milestone": "M3",
+  "size": [
+   32,
+   32
+  ],
+  "anchor": "32",
+  "transparent": true,
+  "file": "public/assets/icons/org_biocrust.png",
+  "prompt": "game icon: a lumpy mound of dark living soil crust, dark brown bumps dotted with tiny green and rust-orange lichen, centered, transparent background",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "icon_org_sagebrush",
+  "milestone": "M3",
+  "size": [
+   32,
+   32
+  ],
+  "anchor": "32",
+  "transparent": true,
+  "file": "public/assets/icons/org_sagebrush.png",
+  "prompt": "game icon: a rounded pale silver-green sagebrush bush on a short gray woody stem, centered, transparent background",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "icon_org_succulents",
+  "milestone": "M3",
+  "size": [
+   32,
+   32
+  ],
+  "anchor": "32",
+  "transparent": true,
+  "file": "public/assets/icons/org_succulents.png",
+  "prompt": "game icon: a round barrel cactus, mid green with vertical ribs and cream spines and one magenta flower on top, centered, transparent background",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "icon_org_mesquite",
+  "milestone": "M3",
+  "size": [
+   32,
+   32
+  ],
+  "anchor": "32",
+  "transparent": true,
+  "file": "public/assets/icons/org_mesquite.png",
+  "prompt": "game icon: a gnarled mesquite tree with a twisted dark brown trunk, a flat feathery green canopy and yellow seed pods, centered, transparent background",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "icon_hab_scrub",
+  "milestone": "M3",
+  "size": [
+   32,
+   32
+  ],
+  "anchor": "32",
+  "transparent": true,
+  "file": "public/assets/icons/hab_scrub.png",
+  "prompt": "game icon: a round badge with a dark rim showing tan desert ground with a pale silver-green sagebrush bush and a small green cactus, centered, transparent background",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "icon_res_links",
+  "milestone": "M3",
+  "size": [
+   16,
+   16
+  ],
+  "anchor": "16",
+  "transparent": true,
+  "file": "public/assets/icons/res_links.png",
+  "prompt": "game icon: two chain links joined together, sky blue metal with a cream highlight and a dark blue outline, centered, transparent background",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "icon_site_gravel_pit",
+  "milestone": "M3",
+  "size": [
+   32,
+   32
+  ],
+  "anchor": "32",
+  "transparent": true,
+  "file": "public/assets/icons/site_gravel_pit.png",
+  "prompt": "Keep the dark gray rounded-square badge frame exactly the same, complete on all four sides. Change only the picture inside the frame: remove the water tank, antenna and rooftop, and show instead a gravel quarry: pale gray sky at the top, a stepped gray-tan quarry wall behind, and two cone-shaped heaps of gray gravel on flat gray ground along the bottom. Clean readable shapes, no text, transparent background outside the frame.",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "icon_site_dry_wash",
+  "milestone": "M3",
+  "size": [
+   32,
+   32
+  ],
+  "anchor": "32",
+  "transparent": true,
+  "file": "public/assets/icons/site_dry_wash.png",
+  "prompt": "Keep the dark gray rounded-square badge frame exactly the same, complete on all four sides. Change only the picture inside the frame: remove the water tank, antenna and rooftop, and show instead a dry desert riverbed: pale blue sky at the top, low tan sandy banks on the left and right, and a pale cream dry sandy riverbed winding away between them to the horizon. Clean readable shapes, no text, transparent background outside the frame.",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "icon_site_salt_flat",
+  "milestone": "M3",
+  "size": [
+   32,
+   32
+  ],
+  "anchor": "32",
+  "transparent": true,
+  "file": "public/assets/icons/site_salt_flat.png",
+  "prompt": "Keep the dark gray rounded-square badge frame exactly the same, complete on all four sides. Change only the picture inside the frame: remove the water tank, antenna and rooftop, and show instead a salt flat: pale blue sky over a perfectly flat far horizon with a thin line of gray mountains, and white-cream salt ground with dark polygon crack lines filling the lower half. Clean readable shapes, no text, transparent background outside the frame.",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "icon_site_burn_scar",
+  "milestone": "M3",
+  "size": [
+   32,
+   32
+  ],
+  "anchor": "32",
+  "transparent": true,
+  "file": "public/assets/icons/site_burn_scar.png",
+  "prompt": "Keep the dark gray rounded-square badge frame exactly the same, complete on all four sides. Change only the picture inside the frame: remove the water tank, antenna and rooftop, and show instead a burnt forest: a smoky pale gray sky, three black burnt bare tree trunks standing upright, and flat gray ash ground along the bottom. Clean readable shapes, no text, transparent background outside the frame.",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "icon_site_mesa",
+  "milestone": "M3",
+  "size": [
+   32,
+   32
+  ],
+  "anchor": "32",
+  "transparent": true,
+  "file": "public/assets/icons/site_mesa.png",
+  "prompt": "Keep the dark gray rounded-square badge frame exactly the same, complete on all four sides. Change only the picture inside the frame: remove the water tank, antenna and rooftop, and show instead a desert mesa: pale blue sky, one big flat-topped rust-orange rock butte with steep sides in the middle, and flat tan ground along the bottom. Clean readable shapes, no text, transparent background outside the frame.",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "animal_hawkMoths",
+  "milestone": "M3",
+  "size": [
+   16,
+   16
+  ],
+  "anchor": "16",
+  "transparent": true,
+  "file": "public/assets/animals/hawk_moths.png",
+  "prompt": "nine separate small hawk moths arranged in a 3 by 3 grid with clear empty space between them, not touching. Each one hovering in flight with a thick gray-brown furry body, two narrow gray-brown front wings held up and two smaller rust-orange and cream hind wings spread, a long thin straight tongue at the front, only about 9 pixels wide, all side view facing right, transparent background",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "animal_darklings",
+  "milestone": "M3",
+  "size": [
+   16,
+   16
+  ],
+  "anchor": "16",
+  "transparent": true,
+  "file": "public/assets/animals/darklings.png",
+  "prompt": "nine separate small black darkling beetles arranged in a 3 by 3 grid with clear empty space between them, not touching. Each one seen from the side doing a headstand: a long oval matte black body tilted with the head down low at the right and the tail end raised high at the left, a dark gray highlight on the back, six tiny thin legs, only about 8 pixels long, all facing right, no ground, transparent background",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "animal_quail",
+  "milestone": "M3",
+  "size": [
+   16,
+   16
+  ],
+  "anchor": "16",
+  "transparent": true,
+  "file": "public/assets/animals/quail.png",
+  "prompt": "nine separate tiny quail arranged in a 3 by 3 grid with clear empty space between them, not touching. Each one standing, plump round gray-brown body, cream-streaked belly, a dark face and one curled black head plume bending forward over the beak, short legs, only about 9 pixels long and 9 pixels tall, all side view facing right, no ground, transparent background",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "animal_jackrabbits",
+  "milestone": "M3",
+  "size": [
+   16,
+   16
+  ],
+  "anchor": "16",
+  "transparent": true,
+  "file": "public/assets/animals/jackrabbits.png",
+  "prompt": "one tan jackrabbit sitting up on its haunches with two very long upright black-tipped ears, a lean body, a dark eye and a small tail, about 14 pixels tall including the ears, side view facing right, on the bottom edge, no ground, transparent background",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "animal_lizards",
+  "milestone": "M3",
+  "size": [
+   16,
+   16
+  ],
+  "anchor": "16",
+  "transparent": true,
+  "file": "public/assets/animals/lizards.png",
+  "prompt": "four separate small lizards arranged in a 2 by 2 grid with clear empty space between them, not touching. Each one seen from the side, low to the ground: a slim tan body with rust-orange bands on the back, head raised a little at the right with a dark eye, four short bent legs and a long thin tail trailing to the left, about 11 pixels long and 4 pixels tall, all facing right, no ground, no shadow, transparent background",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "animal_coyote",
+  "milestone": "M3",
+  "size": [
+   24,
+   16
+  ],
+  "anchor": "16",
+  "transparent": true,
+  "file": "public/assets/animals/coyote.png",
+  "prompt": "one lean gray-tan coyote standing on four thin legs, tall pointed ears, a narrow muzzle, a cream chest and a bushy tail hanging down, about 20 pixels long, side view facing right, on the bottom edge, transparent background",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "music_dry_barren",
+  "milestone": "M3",
+  "kind": "music",
+  "file": "public/assets/audio/music_dry_barren.mp3",
+  "prompt": "Sparse, wide and lonely desert ambient: slow slide guitar notes with long reverb ring out over soft wind, a distant low drone holds underneath, calm and a little desolate, with an even level from start to finish and a soft held note at the end.",
+  "status": "todo",
+  "pixellabId": null
+ },
+ {
+  "id": "music_dry_alive",
+  "milestone": "M3",
+  "kind": "music",
+  "file": "public/assets/audio/music_dry_alive.mp3",
+  "prompt": "Warm, cozy desert-evening acoustic game theme: a fingerpicked nylon guitar carries a gentle rolling pattern, a soft hand drum and shaker keep an easy pulse, a wooden flute plays the melody, and quail and songbird calls run throughout. Hopeful and relaxed, with an even level from start to finish and a soft held chord at the end.",
+  "status": "todo",
+  "pixellabId": null
+ }
+]

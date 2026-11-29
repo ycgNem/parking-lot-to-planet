@@ -1,0 +1,3366 @@
+{
+ "f4804598-3441-5f1f-a717-40ace507b4a0": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. one small brown sparrow standing, cream belly, short beak, about 10 pixels long, side view facing right, on the bottom edge, transparent background",
+   "width": 16,
+   "height": 16,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:686ce2e3-be25-4725-9cf4-761e86ad94c3"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "8ecb162b-0ce8-5b0f-be16-9354b66db51f": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. game icon: a diamond-shaped badge with a dark rim showing a bee over a yellow flower, centered, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "5ef9ab92-59f5-5754-a44c-81027048e8b3": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. a solid flat slab of dark gray roofing felt with a top layer of pale gravel, seen from the side, spanning the full canvas width, lighter top edge, transparent background",
+   "width": 40,
+   "height": 16,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:ddae1f10-b520-4de8-9570-73d29e29af49"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "159d5a33-caac-510b-9b6e-605a5f3e2a8d": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:2c67a518-99f8-40b0-8507-5cf7ba67c222",
+   "description": "the same flat slab in the same position and size, but made of dark gray roofing felt instead of asphalt: replace the yellow line with a flat 1 pixel pale cream gravel top edge, then a light gray gravel layer speckled with small pebbles, then smooth dark gray bitumen felt with a few horizontal seams. Keep the perfectly straight flat top edge, full width, same height, transparent above",
+   "no_background": true
+  }
+ },
+ "82efe9f4-7978-5f10-9759-f1b76ca41e65": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. a solid flat rectangular slab of dark gray roofing felt seen from the side, spanning the full canvas width, perfectly straight flat top edge with a thin even 2 pixel layer of pale gray gravel pebbles on top, smooth dark gray felt below with a few seams, empty transparent strip above the slab, transparent background",
+   "width": 40,
+   "height": 16,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:ddae1f10-b520-4de8-9570-73d29e29af49"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "5cab15ce-267f-5b3c-aa30-ca8b3767978b": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. one tiny house sparrow standing, warm brown back and wing with darker brown streaks, gray-brown cap, pale cream belly, short dark beak, dark eye, thin dark legs, no yellow and no green. Very small: about 10 pixels long and 8 pixels tall, with empty space above it, side view facing right, standing on the bottom edge, transparent background",
+   "width": 16,
+   "height": 16,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:686ce2e3-be25-4725-9cf4-761e86ad94c3"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "021c0c84-a892-50d2-9e9d-4d330abd5526": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. game icon: a large diamond-shaped badge (a square turned 45 degrees) filling the whole canvas with its four points touching the canvas edges, thick dark gray rim, inside it a striped honey bee with pale wings hovering over a yellow flower against blue sky and green leaves, centered, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "ecd4eee0-b4b6-5886-989d-921563602574": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. wide backdrop of a flat city apartment rooftop seen from the side, flat-on with no perspective: overcast pale gray sky, a low brick parapet wall, a rusty water tank on legs, two metal vents and a tangle of antennas, gray tower blocks in the distance. A dead-flat perfectly straight horizontal ground line across the full width about two thirds of the way down the image. Everything below the line is the building itself cut open in cross-section: a plain dark gray concrete roof slab band on top, then plain rows of dull red-brown brick with no windows and no objects, filling the image to the bottom edge. Empty roof surface, muted grays, lifeless",
+   "width": 256,
+   "height": 176,
+   "no_background": false,
+   "style_image": {
+    "url": "upload:30afed24-5e5e-433c-83e2-31526a479e51"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "35df4c93-380e-5074-8ba6-34891c16dc3c": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. wide backdrop of an abandoned factory lot seen from the side, flat-on with no perspective: hazy yellow-gray sky, a derelict brick factory with broken windows and one tall smokestack, two rusted storage tanks, a leaning chain-link fence with a faded blank warning sign shape, dead bare trees. A dead-flat perfectly straight horizontal ground line across the full width about two thirds of the way down the image. Everything below the line is one plain flat band of very dark stained earth with no objects, filling the image to the bottom edge. Empty foreground, rust and gray, lifeless",
+   "width": 256,
+   "height": 176,
+   "no_background": false,
+   "style_image": {
+    "url": "upload:30afed24-5e5e-433c-83e2-31526a479e51"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "e57b3fd0-cea9-515f-a511-2acc95bd16b0": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. wide backdrop of a disused railway yard seen from the side, flat-on with no perspective: overcast pale gray sky, two rusted freight wagons on a siding, a signal gantry with dead lamps, wooden power poles with sagging wires, a long low engine shed, distant gray city. A dead-flat perfectly straight horizontal ground line across the full width about two thirds of the way down the image. Everything below the line is one plain flat band of dark compacted earth with no objects, filling the image to the bottom edge. Empty foreground, muted grays and rust, lifeless",
+   "width": 256,
+   "height": 176,
+   "no_background": false,
+   "style_image": {
+    "url": "upload:30afed24-5e5e-433c-83e2-31526a479e51"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "2abe89ec-5798-5a66-acd8-96c85128e0a6": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "source_image_id": "35df4c93-380e-5074-8ba6-34891c16dc3c",
+   "description": "the same scene with exactly the same composition, buildings, tanks, fence, sign, trees and the same flat ground line, but completely lifeless: remove every green plant. All green weeds, grass and bushes become dry dead brown stalks, bare gray gravel or rubble. No green pixels anywhere. Keep the flat plain dark earth band below the ground line unchanged, pixel art, limited palette of grays, browns and rust"
+  }
+ },
+ "1fb7be86-b96f-5cae-bdfd-3888840972d2": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "source_image_id": "e57b3fd0-cea9-515f-a511-2acc95bd16b0",
+   "description": "the same scene with exactly the same composition, wagons, gantry, poles, wires, shed and the same flat ground line, but completely lifeless: remove every green plant. All green weeds, grass and the bush become bare gray gravel ballast or dry dead brown stalks. No green pixels anywhere. Everything below the straight ground line becomes one plain flat band of dark brown compacted earth with no texture and no objects, pixel art, limited palette of grays, browns and rust"
+  }
+ },
+ "eb645357-a8fd-51bb-89cd-eb595b1ab1b3": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "source_image_id": "ecd4eee0-b4b6-5886-989d-921563602574",
+   "description": "the same scene with exactly the same composition, water tank, vents, antennas, skyline and the same flat gray concrete slab band, but the wall below the gray slab and the low parapet behind the roof are clearly made of brick, not wooden planks: a regular running-bond pattern of small dull red-brown bricks about 8 pixels wide and 4 pixels tall with dark mortar lines and staggered vertical joints in every row. No windows, no objects below the slab, pixel art, limited palette"
+  }
+ },
+ "8d437bf6-583f-5901-9bc2-f6d8cbbeb757": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:2c67a518-99f8-40b0-8507-5cf7ba67c222",
+   "description": "the same flat slab in the same position and size, but made of pale gray factory concrete instead of asphalt: no yellow line, a flat light cream-gray top edge, pale gray concrete below with two dark oil stains and one rust-orange streak running down, darker gray bottom rows. Keep the perfectly straight flat top edge, full width, same height, transparent above",
+   "no_background": true
+  }
+ },
+ "a5e6a3be-e9aa-5a2c-aea2-4314049a6fac": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:2c67a518-99f8-40b0-8507-5cf7ba67c222",
+   "description": "replace the asphalt slab with a railway track seen from the side, in exactly the same position and size: one straight continuous rust-brown steel rail running along the flat top edge across the full width, no yellow line, below it the square ends of dark brown wooden sleepers at regular intervals, bedded in gray gravel ballast stones that fill the rest down to the bottom edge. Keep the perfectly straight flat top edge, full width, same height, transparent above",
+   "no_background": true
+  }
+ },
+ "a27ac439-8866-5555-bf86-5aa91d06a1b8": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. four separate tiny house sparrows arranged in a 2 by 2 grid with clear empty space between them, not touching. Each one standing, warm brown back with darker streaks, gray-brown cap, pale cream belly, short dark beak, thin legs, about 10 pixels long, all side view facing right, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "fcbc0b1b-84ce-51b3-9f8a-14325e83a862": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. one tiny honey bee flying, yellow and dark stripes, pale wings, about 7 pixels wide, side view facing right, centered, transparent background",
+   "width": 16,
+   "height": 16,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:686ce2e3-be25-4725-9cf4-761e86ad94c3"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "1c1fddf6-1814-5420-884d-10fea8be422a": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. game icon: a rhombus badge, a square rotated 45 degrees with straight edges and four sharp points, 30 pixels wide and 30 pixels tall, with a dark gray rim, showing a bee over a yellow flower, centered, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "d4abb04b-169f-5ef3-9417-96fec3c3cb92": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:7b3be168-fca3-4bd9-81d8-a36b52d77542",
+   "description": "the same rooftop restored to life: clear blue sky with soft clouds, ivy trailing over the parapet, the water tank painted green with a vine on its legs, a small beehive box, birds on the antennas, distant towers with green roofs. Keep the same composition with every object in exactly the same position and the same flat gray roof slab line at the same height; the brick below is warmer and clean, with no objects and no plants below the slab. Pixel art, same style"
+  }
+ },
+ "66ba84e7-02cf-588f-92c5-5d286b1513ca": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:80520208-05dd-4659-aa05-c57e65bbe554",
+   "description": "the same scene restored to life: clear blue sky with soft clouds, the brick factory overgrown with ivy and a young tree growing from its roof, the tanks covered in vines, the fence gone green, leafy trees. Keep the same composition with every object in exactly the same position and the same dead-flat ground line at the same height; the earth below the line is one plain flat band of rich brown with no objects and no plants. Pixel art, same style"
+  }
+ },
+ "4a9456c6-b973-5914-ba1c-88c6476f9ff8": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:e16982a0-86f6-4d84-93b2-14474b38cbce",
+   "description": "the same scene restored to life: clear blue sky with soft clouds, the freight wagons overgrown with vines and wildflowers on their roofs, birds on the wires, the engine shed covered in ivy, trees on the horizon. Keep the same composition with every object in exactly the same position and the same dead-flat ground line at the same height; the earth below the line is one plain flat band of rich brown with no objects and no plants. Pixel art, same style"
+  }
+ },
+ "196efb06-01e3-5ae6-bd7d-1dbb88a7726b": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:0af54e8f-0b92-4546-bad1-db791c1141ae",
+   "description": "the same roof slab in the same position and size with two deep dark cracks running down through it and a tiny green sprout growing in one crack. Same flat top edge, same colors, transparent above",
+   "no_background": true
+  }
+ },
+ "a6b99304-49cb-59ad-bd8d-c5d53314538b": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:0af54e8f-0b92-4546-bad1-db791c1141ae",
+   "description": "the same roof slab broken into four separate chunks with clear empty transparent gaps between them, chunks slightly tilted. Same top height, same colors, same total width, transparent above and in the gaps",
+   "no_background": true
+  }
+ },
+ "b2b8e701-d15d-5461-9a2d-26309e50f133": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:2c67a518-99f8-40b0-8507-5cf7ba67c222",
+   "description": "the same flat slab in the same position and size, but made of pale gray factory concrete instead of asphalt: no yellow line, a flat light cream-gray top edge, smooth pale gray concrete below with two irregular dark gray oil stain blotches and one small rust-orange stain patch near the top, darker gray bottom rows. Keep the perfectly straight flat top edge, full width, same height, transparent above",
+   "no_background": true
+  }
+ },
+ "e1d13a03-173d-5280-8111-2b6d05dd60cd": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:2c67a518-99f8-40b0-8507-5cf7ba67c222",
+   "description": "replace the asphalt slab with a railway track seen from the side, in exactly the same position and size: one straight continuous steel rail along the flat top edge across the full width, 3 pixels tall, rust-orange highlight on its top row and dark rust-brown below, no yellow line. Under the rail the square ends of dark brown wooden sleepers at regular intervals, bedded in gray gravel ballast stones that fill the rest down to the bottom edge. Keep the perfectly straight flat top edge, full width, same height, transparent above",
+   "no_background": true
+  }
+ },
+ "bab03835-5ea0-513a-a937-477a7d3b8f1b": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. sixteen separate tiny honey bees arranged in a 4 by 4 grid with clear empty space between them, not touching. Each one flying, yellow and dark stripes, pale wings, only about 7 pixels wide, all side view facing right, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "9246e26c-8351-5d97-abbe-b4edd4089094": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. nine separate small cream-colored moths arranged in a 3 by 3 grid with clear empty space between them, not touching. Each one flying with wings spread, fuzzy body, only about 8 pixels wide, all side view facing right, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "78ff39c7-f307-5382-ae1d-592f9739529a": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. sixteen separate tiny gray woodlice arranged in a 4 by 4 grid with clear empty space between them, not touching. Each one with a domed segmented shell and tiny legs, only about 7 pixels long, all side view facing right, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "291a7a42-1f24-5a1f-8dd5-a3ef67d83d1e": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. nine separate small glossy dark beetles arranged in a 3 by 3 grid with clear empty space between them, not touching. Each one with a rounded shell with a blue sheen and short legs, only about 8 pixels long, all side view facing right, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "fa415198-2f84-5ba5-b64d-ed6ba084e03d": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. nine separate small snails arranged in a 3 by 3 grid with clear empty space between them, not touching. Each one with a rust-orange spiral shell, a cream body and two eye stalks, only about 9 pixels long, all side view facing right, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "3b32d670-3bc3-5459-bcad-253109f66579": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. nine separate small bright green frogs arranged in a 3 by 3 grid with clear empty space between them, not touching. Each one sitting, pale belly, big eye, folded back legs, only about 9 pixels long, all side view facing right, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "1fa4d77a-3a42-5f4e-8424-187daeb152c9": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. nine separate tiny house sparrows arranged in a 3 by 3 grid with clear empty space between them, not touching. Each one standing, warm brown back with darker streaks, gray-brown cap, pale cream belly, short dark beak, thin legs, only about 9 pixels long, all side view facing right, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "343f9add-fe63-55b7-8483-ef4d6f170fbf": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. one small rust-red squirrel sitting upright with a big curled bushy tail, about 12 pixels tall, side view facing right, on the bottom edge, transparent background",
+   "width": 16,
+   "height": 16,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:686ce2e3-be25-4725-9cf4-761e86ad94c3"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "d34c3670-f989-5ccc-ae20-5cc1b58ef409": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. one small brown rabbit sitting with long upright ears and a cream tail, about 12 pixels tall, side view facing right, on the bottom edge, transparent background",
+   "width": 16,
+   "height": 16,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:686ce2e3-be25-4725-9cf4-761e86ad94c3"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "c2b3ef4f-ec3b-5373-921b-38a3501ae558": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. one gray goose standing with a long neck, pale belly and orange beak, about 14 pixels tall, side view facing right, on the bottom edge, transparent background",
+   "width": 16,
+   "height": 16,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:686ce2e3-be25-4725-9cf4-761e86ad94c3"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "3e4af3d5-7086-5157-8f49-43f68e3f4b0e": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. one swallow in flight with dark blue back, cream belly, swept-back wings and a forked tail, about 12 pixels wide, side view facing right, centered, transparent background",
+   "width": 16,
+   "height": 16,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:686ce2e3-be25-4725-9cf4-761e86ad94c3"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "7fa2cebd-1abb-56e1-b11f-cc5f588f67eb": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. one small dark gray bat flying with wings spread wide, about 13 pixels wide, facing right, centered, transparent background",
+   "width": 16,
+   "height": 16,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:686ce2e3-be25-4725-9cf4-761e86ad94c3"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "4d24a398-586d-542b-a134-72ba08cd52c7": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. one rust-orange fox standing with a cream chest, pointed ears and a bushy white-tipped tail, about 20 pixels long, side view facing right, on the bottom edge, transparent background",
+   "width": 24,
+   "height": 16,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:686ce2e3-be25-4725-9cf4-761e86ad94c3"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "2c3bb17d-9258-550f-884e-d7b11c14574e": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. one small brown owl perched upright with big yellow eyes and a cream speckled chest, about 13 pixels tall, facing right, on the bottom edge, transparent background",
+   "width": 16,
+   "height": 16,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:686ce2e3-be25-4725-9cf4-761e86ad94c3"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "ebdf5671-6477-5dcd-b32c-a5c34cb78aa3": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. one gray heron standing on long thin legs with a long S-curved neck and a yellow dagger beak, about 22 pixels tall, side view facing right, on the bottom edge, transparent background",
+   "width": 16,
+   "height": 24,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:686ce2e3-be25-4725-9cf4-761e86ad94c3"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "68c088fe-71ed-5ad0-ace3-b689e77d2c17": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:0af54e8f-0b92-4546-bad1-db791c1141ae",
+   "description": "the same roof slab in the same position and size, keep the whole slab, with two deep dark cracks running down through it and a tiny green sprout growing in one crack. Same flat top edge, same colors, transparent above",
+   "no_background": true,
+   "seed": 7
+  }
+ },
+ "9e9d8f71-e07f-5ad2-80d8-e84037da396e": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:0af54e8f-0b92-4546-bad1-db791c1141ae",
+   "description": "the same roof slab broken into four separate chunks with narrow empty gaps between them, chunks slightly tilted. Keep the chunks solid, same top height, same colors, same total width, transparent above and in the gaps",
+   "no_background": true,
+   "seed": 7
+  }
+ },
+ "f2642518-0fbb-50aa-ae05-7ded5cc1e001": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:16a53ad5-f90b-44ec-81a1-739ef6b9e66b",
+   "description": "the same concrete slab in the same position and size, keep the whole slab, with two deep dark cracks running down through it and a tiny green sprout growing in one crack. Same flat top edge, same colors, transparent above",
+   "no_background": true
+  }
+ },
+ "cf74c343-842e-566a-8247-750123aaeee9": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:16a53ad5-f90b-44ec-81a1-739ef6b9e66b",
+   "description": "the same concrete slab broken into four separate chunks with narrow empty gaps between them, chunks slightly tilted. Keep the chunks solid, same top height, same colors, same total width, transparent above and in the gaps",
+   "no_background": true
+  }
+ },
+ "fd861c4f-18b4-586f-b0e7-69752096019b": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:6450ea3d-ed8a-4052-940d-be4989b57b0c",
+   "description": "the same railway track in the same position and size, keep the whole track, but damaged: the brown rail is bent and split apart in one place, two of the wooden sleepers are cracked, and a tiny green sprout grows in the gravel. Same top height, same colors, full width, transparent above",
+   "no_background": true
+  }
+ },
+ "d45d3676-8667-597f-86c1-0fb2aea2aa28": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:6450ea3d-ed8a-4052-940d-be4989b57b0c",
+   "description": "the same railway track broken apart: the brown rail in three separate tilted pieces, the sleepers scattered, and narrow empty gaps cut through the gravel bed splitting it into separate chunks. Same top height, same colors, same total width, transparent above and in the gaps",
+   "no_background": true
+  }
+ },
+ "f7365724-5df3-50b2-8798-b14deb6f7b41": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. nine separate small moths arranged in a 3 by 3 grid with clear empty space between them, not touching. Each moth flying with two broad triangular cream wings spread open and held up, tan wing markings, a small brown fuzzy body and two feathery antennae, only about 8 pixels wide, all facing right, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "f871ab5a-c10b-59ef-b261-bdad6f45e8af": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. nine separate small rust-red squirrels arranged in a 3 by 3 grid with clear empty space between them, not touching. Each one sitting upright with a big curled bushy tail and a cream belly, only about 11 pixels tall, all side view facing right, transparent background",
+   "width": 40,
+   "height": 40,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "bf8cb877-fd9a-5ed8-95e1-9212cf5a306b": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. nine separate small brown rabbits arranged in a 3 by 3 grid with clear empty space between them, not touching. Each one sitting with long upright ears and a cream tail, only about 11 pixels tall, all side view facing right, transparent background",
+   "width": 40,
+   "height": 40,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "7f8c7eab-134b-5330-9812-a95b269f5f0e": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. one greylag goose standing, medium gray body and wings with darker gray feather bands, gray neck and head, pale belly, bright orange beak and orange legs, long neck, about 14 pixels tall, side view facing right, on the bottom edge, no ground, transparent background",
+   "width": 16,
+   "height": 16,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:686ce2e3-be25-4725-9cf4-761e86ad94c3"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "54ccb4be-1d06-501a-b142-aa604e3a8b44": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. one small brown owl standing upright with big yellow eyes and a cream speckled chest, about 13 pixels tall, facing right, its feet on the bottom edge, only the bird: no branch, no perch, no ground, no shadow, transparent background",
+   "width": 16,
+   "height": 16,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:686ce2e3-be25-4725-9cf4-761e86ad94c3"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "f221f671-8a52-5e14-8907-220b127b868f": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. one gray heron standing on two long thin legs with a long S-curved neck and a yellow dagger beak, about 22 pixels tall, side view facing right, its feet on the bottom edge, only the bird: no grass, no water, no ground, no shadow, transparent background",
+   "width": 16,
+   "height": 24,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:686ce2e3-be25-4725-9cf4-761e86ad94c3"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "a5e66218-e615-58ab-9fa5-43343b606256": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. nine separate tiny honey bees arranged in a 3 by 3 grid with clear empty space between them, not touching. Each one flying, round body with bold yellow and dark brown stripes, two pale cream wings on top, only about 7 pixels wide, all side view facing right, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "df87464d-0cb5-51eb-aa52-2b4f7f7b699a": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. nine separate tiny gray woodlice (pill bugs) arranged in a 3 by 3 grid with clear empty space between them, not touching. Each one seen from the side: a low domed oval shell made of curved armor segments in mid gray with a lighter gray highlight on top, tiny dark legs underneath and two short antennae at the front, only about 8 pixels long, all facing right, no ground, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "b38015cd-cf52-55fd-98fe-ec3b43e7c20f": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. four separate small snails arranged in a 2 by 2 grid with clear empty space between them, not touching. Each one seen from the side: a round rust-orange spiral shell on top of a long flat cream body, head at the right with two upright eye stalks, about 9 pixels long, all facing right, no ground, no shadow, transparent background",
+   "width": 24,
+   "height": 24,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:686ce2e3-be25-4725-9cf4-761e86ad94c3"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "e580e423-e2d9-5002-9767-e53950800ee6": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:e16982a0-86f6-4d84-93b2-14474b38cbce",
+   "description": "the same scene restored to life: clear blue sky with soft clouds, the freight wagons overgrown with vines and wildflowers on their roofs, small birds sitting on the wires, the engine shed covered in ivy, a few green trees between the buildings. Keep the distant city skyline silhouette exactly the same shape and position, only tinted soft blue-gray; do not add mountains. Keep the same composition with every object in exactly the same position and the same dead-flat ground line at the same height; the earth below the line is one plain flat band of rich brown with no objects and no plants. Pixel art, same style"
+  }
+ },
+ "873b9222-6353-5976-b7f4-c9e3141cf56b": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:7b3be168-fca3-4bd9-81d8-a36b52d77542",
+   "description": "the same rooftop restored to life: clear blue sky with a few soft white clouds, green ivy trailing over the brick parapet, the water tank painted green with a vine on its legs, a small wooden beehive box, small birds on the antennas, and the same distant towers in the same positions now with green roof gardens on top. Keep the same composition with every object in exactly the same position and the same flat gray roof slab line at the same height; the brick below is warmer and clean, with no objects and no plants below the slab. Pixel art, same style"
+  }
+ },
+ "658013a2-696e-59bc-9a4c-1827e4129de0": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:0af54e8f-0b92-4546-bad1-db791c1141ae",
+   "description": "the same roof slab, unchanged, in the same position and size with the same pale cream top line, plus two thin deep dark cracks running down through it from the top edge to the bottom, and a tiny green sprout growing out of one crack. Keep the whole slab and its flat top edge, transparent above",
+   "no_background": true,
+   "seed": 21
+  }
+ },
+ "c7acb16c-09f8-5b66-817b-685fd1cbe1ca": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:0af54e8f-0b92-4546-bad1-db791c1141ae",
+   "description": "the same roof slab cut into four separate blocks by three vertical empty gaps, each gap 2 pixels wide and running from the top edge all the way to the bottom edge. The four blocks keep the same pale cream top line at the same height, the same gravel layer and the same dark felt. Transparent above the slab and inside the three gaps",
+   "no_background": true,
+   "seed": 21
+  }
+ },
+ "22532278-cf6f-525a-a989-f6ff322e9810": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:16a53ad5-f90b-44ec-81a1-739ef6b9e66b",
+   "description": "the same concrete slab cut into four separate blocks by three vertical empty gaps, each gap 2 pixels wide and running from the top edge all the way to the bottom edge. The four blocks keep the same pale cream top line at the same height, the same stains and the same colors. Transparent above the slab and inside the three gaps",
+   "no_background": true,
+   "seed": 21
+  }
+ },
+ "015dc31b-28ec-5bef-aca0-04e06379a072": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. four separate small rust-red squirrels arranged in a 2 by 2 grid with clear empty space between them, not touching. Each one sitting upright with a big curled bushy tail behind it, a cream belly, small ears and a dark eye, dark outline, about 11 pixels tall, all side view facing right, no ground, no shadow, transparent background",
+   "width": 24,
+   "height": 24,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:686ce2e3-be25-4725-9cf4-761e86ad94c3"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "915c32fe-0ed3-52eb-ab1a-297734e6e9c5": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. four separate small brown rabbits arranged in a 2 by 2 grid with clear empty space between them, not touching. Each one sitting, warm light brown fur, long upright ears, a dark eye and a round cream tail, dark outline, about 11 pixels tall, all side view facing right, no ground, no shadow, transparent background",
+   "width": 24,
+   "height": 24,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:686ce2e3-be25-4725-9cf4-761e86ad94c3"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "ace384ff-7181-57a7-9e45-5abc50c09e48": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. one gray heron standing tall on two long thin dark legs, light gray body and wing with a darker gray wing edge, long white S-curved neck, white head with a dark crest stripe, long yellow dagger beak, about 22 pixels tall, side view facing right, feet on the bottom edge, only the bird: no grass, no water, no ground, transparent background",
+   "width": 16,
+   "height": 24,
+   "no_background": true,
+   "seed": 11,
+   "style_image": {
+    "url": "upload:686ce2e3-be25-4725-9cf4-761e86ad94c3"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "875a812e-1517-51d7-995c-012fac338d1d": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. a small gray stone crusted with pale yellow-green lichen rosettes, about 7 pixels high, sitting on the bottom edge, transparent background",
+   "width": 16,
+   "height": 16,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:686ce2e3-be25-4725-9cf4-761e86ad94c3"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "7e46873b-f2d4-563a-adbe-8916ba229480": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. one low round leafy shrub with a few rust-orange berries and a short woody stem, growing from the bottom edge, transparent background",
+   "width": 16,
+   "height": 16,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:686ce2e3-be25-4725-9cf4-761e86ad94c3"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "db5e06d4-abec-5248-9018-368bcf957747": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. one fern with five arching dark green fronds growing from the bottom edge, transparent background",
+   "width": 16,
+   "height": 16,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:686ce2e3-be25-4725-9cf4-761e86ad94c3"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "2ea81b45-fe06-58fc-b658-9500ff6c6c73": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. one tussock of thin arching green sedge blades with small brown seed heads, growing from the bottom edge, transparent background",
+   "width": 16,
+   "height": 16,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:686ce2e3-be25-4725-9cf4-761e86ad94c3"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "b5acc344-6497-5894-b17d-cbb69e16d9f2": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. only contamination in soil: several irregular blobs of glossy black oily sludge with rust-orange specks, and one half-buried rusty barrel on its side near the top, on a transparent background, nothing else, no soil",
+   "width": 40,
+   "height": 56,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:4b782c17-859a-4a97-9b0f-ef31462956c2"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "d9cc3d92-5ca2-5f35-b0bb-d0798109f2e4": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. a V-shaped flock of seven tiny dark birds flying to the right, seen from the side, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "e0b18486-ba2f-55ae-81b3-40f5de6f2b63": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. a small round nest of brown twigs holding three pale blue eggs, centered, transparent background",
+   "width": 16,
+   "height": 16,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:686ce2e3-be25-4725-9cf4-761e86ad94c3"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "1f02d9ba-fb93-5128-8bc1-69f49a8e5618": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. game icon: a gray stone covered in pale yellow-green lichen rosettes, centered, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "d4c07344-0fde-51ff-9f96-47a6ffc44038": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. game icon: a round leafy green shrub with rust-orange berries, centered, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "a975c723-b6a2-585a-9459-c3a819ee0cd6": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. game icon: a fern with arching dark green fronds and one curled fiddlehead, centered, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "315194cf-efc2-5dff-a1c6-0c3215ca6ed6": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. game icon: a tussock of green sedge with brown seed heads and a blue water droplet caught on a blade, centered, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "47f3aee3-51e4-5f4f-a582-e7581b717928": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. game icon: a rhombus badge, a square rotated 45 degrees with straight edges and four sharp points, 30 pixels wide and 30 pixels tall, with a dark gray rim, showing a gray woodlouse on a brown fallen leaf, centered, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "a4c1b8f0-508f-5fb7-bf38-84c75856be12": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. game icon: a rhombus badge, a square rotated 45 degrees with straight edges and four sharp points, 30 pixels wide and 30 pixels tall, with a dark gray rim, showing a small brown bird carrying a rust-orange berry in its beak against blue sky, centered, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "41a6deb9-609d-5ae7-b4cf-66654be30572": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. game icon: a rhombus badge, a square rotated 45 degrees with straight edges and four sharp points, 30 pixels wide and 30 pixels tall, with a dark gray rim, showing a brown rabbit nibbling green grass against blue sky, centered, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "3fef0536-76a9-5560-b75c-760e47c489c2": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. game icon: a rhombus badge, a square rotated 45 degrees with straight edges and four sharp points, 30 pixels wide and 30 pixels tall, with a dark gray rim, showing a bright green frog with its long pink tongue out against blue water, centered, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "7b187496-e2ef-5309-8c0e-8533636ac170": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. game icon: a rhombus badge, a square rotated 45 degrees with straight edges and four sharp points, 30 pixels wide and 30 pixels tall, with a golden yellow rim, showing the head of a rust-orange fox with cream cheeks and pointed ears on a dark background, centered, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "8028f578-f840-51aa-9e02-b83353647553": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. game icon: a square badge with rounded corners and a dark rim showing gray asphalt with a yellow painted parking line and a street lamp, centered, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "0b357d79-db62-517d-92ae-7da05acc4f0c": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. game icon: a square badge with rounded corners and a dark rim showing a dry concrete canal channel with sloped walls under a pale sky, centered, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "b6cbc52a-b8e5-5e9a-a208-c79ec5bf1600": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. game icon: a square badge with rounded corners and a dark rim showing a rooftop with a water tank and an antenna against the sky, centered, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "aace9842-849c-53f1-8694-84a0c6549331": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. game icon: a square badge with rounded corners and a dark rim showing a factory smokestack and a rusty barrel on dark ground, centered, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "d32fdcab-d357-543f-818c-accb328ef058": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. game icon: a square badge with rounded corners and a dark rim showing railway tracks running to the horizon with a signal post, centered, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "338e9425-69c2-53b2-a28b-45d48e4c6ee5": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. game icon: a round golden yellow medal with a green leaf embossed in the middle, hanging from a short green ribbon, centered, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "ff7312d6-cecc-53eb-baa1-f4e563eb3c07": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. game icon: a cream paper seed packet with a green sprout drawn on the front and a folded top, centered, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "d69843e3-1f64-55e1-8ec6-67d5c56e0b73": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:0af54e8f-0b92-4546-bad1-db791c1141ae",
+   "description": "the same roof slab, unchanged, in the same position and size with the same pale cream top line and gravel layer, plus two thin deep dark cracks running down through it from the top edge to the bottom, and a tiny green sprout growing out of one crack. Keep the whole slab and its flat top edge. Plain white background above the slab",
+   "no_background": false
+  }
+ },
+ "930951e1-38c7-5d5a-83d8-59a960eb2311": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "upload:0af54e8f-0b92-4546-bad1-db791c1141ae",
+   "description": "the same roof slab cut into four separate blocks by three vertical gaps, each gap 2 pixels wide and running from the top edge all the way to the bottom edge. The four blocks keep the same pale cream top line at the same height, the same gravel layer and the same dark felt. Plain white background above the slab and inside the three gaps",
+   "no_background": false
+  }
+ },
+ "b7db98e5-6a89-5a62-91a4-47a38dddbcc9": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "source_image_id": "1c1fddf6-1814-5420-884d-10fea8be422a",
+   "description": "the same diamond-shaped badge with exactly the same size, shape and dark gray rim, but a different picture inside: replace the bee, flower and sky with one gray woodlouse with a segmented domed shell crawling on a brown fallen leaf, on a dark brown soil background. Transparent outside the badge",
+   "no_background": true
+  }
+ },
+ "3947af06-eb58-50ab-bd2f-17f2e6978404": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. game icon: a rhombus badge, a square rotated 45 degrees with straight edges and four sharp points, 30 pixels wide and 30 pixels tall, with a thick dark gray rim, showing a bright green frog with its long pink tongue out, sitting on a lily pad on light blue water, centered, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "seed": 5,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "b2c2794f-6e36-5eda-b2b4-e7a74c95a21e": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. game icon: a badge shaped like a square with rounded corners, 28 pixels wide and 28 pixels tall, framed all the way around by a thick dark gray rim like an app icon. Inside the frame a tiny scene: gray asphalt with a yellow painted parking line and a street lamp under a pale gray sky. Centered, transparent background outside the badge",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "162b5b26-3148-52e2-86b0-12b8d12f0a3b": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. game icon: a badge shaped like a square with rounded corners, 28 pixels wide and 28 pixels tall, framed all the way around by a thick dark gray rim like an app icon. Inside the frame a tiny scene: a dry gray concrete canal channel with sloped walls and a dark drain pipe under a pale sky. Centered, transparent background outside the badge",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "5047a7ab-f76b-54ae-bf3c-2218f1380bce": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. game icon: a badge shaped like a square with rounded corners, 28 pixels wide and 28 pixels tall, framed all the way around by a thick dark gray rim like an app icon. Inside the frame a tiny scene: a flat rooftop with a rusty water tank on legs and an antenna against a pale blue sky. Centered, transparent background outside the badge",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "df8fb651-8f3e-5fc1-9f19-80c75c741953": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. game icon: a badge shaped like a square with rounded corners, 28 pixels wide and 28 pixels tall, framed all the way around by a thick dark gray rim like an app icon. Inside the frame a tiny scene: a tall brick factory smokestack and a rusty orange barrel on dark ground under a hazy pale sky. Centered, transparent background outside the badge",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "e513f175-a77d-5667-8cba-55cc5f947020": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. game icon: a badge shaped like a square with rounded corners, 28 pixels wide and 28 pixels tall, framed all the way around by a thick dark gray rim like an app icon. Inside the frame a tiny scene: railway tracks with wooden sleepers running to the horizon and a signal post, under a pale sky. Centered, transparent background outside the badge",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "f2a447f2-aea4-57db-a83f-3035eceff6af": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. seven tiny dark birds flying to the right in a V formation shaped like a > arrowhead: one lead bird at the right tip in the middle, three birds trailing back up to the left and three trailing back down to the left. Each bird is a simple dark blue-gray silhouette with spread wings, about 5 pixels wide, well separated, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "ed32a168-6422-59f3-a378-97daf040e88a": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. one tussock of thin arching green sedge blades fanning out from a narrow base, with three small dark brown seed heads at the blade tips, simple and clean, no flowers, growing from the bottom edge, transparent background",
+   "width": 16,
+   "height": 16,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:686ce2e3-be25-4725-9cf4-761e86ad94c3"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "e0655e7d-42f1-56cb-90db-8fd13b83222f": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "source_image_id": "338e9425-69c2-53b2-a28b-45d48e4c6ee5",
+   "description": "the same medal with the same shape, size and position, but all in flat dull gray stone colors: gray disc, gray leaf, gray ribbon, no gold and no green at all, as if not yet earned. Transparent background",
+   "no_background": true
+  }
+ },
+ "903f7929-71e3-5433-9a79-815a0e182e66": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "source_image_id": "1c1fddf6-1814-5420-884d-10fea8be422a",
+   "description": "the same diamond-shaped badge with exactly the same size, shape and dark gray rim, but a different picture inside: replace the bee and flower with one bright green frog sitting on a lily pad with its long pink tongue stretched out, on blue water. Transparent outside the badge",
+   "no_background": true
+  }
+ },
+ "0e632377-256a-580b-b1db-b96e2e0979d3": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. game icon: one empty picture frame, a square with rounded corners, 28 pixels wide and 28 pixels tall, made of a thick dark gray rim 2 pixels wide, completely filled inside with flat pale sky blue, nothing else, centered, transparent background outside the frame",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "00ae8d64-9232-5462-84ce-e91abd07ead1": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "image_url": "https://api.pixellab.ai/mcp/images/4c1299b1-0f3c-4556-9b32-40111afaecb2/download",
+   "description": "change the badge shape from a diamond into an upright square with rounded corners, 28 pixels wide and 28 pixels tall, keeping the same thick dark gray rim all the way around. Inside the rounded square show a tiny scene: gray asphalt with a yellow painted parking line and a street lamp under a pale gray sky. Transparent outside the badge",
+   "no_background": true
+  }
+ },
+ "d618758a-c4a2-5787-ab25-d8fdad95ad52": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. a flock of seven tiny birds flying to the right in a V formation shaped like a > arrowhead, the lead bird at the right tip. Each bird is seen from the side as a tiny simple gull-wing silhouette, two raised wings like a flat letter v, about 6 pixels wide and 3 pixels tall, dark slate blue with one lighter pixel, well separated with empty space between them, transparent background",
+   "width": 32,
+   "height": 32,
+   "no_background": true,
+   "seed": 3,
+   "style_image": {
+    "url": "upload:1846e712-458d-4400-a020-f338dc1f392b"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "1c2abf71-e968-55fa-b0af-7c10df74d76e": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. one tussock of sedge: a dense clump of thin green grass-like blades that arch outward and droop at the tips, with a few small dark brown spikelet seed heads on thin stalks above the blades, growing from the bottom edge, transparent background",
+   "width": 16,
+   "height": 16,
+   "no_background": true,
+   "seed": 3,
+   "style_image": {
+    "url": "upload:686ce2e3-be25-4725-9cf4-761e86ad94c3"
+   },
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet"
+  }
+ },
+ "fb2293a9-16f3-5257-9d9a-d95fcd4d8a4f": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "source_image_id": "0e632377-256a-580b-b1db-b96e2e0979d3",
+   "description": "Keep the dark gray rounded-square badge frame exactly the same size, shape and position. Replace the flat pale blue inside the frame with a tiny side-view pixel art scene that fills the whole inside: a pale gray sky at the top, then gray asphalt ground across the lower half with one yellow painted parking line, and a dark street lamp post with a small lit lamp head. Three-step shading, clean readable shapes, no text. Nothing outside the frame, transparent background.",
+   "no_background": true
+  }
+ },
+ "306f61b4-d3d5-5ed1-9f90-59ace1f28eb7": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "source_image_id": "0e632377-256a-580b-b1db-b96e2e0979d3",
+   "description": "Keep the dark gray rounded-square badge frame exactly the same size, shape and position. Replace the flat pale blue inside the frame with a tiny side-view pixel art scene that fills the whole inside: a pale blue sky at the top and below it a dry gray concrete canal channel seen in cross-section, with two sloped light gray concrete walls and a flat darker gray dry floor between them. Three-step shading, clean readable shapes, no text. Nothing outside the frame, transparent background.",
+   "no_background": true
+  }
+ },
+ "0decd467-6669-5401-b57f-fb707ea74116": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "source_image_id": "0e632377-256a-580b-b1db-b96e2e0979d3",
+   "description": "Keep the dark gray rounded-square badge frame exactly the same size, shape and position. Replace the flat pale blue inside the frame with a tiny side-view pixel art scene that fills the whole inside: a blue sky, and along the bottom a flat gray rooftop with a brown brick parapet, a round wooden water tank standing on legs, and a thin dark antenna. Three-step shading, clean readable shapes, no text. Nothing outside the frame, transparent background.",
+   "no_background": true
+  }
+ },
+ "c82f6414-a670-5b48-9659-b704c95e332b": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "source_image_id": "0e632377-256a-580b-b1db-b96e2e0979d3",
+   "description": "Keep the dark gray rounded-square badge frame exactly the same size, shape and position. Replace the flat pale blue inside the frame with a tiny side-view pixel art scene that fills the whole inside: a pale gray hazy sky, a tall brick factory smokestack on the left, dark brown bare ground along the bottom, and one rusty orange oil barrel standing on the ground on the right. Three-step shading, clean readable shapes, no text. Nothing outside the frame, transparent background.",
+   "no_background": true
+  }
+ },
+ "a05083b3-38a7-53ac-85ce-6f5edfe7cb03": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "source_image_id": "0e632377-256a-580b-b1db-b96e2e0979d3",
+   "description": "Keep the dark gray rounded-square badge frame exactly the same size, shape and position. Replace the flat pale blue inside the frame with a tiny pixel art scene that fills the whole inside: a pale blue sky over a low horizon, a pair of rust-brown railway rails with dark wooden sleepers on gray gravel converging toward the horizon, and a small railway signal post with a red light on the right. Three-step shading, clean readable shapes, no text. Nothing outside the frame, transparent background.",
+   "no_background": true
+  }
+ },
+ "4078d1b9-1b7a-5667-9407-e2941fc11dd9": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "source_image_id": "0decd467-6669-5401-b57f-fb707ea74116",
+   "description": "Keep the dark gray rounded-square badge frame exactly the same, complete on all four sides. Change only the picture inside the frame: remove the water tank, antenna and rooftop, and show instead a dry concrete canal: pale blue sky at the top, two sloped light gray concrete canal walls coming down from the left and right, and a flat darker gray dry channel floor between them along the bottom. Clean readable shapes, no text, transparent background outside the frame."
+  }
+ },
+ "374c8fa1-33af-597d-b084-ebfa0e8ee9e7": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "source_image_id": "0decd467-6669-5401-b57f-fb707ea74116",
+   "description": "Keep the dark gray rounded-square badge frame exactly the same, complete on all four sides. Change only the picture inside the frame: remove the water tank, antenna and clouds, and show instead an abandoned factory site: a pale gray hazy sky, one tall red-brown brick smokestack on the left, dark brown bare earth along the bottom, and one rusty orange oil barrel standing on the earth on the right. Clean readable shapes, no text, transparent background outside the frame."
+  }
+ },
+ "c5906f6f-689e-546d-a9bd-558b07f6c8f8": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "source_image_id": "0decd467-6669-5401-b57f-fb707ea74116",
+   "description": "Keep the dark gray rounded-square badge frame exactly the same, complete on all four sides. Change only the picture inside the frame: remove the water tank, antenna and rooftop, and show instead a railway yard: pale blue sky over a low horizon, a pair of rust-brown rails with dark wooden sleepers on gray gravel running away to the horizon in the middle, and a small dark signal post with one red light on the right. Clean readable shapes, no text, transparent background outside the frame."
+  }
+ },
+ "c2fdf7ef-1925-58aa-b7c6-90febf3e9d80": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "source_image_id": "4078d1b9-1b7a-5667-9407-e2941fc11dd9",
+   "description": "Keep the thick dark gray rounded-square badge frame exactly the same, unbroken on all four sides, and keep the blue sky with clouds. Change only the lower part of the picture inside the frame: replace the concrete canal with flat gray gravel ground and one railway track running straight away to the horizon in the middle, two rust-brown rails with dark brown wooden sleepers between them, and add a small dark signal post with one red light on the right. Clean readable shapes, no text, transparent background outside the frame."
+  }
+ },
+ "987dfd3f-372a-53f5-9395-b5b0a60eb464": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "source_image_id": "4078d1b9-1b7a-5667-9407-e2941fc11dd9",
+   "description": "Keep the thick dark gray rounded-square badge frame exactly the same, unbroken on all four sides, and keep the blue sky with clouds. Change only the lower part of the picture inside the frame: replace the concrete canal with flat gray gravel ground and one railway track running straight away to the horizon in the middle, two rust-brown rails with dark brown wooden sleepers between them, and add a small dark signal post with one red light on the right. Clean readable shapes, no text, transparent background outside the frame."
+  }
+ },
+ "c2ad750f-6634-5d9d-8494-3f78a2a24f26": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. 4 separate tiny red squirrels arranged in a 2 by 2 grid with clear empty space between them, not touching. Each squirrel is only about 10 pixels wide and 10 pixels tall: sitting upright in profile, orange-red fur, cream belly, one dark eye, small pointed ear, and a big bushy orange tail curled up in an S shape behind its back. All side view facing right, no ground, no shadow, transparent background",
+   "width": 24,
+   "height": 24,
+   "seed": 7,
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet",
+   "style_image": {
+    "url": "upload:686ce2e3-be25-4725-9cf4-761e86ad94c3"
+   }
+  }
+ },
+ "90cfc803-ccec-516e-a8d8-5724191bf2ff": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. 4 separate tiny wild rabbits arranged in a 2 by 2 grid with clear empty space between them, not touching. Each rabbit is only about 10 pixels wide and 10 pixels tall: sitting in profile with a rounded back, soft gray-brown fur, a paler tan belly, two long upright ears, one dark eye, and a small round cream tail at the back. All side view facing right, no ground, no shadow, transparent background",
+   "width": 24,
+   "height": 24,
+   "seed": 7,
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet",
+   "style_image": {
+    "url": "upload:686ce2e3-be25-4725-9cf4-761e86ad94c3"
+   }
+  }
+ },
+ "7a560815-49af-5462-b5ab-9b8fae10f0f1": {
+  "tool": "edit_image_pro_flash",
+  "input": {
+   "source_image_id": "4078d1b9-1b7a-5667-9407-e2941fc11dd9",
+   "description": "Keep the thick dark gray rounded-square badge frame exactly the same, unbroken on all four sides, and keep the blue sky with clouds. Change only the lower part of the picture inside the frame: replace the concrete canal with flat gray gravel ground and one railway track running straight away to the horizon in the middle, two rust-brown rails with dark brown wooden sleepers between them, and add a small dark signal post with one red light on the right. Clean readable shapes, no text. Plain white background outside the frame.",
+   "no_background": false
+  }
+ },
+ "5fc725b7-08eb-5024-8e46-82c69c101b60": {
+  "tool": "create_image_pro_flash",
+  "input": {
+   "description": "side-view pixel art, cozy nature restoration game, 1px selective dark outline, three-step shading, light from top left, clean readable shapes, no text. 4 separate small red squirrels arranged in a 2 by 2 grid with clear empty space between them, not touching. Each squirrel is about 11 pixels wide and 11 pixels tall: sitting upright in profile, orange-red fur, cream belly, one dark eye, small pointed ear tufts, holding its front paws up, and a big bushy orange tail curled up behind its back. All side view facing right, no ground, no shadow, transparent background",
+   "width": 32,
+   "height": 32,
+   "seed": 3,
+   "palette": [
+    "#1b1c22",
+    "#2e3038",
+    "#4a4d57",
+    "#74777f",
+    "#a9aaae",
+    "#d9d6cc",
+    "#2a1d16",
+    "#4a3222",
+    "#6b4a2f",
+    "#8f6a43",
+    "#b99564",
+    "#16301f",
+    "#23512c",
+    "#3a7a3a",
+    "#62a544",
+    "#9ccf5a",
+    "#d3e88a",
+    "#1d3550",
+    "#2f6690",
+    "#57a3c4",
+    "#a6dbe6",
+    "#e8c547",
+    "#d9643a",
+    "#c9457a",
+    "#f2ead3"
+   ],
+   "palette_name": "Parking Lot to Planet",
+   "style_image": {
+    "url": "upload:686ce2e3-be25-4725-9cf4-761e86ad94c3"
+   }
+  }
+ }
+}

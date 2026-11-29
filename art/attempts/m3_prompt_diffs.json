@@ -1,0 +1,172 @@
+[
+ [
+  "bg_gravel_pit_alive",
+  "edit_image_pro_flash",
+  "the same scene restored to life and much greener: a clear bright blue sky with soft white clouds above the quarry rim, every quarry ledge and terrace thickly overgrown with green grass, pale sage-green bushes and patches of yellow and magenta wildflowers so the walls are more green than gray, a few small green trees on the rim, a small bright blue pond on the quarry floor in the distance, green vines climbing the rusted hopper tower, a few small birds flying. Keep the quarry walls, the hopper tower, the conveyor and the gravel heaps exactly the same shape and position. Keep the same composition with every object in exactly the same position and the same dead-flat ground line at the same height; the earth below the line is one plain flat band of rich brown with no objects and no plants. Pixel art, same style"
+ ],
+ [
+  "bg_dry_wash_barren",
+  "edit_image_pro_flash",
+  "the same scene with exactly the same composition, banks, culvert pipe, boulders, dead tree and the same flat ground line, but with a lifeless washed-out sky: replace all the blue sky with a flat hazy pale gray-cream overcast sky with faint pale clouds, no blue pixels anywhere. Also remove the thin gray border line along the left edge and the bottom edge so the picture runs right to the edges. Keep the flat plain dark brown earth band below the ground line unchanged with no texture and no objects. Pixel art, limited palette of grays, tans and browns"
+ ],
+ [
+  "bg_dry_wash_alive",
+  "edit_image_pro_flash",
+  "the same scene restored to life: a clear blue sky with soft white clouds, the cottonwood tree in full green leaf with a round leafy crown on the same trunk and branches, the sandy banks covered in green grass and bushes, a thin thread of bright blue water running along the pale riverbed far back, green reeds beside the culvert pipe, a few small birds. Keep the banks, the culvert pipe, the boulders and the tree trunk exactly the same shape and position. Keep the same composition with every object in exactly the same position and the same dead-flat ground line at the same height; the earth below the line is one plain flat band of rich brown with no objects and no plants. Pixel art, same style"
+ ],
+ [
+  "bg_salt_flat_barren",
+  "edit_image_pro_flash",
+  "the same scene with exactly the same composition, the same salt pan with crack lines, the same leaning wooden posts, the same distant gray mountains and the same flat ground line. Change only two things: remove the thin gray border line along the left edge and the bottom edge so the picture runs right to the edges, and make the strip of sky at the very top pale gray-cream like the rest of the sky, with no blue pixels anywhere. Keep the flat plain dark brown earth band below the ground line unchanged with no texture and no objects. Pixel art, limited palette of white, cream and grays"
+ ],
+ [
+  "bg_salt_flat_alive",
+  "edit_image_pro_flash",
+  "the same scene restored to life: soft blue sky with a few clouds, a wide shallow blue lagoon of water lying across the far half of the flat below the mountains, and the near half of the flat covered by a bright green salt-marsh meadow: broad low mats of bright green saltgrass and red-and-green pickleweed with small pink flowers, with a few patches of white salt left between them. A few white wading birds stand in the water. Green must clearly dominate the ground. Keep the mountains, the horizon and the leaning wooden posts exactly the same shape and position. Do not move the ground line: the meadow reaches down to exactly the same bottom row as the salt does now, and the plain flat band of rich brown earth below it starts on exactly the same row as now and stays unchanged, with no objects and no plants in it. Pixel art, same style"
+ ],
+ [
+  "bg_burn_scar_alive",
+  "edit_image_pro_flash",
+  "the same scene restored to life: a clear blue sky with soft white clouds, the same black burnt tree trunks still standing, the gray ash slope now covered in fresh bright green grass and low growth, many tall magenta fireweed flower spikes between the trunks, a few young green saplings, the fence still there. Keep every black trunk, the slope and the fence exactly the same shape and position. Keep the same composition with every object in exactly the same position and the same dead-flat ground line at the same height; the earth below the line is one plain flat band of rich brown with no objects and no plants. Pixel art, same style"
+ ],
+ [
+  "bg_mesa_alive",
+  "edit_image_pro_flash",
+  "the same scene restored to life: a warm clear blue sky with soft white clouds and one small brown hawk soaring high in it, one juniper tree with a brown trunk and rich mid-green foliage and one bright green cactus with magenta flowers growing beside the stone cairn, many tufts of bright green grass and pale yellow-green sagebrush across the rock, and the tops and slopes of the far buttes covered in green scrub. Use clear saturated greens, not gray. Keep the buttes, the rock and the cairn exactly the same shape and position. Keep the same composition with every object in exactly the same position and the same dead-flat ground line at the same height; the earth below the line is one plain flat band of rich brown with no objects and no plants. Pixel art, same style"
+ ],
+ [
+  "gravel_intact",
+  "edit_image_pro_flash",
+  "replace the asphalt slab with a hard packed crust of gray quarry gravel seen from the side, in exactly the same position and size: the yellow line becomes a flat 1 pixel pale cream-gray top edge on exactly the same pixel row, below it clearly separate small rounded pebbles in light gray and mid gray with dark gray gaps between them and a few tan stones, darker gray bottom rows. Crisp pixel art, not blurry. Keep the perfectly straight flat top edge, full width, same height, transparent above"
+ ],
+ [
+  "sand_intact",
+  "edit_image_pro_flash",
+  "replace the asphalt slab with a sun-baked crust of dry river sand seen from the side, exactly as tall and as wide as the asphalt slab and in exactly the same position: the yellow line becomes a flat 1 pixel pale cream top edge on exactly the same pixel row as the yellow line, below it light tan sand with several thin wavy darker tan horizontal ripple lines and a few small gray pebbles, darker brown bottom rows. Crisp pixel art. Keep the perfectly straight flat top edge, full width, same height, transparent above"
+ ],
+ [
+  "sand_cracked",
+  "edit_image_pro_flash",
+  "the same sand crust, exactly as tall and as wide as it is now, with its pale cream top edge kept on exactly the same pixel row. Add two thin dark brown cracks splitting down through the sand from the top edge to the bottom, and one tiny green sprout with two leaves growing out of one crack. Keep everything else unchanged: same colors, full width, bottom rows unchanged, transparent above. Pixel art, same style"
+ ],
+ [
+  "sand_broken",
+  "edit_image_pro_flash",
+  "the same sand crust cut into four separate crumbling blocks by three vertical empty gaps, each gap 2 pixels wide and running from the top edge all the way to the bottom edge, with a few loose sand grains on top. The four blocks keep the same pale cream top line at the same height and the same colors. Transparent above the crust and inside the three gaps"
+ ],
+ [
+  "salt_intact",
+  "edit_image_pro_flash",
+  "replace the asphalt slab with a white salt crust seen from the side, exactly as tall and as wide as the asphalt slab and in exactly the same position: the yellow line becomes a flat 1 pixel bright cream-white top edge on exactly the same pixel row as the yellow line, below it a thick layer of pale cream and light gray salt with thin gray polygon crack lines, then a band of tan mud in the bottom rows. Crisp pixel art. Keep the perfectly straight flat top edge, full width, same height, transparent above"
+ ],
+ [
+  "salt_cracked",
+  "edit_image_pro_flash",
+  "the same white salt crust with the same tan sand layer under it, unchanged in size and position. Add two thin dark gray cracks splitting down through the white crust and the tan sand layer, and one tiny green sprout with two leaves growing out of one crack on top. The tan sand layer stays solid and complete along the whole bottom edge from the left side to the right side. Plain white background above the crust. Pixel art, same style"
+ ],
+ [
+  "salt_broken",
+  "edit_image_pro_flash",
+  "the same salt crust cut into four separate plates by three vertical empty gaps, each gap 2 pixels wide and running from the top edge all the way to the bottom edge. The four plates keep the same cream-white top line at the same height, the same crack lines, the same tan mud band and the same colors. Transparent above the crust and inside the three gaps"
+ ],
+ [
+  "ash_intact",
+  "edit_image_pro_flash",
+  "replace the asphalt slab with a layer of wildfire ash seen from the side, exactly as tall and as wide as the asphalt slab and in exactly the same position: the yellow line becomes a flat 1 pixel mid gray top edge on exactly the same pixel row as the yellow line, below it dark gray ash with pale gray flecks and a few short charred black sticks lying in it, almost black bottom rows. Crisp pixel art. Keep the perfectly straight flat top edge, full width, same height, transparent above"
+ ],
+ [
+  "ash_cracked",
+  "edit_image_pro_flash",
+  "the same ash layer in the same position and size, keep the whole layer, with two deep cracks splitting down through it showing brown soil inside and a tiny bright green sprout growing in one crack. Same flat top edge, same colors, full width, transparent above"
+ ],
+ [
+  "ash_broken",
+  "edit_image_pro_flash",
+  "the same ash layer cut into four separate low heaps by three vertical empty gaps, each gap 2 pixels wide and running from the top edge all the way to the bottom edge, with the charred sticks scattered. The heaps keep the same gray top line at the same height and the same colors. Transparent above the ash and inside the three gaps"
+ ],
+ [
+  "rock_intact",
+  "edit_image_pro_flash",
+  "the same sandstone slab, exactly as tall and as wide as it is now, with its top edge kept on exactly the same pixel row. Remove the two dark vertical lines and all the small vertical notches so the slab is one unbroken piece of layered stone: only long thin horizontal darker brown strata lines running the full width, and add a flat 1 pixel pale cream highlight along the top edge. Keep the same tan and brown colours and the same dark bottom rows, full width, transparent above. Pixel art, same style"
+ ],
+ [
+  "patch_scrub_3",
+  "edit_image_pro_flash",
+  "the same desert scrub in exactly the same position, keep the mesquite tree, the round green cactus, the tan dry grass and the dirt base unchanged. Change only the gray clumps beside the trunk: they become leafy sagebrush bushes in pale silver-green, light yellow-green highlights on top and soft gray-green shadows below, clearly plants and not rocks. Transparent background"
+ ],
+ [
+  "patch_scrub_2",
+  "edit_image_pro_flash",
+  "the same spot half grown, with no tree yet: remove the mesquite tree completely, trunk and canopy, leaving only empty transparent space above. Keep knee-high pale silver-green sagebrush clumps and one young round green cactus, everything about 30 pixels tall in total, with a little tan dry grass on the same dirt base at the bottom edge. Transparent background"
+ ],
+ [
+  "patch_scrub_1",
+  "edit_image_pro_flash",
+  "the same spot just planted: remove the tree, the bushes, the cactus and the dry grass, leaving only empty transparent space above. Only three tiny pale silver-green sagebrush seedlings about 10 pixels tall stand in a low strip of bare tan dirt along the bottom edge. Transparent background"
+ ],
+ [
+  "org_biocrust",
+  "create_image_pro_flash",
+  "a low lumpy patch of dark living soil crust, dark brown and black bumps with a few tiny green and rust-orange lichen dots, only 5 pixels tall and the full width, hugging the bottom edge, the rest of the canvas empty, transparent background"
+ ],
+ [
+  "org_sagebrush",
+  "create_image_pro_flash",
+  "one small rounded sagebrush bush growing from the bottom edge: a dome of many tiny leaves in pale yellow-green and soft silver gray-green with darker green shadow underneath, on a short gray woody stem, not white, not a rock, transparent background"
+ ],
+ [
+  "icon_org_sagebrush",
+  "create_image_pro_flash",
+  "game icon: one rounded leafy sagebrush bush, a soft dome of many small leaves in pale yellow-green and light green with darker green shadows underneath and a few silver-gray leaf tips, on a short gray-brown woody stem. A living green plant, not a crystal and not a rock. Centered, transparent background"
+ ],
+ [
+  "icon_hab_scrub",
+  "create_image_pro_flash",
+  "game icon: a round badge with a dark rim showing tan desert ground under a pale blue sky with a pale silver-green sagebrush bush and a small green cactus, centered, transparent background"
+ ],
+ [
+  "icon_res_links",
+  "create_image_pro_flash",
+  "game icon: two thick oval chain links interlocked, one link lying horizontal and the other passing through it at an angle, each link a clear ring with a hole in the middle, sky blue metal with a cream highlight and a dark blue outline, centered, transparent background"
+ ],
+ [
+  "icon_site_gravel_pit",
+  "edit_image_pro_flash",
+  "Keep the thick dark gray rounded-square badge frame exactly the same, unbroken and complete on all four sides. Change only the picture inside the frame: remove the water tank, antenna and rooftop, and show instead a gravel quarry: pale blue-gray sky at the top, a stepped tan and gray quarry wall with two ledges behind, and two cone-shaped heaps of gray gravel on flat gray ground along the bottom. Clean readable shapes, no text. Plain white background outside the frame."
+ ],
+ [
+  "icon_site_dry_wash",
+  "edit_image_pro_flash",
+  "Keep the thick dark gray rounded-square badge frame exactly the same, unbroken and complete on all four sides. Change only the picture inside the frame: remove the water tank, antenna and rooftop, and show instead a dry desert riverbed: pale blue sky at the top, low tan sandy banks on the left and right, and a pale cream dry sandy riverbed winding away between them to the horizon. Clean readable shapes, no text. Plain white background outside the frame."
+ ],
+ [
+  "icon_site_salt_flat",
+  "edit_image_pro_flash",
+  "Keep the thick dark gray rounded-square badge frame exactly the same, unbroken and complete on all four sides. Change only the picture inside the frame: remove the water tank, antenna and rooftop, and show instead a salt flat: pale blue sky over a perfectly flat far horizon with a thin line of gray mountains, and white-cream salt ground with dark polygon crack lines filling the lower half. Clean readable shapes, no text. Plain white background outside the frame."
+ ],
+ [
+  "icon_site_burn_scar",
+  "edit_image_pro_flash",
+  "Keep the dark gray rounded-square badge frame exactly the same, complete on all four sides. Change only the picture inside the frame: remove the water tank, antenna, rooftop and clouds, and show instead a burnt forest: a smoky pale gray sky, three black burnt bare tree trunks standing upright, and flat gray ash ground along the bottom. Clean readable shapes, no text, transparent background outside the frame."
+ ],
+ [
+  "animal_hawkMoths",
+  "create_image_pro_flash",
+  "nine separate small hawk moths arranged in a 3 by 3 grid with clear empty space between them, not touching. Each one a moth hovering in flight seen from the side: a thick gray-brown furry body, two long narrow gray-brown front wings swept up and back, one small bright rust-orange hind wing below them, a cream belly and a thin straight tongue reaching forward, each only about 10 pixels wide, all facing right, transparent background"
+ ],
+ [
+  "animal_quail",
+  "create_image_pro_flash",
+  "nine separate tiny quail birds arranged in a 3 by 3 grid with clear empty space between them, not touching. Each one standing in profile: a plump round light gray body, a brown wing with cream streaks, a tan belly, a small black face with a cream stripe, a short dark beak, one black teardrop head plume curling forward from the top of the head, two short thin legs. No yellow. Only about 9 pixels long and 9 pixels tall, all side view facing right, no ground, transparent background"
+ ],
+ [
+  "animal_jackrabbits",
+  "create_image_pro_flash",
+  "one tan-brown jackrabbit sitting up on its haunches with two very long upright ears with black tips, a lean light brown body with a cream belly, a dark eye and a small tail, about 14 pixels tall including the ears, side view facing right, on the bottom edge, no ground, transparent background"
+ ],
+ [
+  "animal_lizards",
+  "create_image_pro_flash",
+  "four separate small desert lizards arranged in a 2 by 2 grid with clear empty space between them, not touching. Each one seen from the side, low to the ground: a slim sandy tan body with a cream belly and three small rust-brown bands across the back, head raised a little at the right with a dark eye, four short bent legs and a long thin tail trailing to the left. Dry earth colours only: tan, brown, cream and a little rust, no green, no yellow and no pink. About 12 pixels long and 5 pixels tall, all facing right, no ground, no shadow, transparent background"
+ ]
+]

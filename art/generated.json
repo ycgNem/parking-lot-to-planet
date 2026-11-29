@@ -1,0 +1,1970 @@
+{
+  "patch_meadow_3": {
+    "status": "done",
+    "file": "public/assets/patches/meadow_3.png",
+    "size": [
+      40,
+      64
+    ],
+    "imageId": "077a8e43-7d6a-5c05-8bf4-ba45af39e47b",
+    "attempts": 2,
+    "notes": "Grass is 42px tall (rows 22-63), full width; a 1-2px dirt line at the very bottom."
+  },
+  "org_grass": {
+    "status": "done",
+    "file": "public/assets/organisms/grass.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "dc0302ed-39eb-5165-80fa-b964c7a16387",
+    "attempts": 2,
+    "notes": ""
+  },
+  "rubble_a": {
+    "status": "done",
+    "file": "public/assets/ground/rubble_a.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "8d51cce2-14ff-5b64-a316-78edc52b81a4",
+    "attempts": 1,
+    "notes": "Dark pile, 11px tall."
+  },
+  "rubble_b": {
+    "status": "done",
+    "file": "public/assets/ground/rubble_b.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "e5660663-f53e-5b09-a8d2-7877b86ed559",
+    "attempts": 1,
+    "notes": "Can plus pale scrap, 12px tall."
+  },
+  "rubble_c": {
+    "status": "done",
+    "file": "public/assets/ground/rubble_c.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "bd8b8db6-73bc-533b-ba6a-43d7c5a06279",
+    "attempts": 1,
+    "notes": ""
+  },
+  "pavement_intact": {
+    "status": "done",
+    "file": "public/assets/ground/pavement_intact.png",
+    "size": [
+      40,
+      16
+    ],
+    "imageId": "96a801e8-0a2f-5d6e-8cb0-92e7645cc1b1",
+    "attempts": 2,
+    "notes": "Slab art occupies rows 5-15 of the 16px canvas (11px tall, top 5 rows transparent); yellow line is row 5."
+  },
+  "soil_0": {
+    "status": "done",
+    "file": "public/assets/soil/soil_0.png",
+    "size": [
+      40,
+      56
+    ],
+    "imageId": "66c67788-756f-50ea-9934-cbd38b88c38a",
+    "attempts": 3,
+    "notes": "Calm layered dark gray fill with small stones, same style as soil_3/4 (attempt 2, a busier cobble texture, is kept in art/attempts). 2px dither strip at the very bottom."
+  },
+  "soil_1": {
+    "status": "done",
+    "file": "public/assets/soil/soil_1.png",
+    "size": [
+      40,
+      56
+    ],
+    "imageId": "33d03bea-27b8-5dbc-98a1-8265ec9bb9a6",
+    "attempts": 3,
+    "notes": "Brown topsoil is the top ~13px; layered gray fill below."
+  },
+  "soil_2": {
+    "status": "done",
+    "file": "public/assets/soil/soil_2.png",
+    "size": [
+      40,
+      56
+    ],
+    "imageId": "0253898b-e8e5-515e-a169-1b3de2456ecd",
+    "attempts": 3,
+    "notes": "Brown loam is the top ~30px; dark gray fill below."
+  },
+  "soil_3": {
+    "status": "done",
+    "file": "public/assets/soil/soil_3.png",
+    "size": [
+      40,
+      56
+    ],
+    "imageId": "2cba91b8-fb04-535f-a3c6-ee573a6bec3e",
+    "attempts": 2,
+    "notes": "Calmer, smoother style than soil_0..2 (layered, few stones); thin gravel band in the bottom 4px."
+  },
+  "soil_4": {
+    "status": "done",
+    "file": "public/assets/soil/soil_4.png",
+    "size": [
+      40,
+      56
+    ],
+    "imageId": "a45cdf6e-4365-5206-a28e-591a5cedbb94",
+    "attempts": 2,
+    "notes": "Warm layered brown, no gray except stones."
+  },
+  "patch_meadow_2": {
+    "status": "done",
+    "file": "public/assets/patches/meadow_2.png",
+    "size": [
+      40,
+      64
+    ],
+    "imageId": "ca42a530-2540-566c-bba4-23e30d4ae741",
+    "attempts": 1,
+    "notes": "Edit of meadow_3. Grass 16-24px, two flowers, dirt base. [palette-snapped]"
+  },
+  "patch_meadow_1": {
+    "status": "done",
+    "file": "public/assets/patches/meadow_1.png",
+    "size": [
+      40,
+      64
+    ],
+    "imageId": "b371f75b-5f14-5394-9df5-2a1c0f479101",
+    "attempts": 1,
+    "notes": "Edit of meadow_3. Dirt strip ~5px with sprouts, 9px tall in total. [palette-snapped]"
+  },
+  "bg_parking_lot_barren": {
+    "status": "done",
+    "file": "public/assets/backdrops/parking_lot_barren.png",
+    "size": [
+      256,
+      144
+    ],
+    "imageId": "4d052d23-f4d7-51df-af89-37f5ed746069",
+    "attempts": 5,
+    "notes": "Generated at 256x176 and cropped so the ground line (first earth row) is y=88. Earth below is flat #4a3222. imageId is the uncropped 256x176 source. [cropped from row 38 of a 256x? source, bottom 6 rows repeat the plain earth band]"
+  },
+  "pavement_cracked": {
+    "status": "done",
+    "file": "public/assets/ground/pavement_cracked.png",
+    "size": [
+      40,
+      16
+    ],
+    "imageId": "c9886d75-4024-519f-9012-d3150939e2b8",
+    "attempts": 2,
+    "notes": "Edit of pavement_intact on a 40x32 canvas, cropped back to 40x16. Same slab geometry as intact (rows 5-15); sprout tip reaches row 5. [transparent top margin cropped to 40x16, palette-snapped]"
+  },
+  "pavement_broken": {
+    "status": "done",
+    "file": "public/assets/ground/pavement_broken.png",
+    "size": [
+      40,
+      16
+    ],
+    "imageId": "8acefa40-e45c-5f0d-a09f-2d92643db686",
+    "attempts": 2,
+    "notes": "Edit of pavement_intact on a 40x32 canvas, cropped back to 40x16. Four chunks with 2px transparent gaps, same top line as intact (rows 5-15, one yellow nub at row 4). Chunks are upright, not tilted. [transparent top margin cropped to 40x16, palette-snapped]"
+  },
+  "patch_bare": {
+    "status": "done",
+    "file": "public/assets/patches/bare.png",
+    "size": [
+      40,
+      64
+    ],
+    "imageId": "39e4b3db-cefe-5618-99fe-551886a34f8d",
+    "attempts": 3,
+    "notes": "Generated at 40x16 and placed at the bottom of the 40x64 canvas. Dirt strip is the bottom 9px (rows 55-63), full width. [placed bottom-centre on 40x64 canvas]"
+  },
+  "patch_woodland_3": {
+    "status": "done",
+    "file": "public/assets/patches/woodland_3.png",
+    "size": [
+      40,
+      64
+    ],
+    "imageId": "8c65e656-885a-5f5c-bc02-b483fe4f6f1c",
+    "attempts": 2,
+    "notes": "Two trees filling the full height; attempt 2 is an edit of attempt 1 that rounds the canopy off (top corners transparent) so a lone patch does not read as a square block. woodland_1/2 were edited from attempt 1 and share its trunk positions. [palette-snapped]"
+  },
+  "patch_wetland_3": {
+    "status": "done",
+    "file": "public/assets/patches/wetland_3.png",
+    "size": [
+      40,
+      64
+    ],
+    "imageId": "f51e7371-33a4-5f48-a98d-6eb7cf6c0c8f",
+    "attempts": 2,
+    "notes": "Pond in the bottom 16px, now enclosed by dirt banks at both sides and the bottom (attempt 2 is an edit of attempt 1, whose water ran to the canvas edges); reeds and cattails up to 60px. [palette-snapped]"
+  },
+  "patch_compost_3": {
+    "status": "done",
+    "file": "public/assets/patches/compost_3.png",
+    "size": [
+      40,
+      64
+    ],
+    "imageId": "c5588331-39bf-578f-a83f-f63adc86e0dd",
+    "attempts": 1,
+    "notes": "Pallet frame + mound + steam wisp; 57px tall. [shifted down 3px]"
+  },
+  "under_roots": {
+    "status": "done",
+    "file": "public/assets/soil/overlay_roots.png",
+    "size": [
+      40,
+      56
+    ],
+    "imageId": "5afae8f2-c8a5-5058-be07-b2c8d2649bbe",
+    "attempts": 1,
+    "notes": "Hangs from the top edge (row 0), centred."
+  },
+  "under_worms": {
+    "status": "done",
+    "file": "public/assets/soil/overlay_worms.png",
+    "size": [
+      40,
+      56
+    ],
+    "imageId": "ce528716-d812-5485-af98-5355aad527d6",
+    "attempts": 1,
+    "notes": "Three worms, each ~12px, in the top 42 rows."
+  },
+  "org_wildflower_b": {
+    "status": "done",
+    "file": "public/assets/organisms/wildflower_b.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "c4275b8b-f92f-5969-b51b-3c90623ba620",
+    "attempts": 1,
+    "notes": ""
+  },
+  "org_moss": {
+    "status": "done",
+    "file": "public/assets/organisms/moss.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "c618ca6a-116a-5d82-a7bd-eee8089f48eb",
+    "attempts": 1,
+    "notes": "10px tall cushion, full width."
+  },
+  "org_fungi": {
+    "status": "done",
+    "file": "public/assets/organisms/fungi.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "d5251ca6-d052-577c-9eaf-f7268b3c9bca",
+    "attempts": 1,
+    "notes": ""
+  },
+  "org_reeds": {
+    "status": "done",
+    "file": "public/assets/organisms/reeds.png",
+    "size": [
+      16,
+      32
+    ],
+    "imageId": "23c8a658-d4d8-5f4f-a2bd-7335eaadbe68",
+    "attempts": 1,
+    "notes": ""
+  },
+  "org_sapling": {
+    "status": "done",
+    "file": "public/assets/organisms/sapling.png",
+    "size": [
+      16,
+      32
+    ],
+    "imageId": "21df388f-6858-5ca6-a0f8-c5388601ff31",
+    "attempts": 1,
+    "notes": ""
+  },
+  "bg_parking_lot_alive": {
+    "status": "done",
+    "file": "public/assets/backdrops/parking_lot_alive.png",
+    "size": [
+      256,
+      144
+    ],
+    "imageId": "5f83de6c-e0aa-50e4-959d-10d77d05b30f",
+    "attempts": 1,
+    "notes": "Edit of the cropped barren backdrop; composition identical. Palette-snapped from 78 colours. [palette-snapped]"
+  },
+  "patch_woodland_2": {
+    "status": "done",
+    "file": "public/assets/patches/woodland_2.png",
+    "size": [
+      40,
+      64
+    ],
+    "imageId": "ecf9ae19-d623-5e25-b420-4266fcf5c6ef",
+    "attempts": 1,
+    "notes": "Edit of woodland_3. Two young trees 37px tall in the same positions. [palette-snapped]"
+  },
+  "patch_woodland_1": {
+    "status": "done",
+    "file": "public/assets/patches/woodland_1.png",
+    "size": [
+      40,
+      64
+    ],
+    "imageId": "59995ac4-3504-59f4-a14e-b2a028c5cf4b",
+    "attempts": 1,
+    "notes": "Edit of woodland_3. Three staked saplings 16px tall on a dirt strip. [palette-snapped]"
+  },
+  "patch_wetland_2": {
+    "status": "done",
+    "file": "public/assets/patches/wetland_2.png",
+    "size": [
+      40,
+      64
+    ],
+    "imageId": "1b58bd6a-0a16-5c5a-8ed7-b6bb83becc70",
+    "attempts": 1,
+    "notes": "Edit of wetland_3. Small pond in dirt banks with two reed clumps, 33px tall. [palette-snapped]"
+  },
+  "patch_wetland_1": {
+    "status": "done",
+    "file": "public/assets/patches/wetland_1.png",
+    "size": [
+      40,
+      64
+    ],
+    "imageId": "9287afc3-0b01-5458-b009-0ac6a0727a11",
+    "attempts": 1,
+    "notes": "Edit of wetland_3. Muddy puddle in dirt with two shoots, 17px tall. [palette-snapped]"
+  },
+  "patch_compost_2": {
+    "status": "done",
+    "file": "public/assets/patches/compost_2.png",
+    "size": [
+      40,
+      64
+    ],
+    "imageId": "fb98d2f1-a66f-5ce4-9649-9ea0eb2388db",
+    "attempts": 1,
+    "notes": "Edit of compost_3. Clean frame, lighter heap; has more than the two mushrooms asked for. [palette-snapped, shifted down 3px]"
+  },
+  "patch_compost_1": {
+    "status": "done",
+    "file": "public/assets/patches/compost_1.png",
+    "size": [
+      40,
+      64
+    ],
+    "imageId": "be0e8ee1-3eb3-5a12-894a-a770b80a321d",
+    "attempts": 1,
+    "notes": "Edit of compost_3. Short frame with a leaf pile, 30px tall. [palette-snapped, shifted down 5px]"
+  },
+  "under_mycelium": {
+    "status": "done",
+    "file": "public/assets/soil/overlay_mycelium.png",
+    "size": [
+      40,
+      56
+    ],
+    "imageId": "00b207ae-cc13-5626-91c7-4207eec049dc",
+    "attempts": 2,
+    "notes": "Thin light-gray net covering the whole tile, 2 colours, no outline."
+  },
+  "org_wildflower": {
+    "status": "done",
+    "file": "public/assets/organisms/wildflower.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "df05e067-b886-5f13-9a3e-4b3da8a962bc",
+    "attempts": 3,
+    "notes": "13px tall, golden head, no black outline."
+  },
+  "arrival_seed_drift": {
+    "status": "done",
+    "file": "public/assets/arrivals/seed_drift.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "6f039d84-ced7-517b-851a-2c46970b6e09",
+    "attempts": 1,
+    "notes": "Cream parachute upper right, brown seed stalk lower left (drifts diagonally)."
+  },
+  "arrival_pollinator_swarm": {
+    "status": "done",
+    "file": "public/assets/arrivals/pollinator_swarm.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "a10c1bdc-8c0e-539d-b121-d877f22ac2d1",
+    "attempts": 1,
+    "notes": "Six bees, each ~7px."
+  },
+  "icon_biomass": {
+    "status": "done",
+    "file": "public/assets/icons/res_biomass.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "226c354f-5e75-5972-aa9c-93e831d3a075",
+    "attempts": 1,
+    "notes": ""
+  },
+  "icon_water": {
+    "status": "done",
+    "file": "public/assets/icons/res_water.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "2e150919-2013-54ba-9762-bb5c1f50fe6d",
+    "attempts": 1,
+    "notes": ""
+  },
+  "icon_seeds": {
+    "status": "done",
+    "file": "public/assets/icons/res_seeds.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "60471afc-08f0-5015-b261-859c65162ea2",
+    "attempts": 1,
+    "notes": ""
+  },
+  "icon_org_grass": {
+    "status": "done",
+    "file": "public/assets/icons/org_grass.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "f68a6f95-3466-5464-944c-7202dd44d646",
+    "attempts": 1,
+    "notes": ""
+  },
+  "icon_org_moss": {
+    "status": "done",
+    "file": "public/assets/icons/org_moss.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "8b93c64d-de32-5396-82fd-863a95bb9676",
+    "attempts": 1,
+    "notes": ""
+  },
+  "icon_org_wildflower": {
+    "status": "done",
+    "file": "public/assets/icons/org_wildflower.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "c3521e32-1d48-559b-a0f8-e2c0f52598dc",
+    "attempts": 1,
+    "notes": ""
+  },
+  "icon_org_fungi": {
+    "status": "done",
+    "file": "public/assets/icons/org_fungi.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "59887a62-1a99-5f98-b62d-1ac4365faafe",
+    "attempts": 1,
+    "notes": ""
+  },
+  "icon_org_reeds": {
+    "status": "done",
+    "file": "public/assets/icons/org_reeds.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "c1722d80-961a-5ac3-b00a-ad5919af8336",
+    "attempts": 1,
+    "notes": ""
+  },
+  "icon_org_worms": {
+    "status": "done",
+    "file": "public/assets/icons/org_worms.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "f789b443-a761-5b27-b269-64ff674cc679",
+    "attempts": 1,
+    "notes": ""
+  },
+  "icon_org_trees": {
+    "status": "done",
+    "file": "public/assets/icons/org_trees.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "31bfaa9e-791e-5249-8311-9c2e8f64bbdf",
+    "attempts": 1,
+    "notes": ""
+  },
+  "icon_hab_meadow": {
+    "status": "done",
+    "file": "public/assets/icons/hab_meadow.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "9be35654-d506-57dd-8c3b-49f669554dd8",
+    "attempts": 1,
+    "notes": ""
+  },
+  "icon_hab_woodland": {
+    "status": "done",
+    "file": "public/assets/icons/hab_woodland.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "f400df8e-e129-5ac9-8811-817e780c467a",
+    "attempts": 2,
+    "notes": "Two broadleaf trees, matching the woodland patch sprites."
+  },
+  "icon_hab_wetland": {
+    "status": "done",
+    "file": "public/assets/icons/hab_wetland.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "5a7d9a9d-7280-5e26-8b5b-371535b5963a",
+    "attempts": 1,
+    "notes": ""
+  },
+  "icon_hab_compost": {
+    "status": "done",
+    "file": "public/assets/icons/hab_compost.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "1256c72f-ce39-5ee6-aadb-aa8eba06da64",
+    "attempts": 1,
+    "notes": "Brown heap is a little hard to parse at 1x; the rust mushroom cap carries it."
+  },
+  "icon_fn_pollination": {
+    "status": "done",
+    "file": "public/assets/icons/fn_pollination.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "f6a3d891-e4a6-5488-8e45-d149e91cf9ba",
+    "attempts": 1,
+    "notes": ""
+  },
+  "icon_fn_decomposition": {
+    "status": "done",
+    "file": "public/assets/icons/fn_decomposition.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "4545aa05-0c3d-57fb-ac9e-d2fafd87fcb4",
+    "attempts": 1,
+    "notes": "Rim is cream with a dark outline (darker overall than the other medals)."
+  },
+  "icon_fn_retention": {
+    "status": "done",
+    "file": "public/assets/icons/fn_retention.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "a4df254b-4ebe-5773-a730-eddb22668f8b",
+    "attempts": 1,
+    "notes": ""
+  },
+  "icon_fn_self_sustaining": {
+    "status": "done",
+    "file": "public/assets/icons/fn_self_sustaining.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "34cc035a-4c7c-5156-9c05-4089559cedbf",
+    "attempts": 1,
+    "notes": ""
+  },
+  "icon_nutrients": {
+    "status": "done",
+    "file": "public/assets/icons/res_nutrients.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "416e2040-1dcb-5a6a-83ec-21de539e98dc",
+    "attempts": 2,
+    "notes": "Brown mound with cream sparkles; first take had a sprout and read like the seeds icon."
+  },
+  "arrival_rain_cloud": {
+    "status": "done",
+    "file": "public/assets/arrivals/rain_cloud.png",
+    "size": [
+      64,
+      32
+    ],
+    "imageId": "16d79ee7-3bbc-5544-bf28-aa12457146db",
+    "attempts": 2,
+    "notes": "Puffy cloud 56x29 inside the 64x32 canvas. Mid-gray with a darker underside, not as dark or blue as asked; tint in code if it must read stormier."
+  },
+  "icon_fn_canopy": {
+    "status": "done",
+    "file": "public/assets/icons/fn_canopy.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "50c22225-2c7b-5e47-93b0-8b6b9de5c228",
+    "attempts": 2,
+    "notes": ""
+  },
+  "bg_canal_barren": {
+    "status": "done",
+    "file": "public/assets/backdrops/canal_barren.png",
+    "size": [
+      256,
+      144
+    ],
+    "imageId": "36bcc86b-c926-5071-94ca-28d8e05819d6",
+    "attempts": 4,
+    "notes": "Generated at 256x176 and cropped so the ground line (first earth row) is y=88. Low bank (railing top y=38), skyline above. Earth below is flat #4a3222. imageId is the uncropped source. [cropped from row 34 of a 256x? source, bottom 2 rows repeat the plain earth band]"
+  },
+  "ui_button": {
+    "status": "done",
+    "file": "public/assets/ui/button.png",
+    "size": [
+      70,
+      23
+    ],
+    "imageId": "2506bd44-8a68-5a72-b183-21660b1fc3a2",
+    "attempts": 1,
+    "notes": "Real size 70x23 (transparent margins trimmed). 9-slice: border-image-slice 4 4 5 4 (top right bottom left); face is flat #74777f; cream highlight on the top 2 rows, dark shadow on the bottom 4-5 rows; corners are cut 3px. [transparent margins trimmed to 70x23]"
+  },
+  "ui_panel": {
+    "status": "done",
+    "file": "public/assets/ui/panel.png",
+    "size": [
+      74,
+      79
+    ],
+    "imageId": "af90043b-5364-512e-9b89-77d166b5a234",
+    "attempts": 2,
+    "notes": "Real size 74x79 (transparent margins trimmed). Stone border is 9px top, 8px right, 9px bottom, 8px left; fill is flat #2e3038. Moss sits on the top-left and bottom-right corners and reaches ~17px along the edges, so use border-image-slice 18 fill (corners 18x18) and border-image-repeat stretch; the stone edge has painted cracks that will stretch. [transparent margins trimmed to 74x79]"
+  },
+  "ui_button_green": {
+    "status": "done",
+    "file": "public/assets/ui/button_green.png",
+    "size": [
+      70,
+      23
+    ],
+    "imageId": "de7ccc3d-33ee-56b5-a2ca-7e45873f1c99",
+    "attempts": 4,
+    "notes": "Real size 70x23, same geometry as button.png (edit of the gray button, then remove_background, palette-snapped). 9-slice: border-image-slice 4 4 5 4. Two direct generations with a transparent background came back hollow (green face keyed out), hence the edit route. [transparent margins trimmed to 70x23, palette-snapped]"
+  },
+  "bg_canal_alive": {
+    "status": "done",
+    "file": "public/assets/backdrops/canal_alive.png",
+    "size": [
+      256,
+      144
+    ],
+    "imageId": "66995550-ce2b-544e-800d-3f50dadaaad7",
+    "attempts": 2,
+    "notes": "Edit of the cropped barren canal backdrop; same bank, railing and pipe positions. Palette-snapped from 72 colours. [palette-snapped]"
+  },
+  "sfx_sweep": {
+    "status": "done",
+    "file": "public/assets/audio/sfx_sweep.wav",
+    "size": null,
+    "imageId": "cb95883f-2e77-42d3-8b2c-29ccc944ffc3",
+    "attempts": 1,
+    "notes": "PCM WAV 44.1 kHz 16-bit stereo, 0.56 s, peak -7.0 dB. Chosen by mechanical checks only (duration, level, format); not auditioned by ear."
+  },
+  "sfx_crack": {
+    "status": "done",
+    "file": "public/assets/audio/sfx_crack.wav",
+    "size": null,
+    "imageId": "c5eeda0a-1e84-4de2-b417-a4211311523a",
+    "attempts": 1,
+    "notes": "PCM WAV 44.1 kHz 16-bit stereo, 1.02 s, peak 0.0 dB (full scale; play at reduced gain). Chosen by mechanical checks only (duration, level, format); not auditioned by ear."
+  },
+  "sfx_buy": {
+    "status": "done",
+    "file": "public/assets/audio/sfx_buy.wav",
+    "size": null,
+    "imageId": "60143f76-86fa-4edd-a1e3-38b7af854544",
+    "attempts": 3,
+    "notes": "PCM WAV 44.1 kHz 16-bit stereo, 0.46 s. Very quiet: peak -19.8 dB, mean -37.9 dB; needs about +14 dB gain in code or a regeneration. Three takes made; alternates in art/attempts/audio (take3 c3ba335e peaks -14.4 dB, take2 d788f403 -23.8 dB). Chosen by mechanical checks only (duration, level, format); not auditioned by ear. Shipped file replaced with take 3 (peak -14.4 dB); levelled with a gain in src/ui/audio.ts."
+  },
+  "sfx_soil_up": {
+    "status": "done",
+    "file": "public/assets/audio/sfx_soil_up.wav",
+    "size": null,
+    "imageId": "685d7f4b-5a62-4287-9096-63190cd99dfe",
+    "attempts": 1,
+    "notes": "PCM WAV 44.1 kHz 16-bit stereo, 0.84 s, peak -2.6 dB. Chosen by mechanical checks only (duration, level, format); not auditioned by ear."
+  },
+  "sfx_function": {
+    "status": "done",
+    "file": "public/assets/audio/sfx_function.wav",
+    "size": null,
+    "imageId": "c736e6c1-1217-4dfc-9184-8faaf3a1ccca",
+    "attempts": 1,
+    "notes": "PCM WAV 44.1 kHz 16-bit stereo, 2.51 s, peak -1.7 dB. Chosen by mechanical checks only (duration, level, format); not auditioned by ear."
+  },
+  "sfx_arrival": {
+    "status": "done",
+    "file": "public/assets/audio/sfx_arrival.wav",
+    "size": null,
+    "imageId": "855c7f54-fb60-4683-ac54-1ba53e86e63f",
+    "attempts": 1,
+    "notes": "PCM WAV 44.1 kHz 16-bit stereo, 0.84 s, peak -5.5 dB. Chosen by mechanical checks only (duration, level, format); not auditioned by ear."
+  },
+  "sfx_rain": {
+    "status": "done",
+    "file": "public/assets/audio/sfx_rain.wav",
+    "size": null,
+    "imageId": "c573c89c-a252-4f4a-95b8-58ff9f6a5170",
+    "attempts": 1,
+    "notes": "PCM WAV 44.1 kHz 16-bit stereo, 6.04 s, peak -6.5 dB. Not verified as a seamless loop; crossfade if looped. Chosen by mechanical checks only (duration, level, format); not auditioned by ear."
+  },
+  "sfx_handover": {
+    "status": "done",
+    "file": "public/assets/audio/sfx_handover.wav",
+    "size": null,
+    "imageId": "7b2cb0ea-c349-4447-a4f2-d10bed8e0798",
+    "attempts": 1,
+    "notes": "PCM WAV 44.1 kHz 16-bit stereo, 3.99 s, peak -1.7 dB. Chosen by mechanical checks only (duration, level, format); not auditioned by ear."
+  },
+  "music_barren": {
+    "status": "done",
+    "file": "public/assets/audio/music_barren.mp3",
+    "size": null,
+    "imageId": "55a3f302-9573-4bb7-956a-211f15be51b2",
+    "attempts": 1,
+    "notes": "MP3 256 kbps 48 kHz stereo, 156.0 s. Loop take 1 of original take 4e0df3f5. Loop points: loop_start 49.482 s, loop_end 116.049 s; play from 0, at loop_end jump to loop_start (intro plays once; the tail after loop_end is never needed). Other takes in art/attempts/audio. Chosen by mechanical checks only (duration, level, format); not auditioned by ear."
+  },
+  "music_alive": {
+    "status": "done",
+    "file": "public/assets/audio/music_alive.mp3",
+    "size": null,
+    "imageId": "c304d35e-9ff3-4825-9471-e4ac9a7817b8",
+    "attempts": 1,
+    "notes": "MP3 256 kbps 48 kHz stereo, 164.2 s. Loop take 1 of original take 2 (5ccbe0f2). Loop points: loop_start 42.562 s, loop_end 117.015 s. Original take 1 was NOT used and its file deleted: the music service refused to loop it, saying it matches a recording in its catalog. Chosen by mechanical checks only (duration, level, format); not auditioned by ear."
+  },
+  "bg_rooftop_barren": {
+    "status": "done",
+    "file": "public/assets/backdrops/rooftop_barren.png",
+    "size": [
+      256,
+      144
+    ],
+    "imageId": "eb645357-a8fd-51bb-89cd-eb595b1ab1b3",
+    "attempts": 2,
+    "notes": "Generated at 256x176 (attempt 1), then one edit pass to turn the plank-like wall into brick (attempt 2); cropped so the top row of the concrete roof slab is y=88. Slab band is rows 88-99, brick below. imageId is the uncropped 256x176 edit. [cropped from row 14 of a 256x? source, palette-snapped]"
+  },
+  "bg_brownfield_barren": {
+    "status": "done",
+    "file": "public/assets/backdrops/brownfield_barren.png",
+    "size": [
+      256,
+      144
+    ],
+    "imageId": "2abe89ec-5798-5a66-acd8-96c85128e0a6",
+    "attempts": 2,
+    "notes": "Generated at 256x176 (attempt 1 had green weeds), then one edit pass to remove all green (attempt 2); cropped so the first earth row is y=88. Earth below is flat #2a1d16. imageId is the uncropped 256x176 edit. [cropped from row 27 of a 256x? source, palette-snapped]"
+  },
+  "bg_rail_yard_barren": {
+    "status": "done",
+    "file": "public/assets/backdrops/rail_yard_barren.png",
+    "size": [
+      256,
+      144
+    ],
+    "imageId": "1fb7be86-b96f-5cae-bdfd-3888840972d2",
+    "attempts": 2,
+    "notes": "Generated at 256x176 (attempt 1 had green weeds and mottled earth), then one edit pass to remove all green and flatten the earth (attempt 2); cropped so the first earth row is y=88 (row 88 is a two-brown topsoil edge, flat #4a3222 from row 89). imageId is the uncropped 256x176 edit. [cropped from row 29 of a 256x? source, palette-snapped]"
+  },
+  "bg_rooftop_alive": {
+    "status": "done",
+    "file": "public/assets/backdrops/rooftop_alive.png",
+    "size": [
+      256,
+      144
+    ],
+    "imageId": "873b9222-6353-5976-b7f4-c9e3141cf56b",
+    "attempts": 2,
+    "notes": "Edit of the cropped barren backdrop; objects measured at offset (0,0) against barren. Attempt 1 had no clouds and a green tank. [palette-snapped]"
+  },
+  "bg_brownfield_alive": {
+    "status": "done",
+    "file": "public/assets/backdrops/brownfield_alive.png",
+    "size": [
+      256,
+      144
+    ],
+    "imageId": "66ba84e7-02cf-588f-92c5-5d286b1513ca",
+    "attempts": 1,
+    "notes": "Edit of the cropped barren backdrop; offset (0,0) against barren; earth band left the same flat dark brown as barren. [palette-snapped]"
+  },
+  "bg_rail_yard_alive": {
+    "status": "done",
+    "file": "public/assets/backdrops/rail_yard_alive.png",
+    "size": [
+      256,
+      144
+    ],
+    "imageId": "e580e423-e2d9-5002-9767-e53950800ee6",
+    "attempts": 2,
+    "notes": "Edit of the cropped barren backdrop; offset (0,0) against barren. Attempt 1 turned the skyline into mountains. The edit put a lighter earth edge at row 87, one row above barren's line at 88. [palette-snapped]"
+  },
+  "roof_intact": {
+    "status": "done",
+    "file": "public/assets/ground/roof_intact.png",
+    "size": [
+      40,
+      16
+    ],
+    "imageId": "159d5a33-caac-510b-9b6e-605a5f3e2a8d",
+    "attempts": 3,
+    "notes": "Edit of pavement_intact on a 40x32 canvas so the geometry is identical: cream gravel top row 5, opaque rows 5-15, full width. [transparent top margin cropped to 40x16, palette-snapped]"
+  },
+  "roof_cracked": {
+    "status": "done",
+    "file": "public/assets/ground/roof_cracked.png",
+    "size": [
+      40,
+      16
+    ],
+    "imageId": "d69843e3-1f64-55e1-8ec6-67d5c56e0b73",
+    "attempts": 5,
+    "notes": "Edit of roof_intact made on a white background (transparent-background edits erased this dark slab); rows 21-31 of the snapped result cropped onto the 40x16 canvas at row 5, nothing redrawn. Two cracks, no sprout. PixelLab remove_background erased it (attempt 5)."
+  },
+  "roof_broken": {
+    "status": "done",
+    "file": "public/assets/ground/roof_broken.png",
+    "size": [
+      40,
+      16
+    ],
+    "imageId": "930951e1-38c7-5d5a-83d8-59a960eb2311",
+    "attempts": 5,
+    "notes": "Edit of roof_intact made on a white background; the four slab chunks (columns 0-8, 10-18, 20-28, 30-39, rows 21-31 of the snapped result) cropped and placed at the same x on the 40x16 canvas, leaving the three 1px gap columns transparent. Nothing redrawn. remove_background (attempt 5) stripped the cream top row."
+  },
+  "slab_intact": {
+    "status": "done",
+    "file": "public/assets/ground/slab_intact.png",
+    "size": [
+      40,
+      16
+    ],
+    "imageId": "b2b8e701-d15d-5461-9a2d-26309e50f133",
+    "attempts": 2,
+    "notes": "Edit of pavement_intact on a 40x32 canvas: same geometry. Attempt 1 had a cross-shaped rust streak. [transparent top margin cropped to 40x16, palette-snapped]"
+  },
+  "slab_cracked": {
+    "status": "done",
+    "file": "public/assets/ground/slab_cracked.png",
+    "size": [
+      40,
+      16
+    ],
+    "imageId": "f2642518-0fbb-50aa-ae05-7ded5cc1e001",
+    "attempts": 1,
+    "notes": "Edit of slab_intact. A sprout rises 2px above the surface (rows 3-4). [transparent top margin cropped to 40x16, palette-snapped]"
+  },
+  "slab_broken": {
+    "status": "done",
+    "file": "public/assets/ground/slab_broken.png",
+    "size": [
+      40,
+      16
+    ],
+    "imageId": "22532278-cf6f-525a-a989-f6ff322e9810",
+    "attempts": 2,
+    "notes": "Edit of slab_intact. Attempt 1 sat one row low and lost the top line. [transparent top margin cropped to 40x16, palette-snapped]"
+  },
+  "track_intact": {
+    "status": "done",
+    "file": "public/assets/ground/track_intact.png",
+    "size": [
+      40,
+      16
+    ],
+    "imageId": "a5e6a3be-e9aa-5a2c-aea2-4314049a6fac",
+    "attempts": 2,
+    "notes": "Edit of pavement_intact on a 40x32 canvas: rail along the top row, sleeper ends, ballast. Attempt 2 had a saturated orange rail. [transparent top margin cropped to 40x16, palette-snapped]"
+  },
+  "track_cracked": {
+    "status": "done",
+    "file": "public/assets/ground/track_cracked.png",
+    "size": [
+      40,
+      16
+    ],
+    "imageId": "fd861c4f-18b4-586f-b0e7-69752096019b",
+    "attempts": 1,
+    "notes": "Edit of track_intact. A bent rail end rises 1px above the surface (row 4). [transparent top margin cropped to 40x16, palette-snapped]"
+  },
+  "track_broken": {
+    "status": "done",
+    "file": "public/assets/ground/track_broken.png",
+    "size": [
+      40,
+      16
+    ],
+    "imageId": "d45d3676-8667-597f-86c1-0fb2aea2aa28",
+    "attempts": 1,
+    "notes": "Edit of track_intact. One fragment rises 1px above the surface (row 4). [transparent top margin cropped to 40x16, palette-snapped]"
+  },
+  "under_toxin": {
+    "status": "done",
+    "file": "public/assets/soil/overlay_toxin.png",
+    "size": [
+      40,
+      56
+    ],
+    "imageId": "b5acc344-6497-5894-b17d-cbb69e16d9f2",
+    "attempts": 1,
+    "notes": "Rusty barrel on its side with black sludge blobs; nothing else in the tile."
+  },
+  "org_lichen": {
+    "status": "done",
+    "file": "public/assets/organisms/lichen.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "875a812e-1517-51d7-995c-012fac338d1d",
+    "attempts": 1,
+    "notes": "[shifted down 1px]"
+  },
+  "org_shrub": {
+    "status": "done",
+    "file": "public/assets/organisms/shrub.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "7e46873b-f2d4-563a-adbe-8916ba229480",
+    "attempts": 1,
+    "notes": ""
+  },
+  "org_fern": {
+    "status": "done",
+    "file": "public/assets/organisms/fern.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "db5e06d4-abec-5248-9018-368bcf957747",
+    "attempts": 1,
+    "notes": ""
+  },
+  "org_sedge": {
+    "status": "done",
+    "file": "public/assets/organisms/sedge.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "1c2abf71-e968-55fa-b0af-7c10df74d76e",
+    "attempts": 3,
+    "notes": "Attempt 1 was noisy with cream heads, attempt 2 had a heavy outline; 3 matches the M1 grass style."
+  },
+  "icon_org_lichen": {
+    "status": "done",
+    "file": "public/assets/icons/org_lichen.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "1f02d9ba-fb93-5128-8bc1-69f49a8e5618",
+    "attempts": 1,
+    "notes": ""
+  },
+  "icon_org_shrubs": {
+    "status": "done",
+    "file": "public/assets/icons/org_shrubs.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "d4c07344-0fde-51ff-9f96-47a6ffc44038",
+    "attempts": 1,
+    "notes": ""
+  },
+  "icon_org_ferns": {
+    "status": "done",
+    "file": "public/assets/icons/org_ferns.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "a975c723-b6a2-585a-9459-c3a819ee0cd6",
+    "attempts": 1,
+    "notes": ""
+  },
+  "icon_org_sedges": {
+    "status": "done",
+    "file": "public/assets/icons/org_sedges.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "315194cf-efc2-5dff-a1c6-0c3215ca6ed6",
+    "attempts": 1,
+    "notes": ""
+  },
+  "animal_bees": {
+    "status": "done",
+    "file": "public/assets/animals/bees.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "a5e66218-e615-58ab-9fa5-43343b606256",
+    "attempts": 3,
+    "notes": "One 8x8 bee split untouched from a 3x3 grid sheet and centred on 16x16 (single 16x16 generations filled the canvas)."
+  },
+  "animal_moths": {
+    "status": "done",
+    "file": "public/assets/animals/moths.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "f7365724-5df3-50b2-8798-b14deb6f7b41",
+    "attempts": 2,
+    "notes": "One 9x9 moth split untouched from a grid sheet and centred."
+  },
+  "animal_woodlice": {
+    "status": "done",
+    "file": "public/assets/animals/woodlice.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "df87464d-0cb5-51eb-aa52-2b4f7f7b699a",
+    "attempts": 2,
+    "notes": "One 9x6 woodlouse split untouched from a grid sheet, bottom-centre."
+  },
+  "animal_beetles": {
+    "status": "done",
+    "file": "public/assets/animals/beetles.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "291a7a42-1f24-5a1f-8dd5-a3ef67d83d1e",
+    "attempts": 1,
+    "notes": "One 9x6 beetle split untouched from a grid sheet, bottom-centre."
+  },
+  "animal_snails": {
+    "status": "done",
+    "file": "public/assets/animals/snails.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "b38015cd-cf52-55fd-98fe-ec3b43e7c20f",
+    "attempts": 2,
+    "notes": "One 9x7 snail split untouched from a grid sheet, bottom-centre."
+  },
+  "animal_frogs": {
+    "status": "done",
+    "file": "public/assets/animals/frogs.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "3b32d670-3bc3-5459-bcad-253109f66579",
+    "attempts": 1,
+    "notes": "One 9x7 frog split untouched from a grid sheet, bottom-centre."
+  },
+  "animal_sparrows": {
+    "status": "done",
+    "file": "public/assets/animals/sparrows.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "1fa4d77a-3a42-5f4e-8424-187daeb152c9",
+    "attempts": 4,
+    "notes": "One 10x8 sparrow split untouched from a grid sheet, bottom-centre."
+  },
+  "animal_squirrels": {
+    "status": "weak",
+    "file": "public/assets/animals/squirrels.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "343f9add-fe63-55b7-8483-ef4d6f170fbf",
+    "attempts": 8,
+    "notes": "Readable sprite but out of scale: 14x14, larger than the 12px asked and nearly as tall as the fox. Four grid-sheet retries for a smaller one (attempts 2-5, 8 to 12px) were unreadable blobs. Three more in the M3 batch: 6 (single sprite, 12x11) split into a brown lump and a striped tail, 7 (a row of three, 11x11) was in scale but muddier, with stray yellow and pale-green highlights, and 8 (single sprite, rust and brown colours only) came out as a tan blob facing left. None is clearly better in the scene, so the first attempt is kept."
+  },
+  "animal_rabbits": {
+    "status": "done",
+    "file": "public/assets/animals/rabbits.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "d34c3670-f989-5ccc-ae20-5cc1b58ef409",
+    "attempts": 4,
+    "notes": "13x15 with ears, larger than the 12px asked. Three grid-sheet retries for a smaller one (attempts 2-4) were worse."
+  },
+  "animal_geese": {
+    "status": "done",
+    "file": "public/assets/animals/geese.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "7f8c7eab-134b-5330-9812-a95b269f5f0e",
+    "attempts": 2,
+    "notes": "15x16."
+  },
+  "animal_swallows": {
+    "status": "done",
+    "file": "public/assets/animals/swallows.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "3e4af3d5-7086-5157-8f49-43f68e3f4b0e",
+    "attempts": 1,
+    "notes": "14x14, centred."
+  },
+  "animal_bats": {
+    "status": "done",
+    "file": "public/assets/animals/bats.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "7fa2cebd-1abb-56e1-b11f-cc5f588f67eb",
+    "attempts": 1,
+    "notes": "16x11, centred."
+  },
+  "animal_fox": {
+    "status": "done",
+    "file": "public/assets/animals/fox.png",
+    "size": [
+      24,
+      16
+    ],
+    "imageId": "4d24a398-586d-542b-a134-72ba08cd52c7",
+    "attempts": 1,
+    "notes": "20x15 on the 24x16 canvas."
+  },
+  "animal_owl": {
+    "status": "done",
+    "file": "public/assets/animals/owl.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "54ccb4be-1d06-501a-b142-aa604e3a8b44",
+    "attempts": 2,
+    "notes": "14x15. Attempt 1 had a perch strip."
+  },
+  "animal_heron": {
+    "status": "done",
+    "file": "public/assets/animals/heron.png",
+    "size": [
+      16,
+      24
+    ],
+    "imageId": "ace384ff-7181-57a7-9e45-5abc50c09e48",
+    "attempts": 3,
+    "notes": "15x23 on 16x24. Attempt 1 stood in a grass tuft, attempt 2 was a three-colour silhouette."
+  },
+  "icon_role_pollinator": {
+    "status": "done",
+    "file": "public/assets/icons/role_pollinator.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "1c1fddf6-1814-5420-884d-10fea8be422a",
+    "attempts": 3,
+    "notes": "Diamond badge with dark gray rim; base for the detritivore and insectivore edits."
+  },
+  "icon_role_detritivore": {
+    "status": "done",
+    "file": "public/assets/icons/role_detritivore.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "b7db98e5-6a89-5a62-91a4-47a38dddbcc9",
+    "attempts": 2,
+    "notes": "Edit of the pollinator badge so the diamond and rim match. [palette-snapped]"
+  },
+  "icon_role_seed_disperser": {
+    "status": "done",
+    "file": "public/assets/icons/role_seed_disperser.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "a4c1b8f0-508f-5fb7-bf38-84c75856be12",
+    "attempts": 1,
+    "notes": ""
+  },
+  "icon_role_grazer": {
+    "status": "done",
+    "file": "public/assets/icons/role_grazer.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "41a6deb9-609d-5ae7-b4cf-66654be30572",
+    "attempts": 1,
+    "notes": ""
+  },
+  "icon_role_insectivore": {
+    "status": "done",
+    "file": "public/assets/icons/role_insectivore.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "903f7929-71e3-5433-9a79-815a0e182e66",
+    "attempts": 3,
+    "notes": "Edit of the pollinator badge. Attempts 1-2 had a navy or missing rim. [palette-snapped]"
+  },
+  "icon_role_apex": {
+    "status": "done",
+    "file": "public/assets/icons/role_apex.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "7b187496-e2ef-5309-8c0e-8533636ac170",
+    "attempts": 1,
+    "notes": "Gold-rimmed diamond, fox head on dark."
+  },
+  "icon_medal": {
+    "status": "done",
+    "file": "public/assets/icons/medal.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "338e9425-69c2-53b2-a28b-45d48e4c6ee5",
+    "attempts": 1,
+    "notes": ""
+  },
+  "icon_medal_locked": {
+    "status": "done",
+    "file": "public/assets/icons/medal_locked.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "e0655e7d-42f1-56cb-90db-8fd13b83222f",
+    "attempts": 1,
+    "notes": "Edit of icon_medal. [palette-snapped]"
+  },
+  "icon_seed_packet": {
+    "status": "done",
+    "file": "public/assets/icons/seed_packet.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "ff7312d6-cecc-53eb-baa1-f4e563eb3c07",
+    "attempts": 1,
+    "notes": ""
+  },
+  "arrival_migration": {
+    "status": "done",
+    "file": "public/assets/arrivals/migration.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "d618758a-c4a2-5787-ab25-d8fdad95ad52",
+    "attempts": 3,
+    "notes": "Seven small birds in a > formation heading right. Attempt 1 was not a V, attempt 2 birds read as rosettes."
+  },
+  "arrival_nesting": {
+    "status": "done",
+    "file": "public/assets/arrivals/nesting.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "e0b18486-ba2f-55ae-81b3-40f5de6f2b63",
+    "attempts": 1,
+    "notes": ""
+  },
+  "sfx_animal": {
+    "status": "done",
+    "file": "public/assets/audio/sfx_animal.wav",
+    "size": null,
+    "imageId": "0c00401e-3a6b-454d-9734-3e750f7b0e87",
+    "attempts": 1,
+    "notes": "PCM WAV 44.1 kHz 16-bit stereo, 1.21 s, peak -3.7 dB, mean -18.3 dB. Chosen by mechanical checks only (duration, level, format); not auditioned by ear."
+  },
+  "sfx_achievement": {
+    "status": "done",
+    "file": "public/assets/audio/sfx_achievement.wav",
+    "size": null,
+    "imageId": "2a6940a5-ff96-4f35-85df-1f427782136e",
+    "attempts": 1,
+    "notes": "PCM WAV 44.1 kHz 16-bit stereo, 1.02 s, peak -5.6 dB, mean -27.6 dB, silent from 0.89 s. Chosen by mechanical checks only (duration, level, format); not auditioned by ear."
+  },
+  "music_wild": {
+    "status": "done",
+    "file": "public/assets/audio/music_wild.mp3",
+    "size": null,
+    "imageId": "61ff046f-8f22-49e2-8aba-ab6659ed2d5e",
+    "attempts": 1,
+    "notes": "MP3 256 kbps 48 kHz stereo, track length 227.3 s. Loop take 1 of original take 1 (26fff56b). Loop points: loop_start 62.671 s, loop_end 173.440 s (play to loop_end, jump back to loop_start). Made with bpm=96 and exclude='fade out, electric guitar, drum kit, synthesizer, vocals'. Mean level -15.8 dB (music_alive -15.9 dB); estimated tempo about 97 BPM (music_alive about 93 BPM, same estimator). The 2 s after loop_end match the 2 s after loop_start (spectrogram similarity 0.998, against about 0.7 for unrelated positions). Chosen by mechanical checks only; not auditioned by ear. Other takes are in art/attempts/audio/."
+  },
+  "icon_site_parking_lot": {
+    "status": "done",
+    "file": "public/assets/icons/site_parking_lot.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "fb2293a9-16f3-5257-9d9a-d95fcd4d8a4f",
+    "attempts": 4,
+    "notes": "Edit of a plain rounded-square frame generated first (helper image 0e632377). Attempts 1-2 were full-bleed scenes with no badge frame; 3 was a correct badge but only 20x22. [palette-snapped]"
+  },
+  "icon_site_canal": {
+    "status": "done",
+    "file": "public/assets/icons/site_canal.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "4078d1b9-1b7a-5667-9407-e2941fc11dd9",
+    "attempts": 4,
+    "notes": "Edit of the finished rooftop badge so the frame matches. Attempts 1-2 had no badge frame; 3 lost the frame to background removal. [palette-snapped]"
+  },
+  "icon_site_rooftop": {
+    "status": "done",
+    "file": "public/assets/icons/site_rooftop.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "0decd467-6669-5401-b57f-fb707ea74116",
+    "attempts": 3,
+    "notes": "Edit of a plain rounded-square frame generated first (helper image 0e632377). Attempts 1-2 had no badge frame. Base for the canal, brownfield and rail yard edits. [palette-snapped]"
+  },
+  "icon_site_brownfield": {
+    "status": "done",
+    "file": "public/assets/icons/site_brownfield.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "374c8fa1-33af-597d-b084-ebfa0e8ee9e7",
+    "attempts": 4,
+    "notes": "Edit of the finished rooftop badge so the frame matches. Attempts 1-2 had no badge frame; 3 lost most of the frame. [palette-snapped]"
+  },
+  "icon_site_rail_yard": {
+    "status": "done",
+    "file": "public/assets/icons/site_rail_yard.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "cbe947a1-8433-5209-9dfe-2d5bfc5e87b1",
+    "attempts": 8,
+    "notes": "Edit of the finished canal badge drawn on a white background (image 7a560815), then PixelLab remove_background (simple; the complex mode, attempt 8, gave the same result). Transparent-background edits lost the dark frame three times (attempts 3-5); attempts 1-2 had no badge frame. The cut-out took the outer 1px ring, so the badge is 28x28 with a complete frame where the other four are 30x30. [palette-snapped]"
+  },
+  "bg_gravel_pit_barren": {
+    "status": "done",
+    "file": "public/assets/backdrops/gravel_pit_barren.png",
+    "size": [
+      256,
+      144
+    ],
+    "imageId": "dd593e82-ca8b-5779-af9b-edee5bc08100",
+    "attempts": 1,
+    "notes": "Generated at 256x176 and cropped so the first earth row is y=88; flat #4a3222 below. No green. imageId is the uncropped source. [cropped from row 42 of a 256x? source, bottom 10 rows repeat the plain earth band]"
+  },
+  "bg_mesa_barren": {
+    "status": "done",
+    "file": "public/assets/backdrops/mesa_barren.png",
+    "size": [
+      256,
+      144
+    ],
+    "imageId": "5df36e6c-b913-5b44-9407-f6c0c23c15f2",
+    "attempts": 1,
+    "notes": "Generated at 256x176 and cropped so the first earth row is y=88 (rows 31-174 of the source; its gray last row is left out). Huge pale sky, buttes low on the horizon, cairn at x=110. Earth below is flat #4a3222. No green. imageId is the uncropped source. [cropped from row 31 of a 256x? source]"
+  },
+  "bg_burn_scar_barren": {
+    "status": "done",
+    "file": "public/assets/backdrops/burn_scar_barren.png",
+    "size": [
+      256,
+      144
+    ],
+    "imageId": "979b6897-7483-58f8-9120-6085eee3eba5",
+    "attempts": 1,
+    "notes": "Generated at 256x176 and cropped so the first earth row is y=88 (a near-black edge line sits at y=87). Gray sky with a tan-rust haze band, black snags, burnt fence. Earth below is flat #2a1d16. No green. imageId is the uncropped source. [cropped from row 32 of a 256x? source]"
+  },
+  "gravel_intact": {
+    "status": "done",
+    "file": "public/assets/ground/gravel_intact.png",
+    "size": [
+      40,
+      16
+    ],
+    "imageId": "2b93c53f-60e1-527e-93bc-544c265bdfdb",
+    "attempts": 2,
+    "notes": "Edit of pavement_intact on a 40x32 canvas: same geometry (opaque rows 5-15, pale top edge on row 5). Attempt 1 sat one row low and was a low-contrast smear. [transparent top margin cropped to 40x16, palette-snapped]"
+  },
+  "patch_scrub_3": {
+    "status": "done",
+    "file": "public/assets/patches/scrub_3.png",
+    "size": [
+      40,
+      64
+    ],
+    "imageId": "b8525fa6-ac15-5322-b6f1-f0e698daf02a",
+    "attempts": 2,
+    "notes": "Mesquite with a feathery canopy to the top of the canvas, two sagebrush clumps, a barrel cactus and dry grass on a full-width dirt base. Attempt 2 is an edit of attempt 1 (8dad8038) that gives the gray sagebrush pale green leaf tips so it reads as a plant, not rocks; scrub_1/2 are edited from it. [palette-snapped]"
+  },
+  "org_sagebrush": {
+    "status": "done",
+    "file": "public/assets/organisms/sagebrush.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "de7735a6-d96e-50c7-a3d6-dacc2551d6e1",
+    "attempts": 2,
+    "notes": "14x13 pale green dome. Attempt 1 was a white-gray blob that read as a stone."
+  },
+  "org_biocrust": {
+    "status": "done",
+    "file": "public/assets/organisms/biocrust.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "266d2134-37c0-550b-8231-b94bb0cda61e",
+    "attempts": 1,
+    "notes": "Full width, 6px tall: dark brown lumps with green and rust lichen dots."
+  },
+  "org_succulent": {
+    "status": "done",
+    "file": "public/assets/organisms/succulent.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "d54a4ad1-e192-5886-90cf-06950f3a980c",
+    "attempts": 1,
+    "notes": "14x15 barrel cactus with a magenta flower."
+  },
+  "org_mesquite": {
+    "status": "done",
+    "file": "public/assets/organisms/mesquite.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "749d0f13-35ef-5bf2-9917-eeb3fb6624c5",
+    "attempts": 1,
+    "notes": "15x15 gnarled tree with yellow and rust pods."
+  },
+  "icon_org_biocrust": {
+    "status": "done",
+    "file": "public/assets/icons/org_biocrust.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "0624ea03-6ad0-5b4c-812e-5a6ad2560042",
+    "attempts": 1,
+    "notes": ""
+  },
+  "icon_org_succulents": {
+    "status": "done",
+    "file": "public/assets/icons/org_succulents.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "3b132ac8-bd7f-5ccb-921a-2a58602f989c",
+    "attempts": 1,
+    "notes": ""
+  },
+  "icon_org_mesquite": {
+    "status": "done",
+    "file": "public/assets/icons/org_mesquite.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "7ca2b071-3fe7-55a1-a782-3b2f3fece8c7",
+    "attempts": 1,
+    "notes": "31x31, fills the canvas."
+  },
+  "icon_hab_scrub": {
+    "status": "done",
+    "file": "public/assets/icons/hab_scrub.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "a39efc1a-c90d-5b89-98be-dfa07bbb4d40",
+    "attempts": 1,
+    "notes": "Round badge 28x29 like hab_woodland: tan ground, gray-white sagebrush, small cactus, blue sky."
+  },
+  "icon_site_burn_scar": {
+    "status": "done",
+    "file": "public/assets/icons/site_burn_scar.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "782f87de-8b71-5723-8d97-e6ce2f45e858",
+    "attempts": 1,
+    "notes": "Edit of the finished rooftop badge; frame identical to it (30x30). [palette-snapped]"
+  },
+  "icon_site_mesa": {
+    "status": "done",
+    "file": "public/assets/icons/site_mesa.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "aa720a9d-7191-5931-b285-76f735c39b21",
+    "attempts": 1,
+    "notes": "Edit of the finished rooftop badge; frame complete on all four sides, one row shorter at the bottom than rooftop (30x29). [palette-snapped]"
+  },
+  "animal_coyote": {
+    "status": "done",
+    "file": "public/assets/animals/coyote.png",
+    "size": [
+      24,
+      16
+    ],
+    "imageId": "724e9796-5377-5ddc-8c75-37cec3f7c885",
+    "attempts": 1,
+    "notes": "20x15 on the 24x16 canvas."
+  },
+  "animal_darklings": {
+    "status": "done",
+    "file": "public/assets/animals/darklings.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "8c123118-d55b-5b3a-b5c4-feb90a82f269",
+    "attempts": 1,
+    "notes": "One 8x8 beetle split untouched from a 3x3 grid sheet (32x32), bottom-centre. Tail end raised."
+  },
+  "bg_dry_wash_barren": {
+    "status": "done",
+    "file": "public/assets/backdrops/dry_wash_barren.png",
+    "size": [
+      256,
+      144
+    ],
+    "imageId": "64634e5f-8340-5dad-b5be-8ac4bdff3a81",
+    "attempts": 2,
+    "notes": "Generated at 256x176 (attempt 1, 62ba90bf, had a blue sky and a 1px gray border on the left and bottom edges), then one edit pass for a washed-out pale sky and no border (attempt 2); cropped so the first earth row is y=88 (a tan edge line at y=87). Earth below is flat #4a3222. imageId is the uncropped 256x176 edit. [cropped from row 37 of a 256x? source, bottom 5 rows repeat the plain earth band, palette-snapped to the gray, soil, yellow, rust and cream colours only]"
+  },
+  "bg_salt_flat_barren": {
+    "status": "done",
+    "file": "public/assets/backdrops/salt_flat_barren.png",
+    "size": [
+      256,
+      144
+    ],
+    "imageId": "b8cf64c7-9a9e-5a51-b912-9fceb96610a3",
+    "attempts": 2,
+    "notes": "Generated at 256x176 (attempt 1, 7fad99c1, had a strip of blue at the top and a 1px gray border on the left and bottom edges), then one edit pass to remove both (attempt 2); cropped so the first earth row is y=88. Earth below is flat #4a3222. imageId is the uncropped 256x176 edit. [source rows 175-175 left out, cropped from row 38 of a 256x? source, bottom 7 rows repeat the plain earth band, palette-snapped to the gray, soil, yellow, rust and cream colours only]"
+  },
+  "bg_gravel_pit_alive": {
+    "status": "done",
+    "file": "public/assets/backdrops/gravel_pit_alive.png",
+    "size": [
+      256,
+      144
+    ],
+    "imageId": "b5ec694f-8f88-5464-b494-7e56bd17e2a4",
+    "attempts": 2,
+    "notes": "Edit of the cropped barren backdrop; hopper, conveyor, heaps and ledges at offset (0,0) against barren, same ground line (dark edge row 87, earth from 88, left the same flat #4a3222). Attempt 1 kept the walls mostly gray; 2 asked for more green and has trees on the rim and a pond. [palette-snapped]"
+  },
+  "bg_burn_scar_alive": {
+    "status": "done",
+    "file": "public/assets/backdrops/burn_scar_alive.png",
+    "size": [
+      256,
+      144
+    ],
+    "imageId": "9e55bf17-46f2-5762-b872-4d043131ac4c",
+    "attempts": 1,
+    "notes": "Edit of the cropped barren backdrop; every snag and the fence at offset (0,0) against barren, same ground line; fireweed and saplings between the trunks. The tan haze band of barren became a gray ridge. Earth band left the same flat #2a1d16. [palette-snapped]"
+  },
+  "sand_intact": {
+    "status": "done",
+    "file": "public/assets/ground/sand_intact.png",
+    "size": [
+      40,
+      16
+    ],
+    "imageId": "f94da903-50e2-5cde-b840-ba92330c9e2f",
+    "attempts": 2,
+    "notes": "Edit of pavement_intact on a 40x32 canvas: same geometry (opaque rows 5-15, cream top edge on row 5). Smooth tan sand with a few pebbles and a darker ragged base; the ripple lines asked for are faint. Attempt 1 sat one row low. [transparent top margin cropped to 40x16, palette-snapped]"
+  },
+  "salt_intact": {
+    "status": "done",
+    "file": "public/assets/ground/salt_intact.png",
+    "size": [
+      40,
+      16
+    ],
+    "imageId": "e520995f-bf48-52ce-af42-9d72c3d0c4bd",
+    "attempts": 2,
+    "notes": "Edit of pavement_intact on a 40x32 canvas: same geometry. Cream-white crust with gray crack lines over a tan mud band. Attempt 1 sat one row low. [transparent top margin cropped to 40x16, palette-snapped]"
+  },
+  "ash_intact": {
+    "status": "done",
+    "file": "public/assets/ground/ash_intact.png",
+    "size": [
+      40,
+      16
+    ],
+    "imageId": "a0330b2a-5851-539e-b420-930b9c67ba81",
+    "attempts": 2,
+    "notes": "Edit of pavement_intact on a 40x32 canvas: same geometry. Mid gray top edge, dark gray ash with black charred sticks. Attempt 1 sat one row low. [transparent top margin cropped to 40x16, palette-snapped]"
+  },
+  "gravel_cracked": {
+    "status": "done",
+    "file": "public/assets/ground/gravel_cracked.png",
+    "size": [
+      40,
+      16
+    ],
+    "imageId": "26f9faa9-2130-5321-b5fe-24c60deb8b35",
+    "attempts": 1,
+    "notes": "Edit of gravel_intact. Two cracks; a sprout rises 2px above the surface (rows 3-4). [transparent top margin cropped to 40x16, palette-snapped]"
+  },
+  "gravel_broken": {
+    "status": "done",
+    "file": "public/assets/ground/gravel_broken.png",
+    "size": [
+      40,
+      16
+    ],
+    "imageId": "4f092322-9793-549f-acd4-274a7f065823",
+    "attempts": 1,
+    "notes": "Edit of gravel_intact. Four loose pebble heaps with transparent gaps; the heaps top out one row below the intact surface (row 6). [transparent top margin cropped to 40x16, palette-snapped]"
+  },
+  "patch_scrub_2": {
+    "status": "done",
+    "file": "public/assets/patches/scrub_2.png",
+    "size": [
+      40,
+      64
+    ],
+    "imageId": "76de0166-7807-5403-8fa7-1adcc5e878a6",
+    "attempts": 1,
+    "notes": "Edit of scrub_3. No tree: the same two sagebrush clumps and cactus, 32px tall, same dirt base. [palette-snapped]"
+  },
+  "patch_scrub_1": {
+    "status": "done",
+    "file": "public/assets/patches/scrub_1.png",
+    "size": [
+      40,
+      64
+    ],
+    "imageId": "dd8b926e-ef4c-5e7c-adeb-d571f904240b",
+    "attempts": 1,
+    "notes": "Edit of scrub_3. Three sagebrush seedlings on a dirt strip, 16px tall in total. [palette-snapped]"
+  },
+  "icon_org_sagebrush": {
+    "status": "done",
+    "file": "public/assets/icons/org_sagebrush.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "2f7bb1f7-c1d2-5388-9075-d7c94a534808",
+    "attempts": 2,
+    "notes": "Green leafy dome with silver-gray leaf tips. Attempt 1 was gray-white and read as a crystal."
+  },
+  "icon_res_links": {
+    "status": "done",
+    "file": "public/assets/icons/res_links.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "7b82935e-0c59-52b3-9dee-a6c46090a555",
+    "attempts": 3,
+    "notes": "16x16 like the other resource icons (res_seeds, res_biomass, res_water), which the UI draws at 2x. Two interlocked sky-blue links. Attempt 1 was an open hook, attempt 3 a diagonal pair that read less clearly."
+  },
+  "animal_lizards": {
+    "status": "done",
+    "file": "public/assets/animals/lizards.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "0c05febe-1c9a-57c1-93b3-a1f0985b77e2",
+    "attempts": 2,
+    "notes": "One 15x7 lizard split untouched from a 2x2 grid sheet (32x32), bottom-centre. Attempt 1 was orange with pale green and magenta."
+  },
+  "animal_quail": {
+    "status": "done",
+    "file": "public/assets/animals/quail.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "9e1fc3c8-8114-5d2e-916b-71ea66dc94d0",
+    "attempts": 3,
+    "notes": "One 8x10 quail split untouched from a 3x3 grid sheet (32x32), bottom-centre: gray body, brown wing, cream belly, black plume. Attempt 1 was near-black with a yellow belly; attempt 3 (a single 16x16) was 13x13 and oddly shaped."
+  },
+  "bg_dry_wash_alive": {
+    "status": "done",
+    "file": "public/assets/backdrops/dry_wash_alive.png",
+    "size": [
+      256,
+      144
+    ],
+    "imageId": "6a236ff6-92ad-5149-84aa-94ea6f19e20a",
+    "attempts": 1,
+    "notes": "Edit of the cropped barren. Tree in full leaf, green banks, thread of water far back, birds; culvert, boulders and trunk unchanged. Ground line at 88, plain earth below. [palette-snapped]"
+  },
+  "bg_mesa_alive": {
+    "status": "done",
+    "file": "public/assets/backdrops/mesa_alive.png",
+    "size": [
+      256,
+      144
+    ],
+    "imageId": "117c8d6c-27a9-5fe0-8fc8-7b040f0748e5",
+    "attempts": 2,
+    "notes": "Attempt 1 added a gray juniper and almost no green (52 px). Attempt 2 asked for bright green: leafy tree, flowering cactus, green scrub along the ground line and on the buttes, hawk. Buttes and cairn unchanged. [palette-snapped]"
+  },
+  "sand_broken": {
+    "status": "done",
+    "file": "public/assets/ground/sand_broken.png",
+    "size": [
+      40,
+      16
+    ],
+    "imageId": "57035c1f-f032-50d1-881a-432a58ff27a3",
+    "attempts": 1,
+    "notes": "Edit of the 40x32 intact. Four blocks with gaps to the bottom, surface on row 5 like the intact piece. [transparent top margin cropped to 40x16, palette-snapped]"
+  },
+  "salt_broken": {
+    "status": "done",
+    "file": "public/assets/ground/salt_broken.png",
+    "size": [
+      40,
+      16
+    ],
+    "imageId": "4055f278-65be-5215-81d0-b800b5ce313d",
+    "attempts": 1,
+    "notes": "Edit of the 40x32 intact. Four crust plates with gaps, sand layer kept under them, surface on row 5. [transparent top margin cropped to 40x16, palette-snapped]"
+  },
+  "ash_cracked": {
+    "status": "done",
+    "file": "public/assets/ground/ash_cracked.png",
+    "size": [
+      40,
+      16
+    ],
+    "imageId": "7bff5d71-a3fc-5424-a990-5b764d7e6a35",
+    "attempts": 1,
+    "notes": "Edit of the 40x32 intact. Two brown cracks and a sprout; top line and surface row unchanged. [transparent top margin cropped to 40x16, palette-snapped]"
+  },
+  "ash_broken": {
+    "status": "done",
+    "file": "public/assets/ground/ash_broken.png",
+    "size": [
+      40,
+      16
+    ],
+    "imageId": "497aa2b5-cfe2-58ca-9942-8cdf605cf3f1",
+    "attempts": 1,
+    "notes": "Edit of the 40x32 intact. Four heaps with gaps; heaps sit one row lower than the intact surface and lose the pale top line, which reads as broken. [transparent top margin cropped to 40x16, palette-snapped]"
+  },
+  "icon_site_gravel_pit": {
+    "status": "done",
+    "file": "public/assets/icons/site_gravel_pit.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "3e0b85f4-4f54-5db4-9177-65f2f9759cfc",
+    "attempts": 3,
+    "notes": "Edit of the rooftop badge. Transparent-background edits (1, 2) lost parts of the frame; attempt 3 was made on a white background and cut out with the rooftop badge's silhouette, so the frame matches its siblings exactly. [background outside the badge removed with the alpha of site_rooftop.png, palette-snapped]"
+  },
+  "icon_site_dry_wash": {
+    "status": "done",
+    "file": "public/assets/icons/site_dry_wash.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "cba417bf-802b-5d98-a5d2-24179496eca6",
+    "attempts": 3,
+    "notes": "Edit of the rooftop badge. Transparent-background edits (1, 2) lost parts of the frame; attempt 3 was made on a white background and cut out with the rooftop badge's silhouette, so the frame matches its siblings exactly. [background outside the badge removed with the alpha of site_rooftop.png, palette-snapped]"
+  },
+  "icon_site_salt_flat": {
+    "status": "done",
+    "file": "public/assets/icons/site_salt_flat.png",
+    "size": [
+      32,
+      32
+    ],
+    "imageId": "c958e2ed-d660-5098-9ee8-447987bbd939",
+    "attempts": 3,
+    "notes": "Edit of the rooftop badge. Transparent-background edits (1, 2) lost parts of the frame; attempt 3 was made on a white background and cut out with the rooftop badge's silhouette, so the frame matches its siblings exactly. [background outside the badge removed with the alpha of site_rooftop.png, palette-snapped]"
+  },
+  "music_dry_barren": {
+    "status": "done",
+    "file": "public/assets/audio/music_dry_barren.mp3",
+    "size": null,
+    "imageId": "6c5a31d8-68ea-4032-8bc2-ea1d18804e3a",
+    "attempts": 1,
+    "notes": "MP3 256 kbps 48 kHz stereo, track length 369.6 s (11.8 MB). Loop take 1 of original take 2 (60cb2fcf). Loop points: loop_start 83.685 s, loop_end 244.475 s (play to loop_end, jump back to loop_start; the 125 s after loop_end are never played). Made with bpm=70 and exclude='fade out, drum kit, synthesizer lead, vocals, piano'. Loop mean level -17.1 dB, 10 s windows within -20.0 to -15.6 dB (loop take 2 dipped to -23.7). The 2 s after loop_end match the 2 s after loop_start (spectrogram similarity 1.000, against about 0.88 for unrelated positions). Chosen by mechanical checks only; not auditioned by ear. Other takes are in art/attempts/audio/."
+  },
+  "music_dry_alive": {
+    "status": "done",
+    "file": "public/assets/audio/music_dry_alive.mp3",
+    "size": null,
+    "imageId": "71bf4dc0-e364-4307-9d49-cf63cb0e188b",
+    "attempts": 1,
+    "notes": "MP3 256 kbps 48 kHz stereo, track length 314.9 s (10.1 MB). Loop take 1 of original take 2 (ba8abed5). Loop points: loop_start 84.312 s, loop_end 236.021 s (play to loop_end, jump back to loop_start; the 79 s after loop_end are never played). Made with bpm=92 and exclude='fade out, electric guitar, drum kit, synthesizer, vocals'. Loop mean level -16.6 dB, 10 s windows within -18.3 to -15.9 dB (music_alive -15.9 dB, music_wild -16.3 dB). The 2 s after loop_end match the 2 s after loop_start (spectrogram similarity 0.998, against about 0.83 for unrelated positions). Chosen by mechanical checks only; not auditioned by ear. Other takes are in art/attempts/audio/."
+  },
+  "sand_cracked": {
+    "status": "done",
+    "file": "public/assets/ground/sand_cracked.png",
+    "size": [
+      40,
+      16
+    ],
+    "imageId": "888e0ddf-4ee5-5cdd-baf7-f8447a97f091",
+    "attempts": 2,
+    "notes": "Edit of the 40x32 intact. Attempt 1 sat one row low and lost the cream top edge. Attempt 2 (prompt pinned the top edge to its row, seed 11): surface on row 5, cream edge kept, two thin cracks and a sprout. [transparent top margin cropped to 40x16, palette-snapped]"
+  },
+  "salt_cracked": {
+    "status": "done",
+    "file": "public/assets/ground/salt_cracked.png",
+    "size": [
+      40,
+      16
+    ],
+    "imageId": "c3612660-69da-5f59-8b3b-bc4f24fe9371",
+    "attempts": 3,
+    "notes": "Edit of the 40x32 intact. Attempts 1 and 2 (transparent background) came back with the tan sand layer under the crust removed. Attempt 3 was made on a white background, which was then flood-removed: crust and sand layer complete, two gray cracks, a sprout, surface on row 5. [white background flood-removed from the top corners, transparent top margin cropped to 40x16, palette-snapped]"
+  },
+  "bg_salt_flat_alive": {
+    "status": "done",
+    "file": "public/assets/backdrops/salt_flat_alive.png",
+    "size": [
+      256,
+      144
+    ],
+    "imageId": "8c82fdea-5e1b-5589-b960-8f728ac1fd21",
+    "attempts": 3,
+    "notes": "Edit of the cropped barren. Attempt 1 stayed almost all white (252 green px). Attempt 2 was green but moved the ground line up one row. Attempt 3: salt-marsh meadow with red pickleweed, shallow lagoon under the mountains, a few wading birds; posts and mountains unchanged, earth starts on row 88. [palette-snapped]"
+  },
+  "animal_jackrabbits": {
+    "status": "done",
+    "file": "public/assets/animals/jackrabbits.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "1b1ea1ce-e3e4-5d91-9ccc-be0f59366879",
+    "attempts": 4,
+    "notes": "Attempts 1 and 2 came out yellow and orange whatever the prompt said. Attempt 3 passed only the gray, soil and cream colours as the palette: a pale gray hare sitting up with long black-tipped ears, 13x16, taller than the rabbit as a jackrabbit should be. Attempt 4 (2x2 sheet) gave 12x19 hares, too tall for the canvas."
+  },
+  "rock_intact": {
+    "status": "done",
+    "file": "public/assets/ground/rock_intact.png",
+    "size": [
+      40,
+      16
+    ],
+    "imageId": "0af1d5f4-a962-578f-bae2-586dc7145249",
+    "attempts": 6,
+    "notes": "Edit of pavement_intact on a 40x32 canvas, then one more edit. Attempt 1 had hot orange bands, 3 kept a yellow top line, 4 sat a row low, 5 was a plain tan slab that read as sand, and 2 (tan sandstone with strata and two vertical joints) read as fence boards in the scene. Attempt 6 is an edit of attempt 2 that removes the joints: one unbroken slab of tan sandstone with long brown strata lines and a dark base, surface on row 5. [transparent top margin cropped to 40x16, palette-snapped]"
+  },
+  "animal_hawkMoths": {
+    "status": "weak",
+    "file": "public/assets/animals/hawk_moths.png",
+    "size": [
+      16,
+      16
+    ],
+    "imageId": "f1f0f5fd-e51c-5233-9eae-8e8a8b32548b",
+    "attempts": 5,
+    "notes": "One of nine from a 3x3 sheet (attempt 3), placed centred on 16x16: 10x10, gray swept wings, a rust hind wing and a cream belly. In scale beside the moth and the bee, but it reads as a small dart-shaped bird as much as a moth. Attempt 1 (8 px) was a shapeless dark blob, 2 was 14 px and bird-like, 4 came out as upright sitting creatures, 5 (wings spread) was a spiky tangle."
+  },
+  "rock_cracked": {
+    "status": "done",
+    "file": "public/assets/ground/rock_cracked.png",
+    "size": [
+      40,
+      16
+    ],
+    "imageId": "70a5d1bc-d90a-5de5-9abf-c268fdac26d5",
+    "attempts": 2,
+    "notes": "Edit of the 40x32 intact. Attempt 1 was made from the rejected jointed slab. Attempt 2, from the accepted slab: two jagged cracks and a sprout, strata and surface row unchanged. [transparent top margin cropped to 40x16, palette-snapped]"
+  },
+  "rock_broken": {
+    "status": "done",
+    "file": "public/assets/ground/rock_broken.png",
+    "size": [
+      40,
+      16
+    ],
+    "imageId": "bb83e3e7-2dae-547f-8e6b-2ba1771b7787",
+    "attempts": 2,
+    "notes": "Edit of the 40x32 intact. Attempt 1 was made from the rejected jointed slab and read as a palisade. Attempt 2, from the accepted slab: four rounded boulders of layered stone with gaps to the bottom; their domed tops rise 1 px above the intact surface, with a few chips on top. [transparent top margin cropped to 40x16, palette-snapped]"
+  }
+}

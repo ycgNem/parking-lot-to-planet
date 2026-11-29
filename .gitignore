@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.local
+.vite/
+coverage/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.claude/settings.local.json

@@ -1,0 +1,478 @@
+{
+ "animal_sparrows__1": {
+  "job": "3044b08f-a67a-426b-85d8-ef9d7c38a2a8",
+  "image": "f4804598-3441-5f1f-a717-40ace507b4a0"
+ },
+ "icon_role_pollinator__1": {
+  "job": "4c1299b1-0f3c-4556-9b32-40111afaecb2",
+  "image": "8ecb162b-0ce8-5b0f-be16-9354b66db51f"
+ },
+ "roof_intact__1": {
+  "job": "3facb330-8e00-4a21-8343-860cc3216a00",
+  "image": "5ef9ab92-59f5-5754-a44c-81027048e8b3"
+ },
+ "roof_intact__2": {
+  "job": "32da4e60-acf7-423b-8bfe-badc1da72068",
+  "image": "159d5a33-caac-510b-9b6e-605a5f3e2a8d"
+ },
+ "roof_intact__3": {
+  "job": "57e7bea4-0e63-441d-a508-4314fb4e67bf",
+  "image": "82efe9f4-7978-5f10-9759-f1b76ca41e65"
+ },
+ "animal_sparrows__2": {
+  "job": "1961ab7b-7f6a-4536-af70-5d60ca6fede6",
+  "image": "5cab15ce-267f-5b3c-aa30-ca8b3767978b"
+ },
+ "icon_role_pollinator__2": {
+  "job": "860da0f0-2f0e-40d7-bf90-37458fc4e134",
+  "image": "021c0c84-a892-50d2-9e9d-4d330abd5526"
+ },
+ "bg_rooftop_barren__1": {
+  "job": "33d8c16a-b6e7-471d-a00d-f1dcd06403b7",
+  "image": "ecd4eee0-b4b6-5886-989d-921563602574"
+ },
+ "bg_brownfield_barren__1": {
+  "job": "90634ffa-f6a4-4e33-962b-77932d596d64",
+  "image": "35df4c93-380e-5074-8ba6-34891c16dc3c"
+ },
+ "bg_rail_yard_barren__1": {
+  "job": "f6517092-8024-43ea-9ca3-8ab6309b8415",
+  "image": "e57b3fd0-cea9-515f-a511-2acc95bd16b0"
+ },
+ "slab_intact__1": {
+  "job": "25f67e7e-2f5a-43da-93d8-4eecf718eb43",
+  "image": "8d437bf6-583f-5901-9bc2-f6d8cbbeb757"
+ },
+ "track_intact__1": {
+  "job": "857a5267-e47c-4710-acac-b9cad780e33d",
+  "image": "a5e6a3be-e9aa-5a2c-aea2-4314049a6fac"
+ },
+ "bg_brownfield_barren__2": {
+  "job": "532850cb-bed5-4bb0-b6a5-0cbfb373e2c2",
+  "image": "2abe89ec-5798-5a66-acd8-96c85128e0a6"
+ },
+ "bg_rail_yard_barren__2": {
+  "job": "621cd462-6cfd-4d9b-a450-4dacaa2c4304",
+  "image": "1fb7be86-b96f-5cae-bdfd-3888840972d2"
+ },
+ "animal_sparrows__3": {
+  "job": "93f9fb46-dcae-46c6-9eba-9c12d9349170",
+  "image": "a27ac439-8866-5555-bf86-5aa91d06a1b8"
+ },
+ "icon_role_pollinator__3": {
+  "job": "e7355af7-e39d-4131-8ded-25d6671ea57e",
+  "image": "1c1fddf6-1814-5420-884d-10fea8be422a"
+ },
+ "animal_bees__1": {
+  "job": "9304bf44-f56e-494a-aca1-59757c25a9b8",
+  "image": "fcbc0b1b-84ce-51b3-9f8a-14325e83a862"
+ },
+ "bg_rooftop_barren__2": {
+  "job": "e797cca0-5754-4dd1-a189-a4cddf27e1e9",
+  "image": "eb645357-a8fd-51bb-89cd-eb595b1ab1b3"
+ },
+ "bg_rooftop_alive__1": {
+  "job": "9c65784e-0e55-46ff-b223-be2877739f8f",
+  "image": "d4abb04b-169f-5ef3-9417-96fec3c3cb92"
+ },
+ "bg_brownfield_alive__1": {
+  "job": "3e357dbd-2262-4bd9-9d47-634517d7fbf5",
+  "image": "66ba84e7-02cf-588f-92c5-5d286b1513ca"
+ },
+ "bg_rail_yard_alive__1": {
+  "job": "73c2348b-5a77-4632-9d7c-70f099e1b584",
+  "image": "4a9456c6-b973-5914-ba1c-88c6476f9ff8"
+ },
+ "roof_cracked__1": {
+  "job": "57803131-5f8d-4228-b66b-974f3fcaf08b",
+  "image": "196efb06-01e3-5ae6-bd7d-1dbb88a7726b"
+ },
+ "slab_intact__2": {
+  "job": "771d189c-0e7c-43f9-aee3-0c594d5ba453",
+  "image": "b2b8e701-d15d-5461-9a2d-26309e50f133"
+ },
+ "track_intact__2": {
+  "job": "f0c143d5-6950-49b0-a90d-ee443e6e2bda",
+  "image": "e1d13a03-173d-5280-8111-2b6d05dd60cd"
+ },
+ "animal_bees__2": {
+  "job": "b473ea95-aff7-4168-90d1-d9f7d4a9b050",
+  "image": "bab03835-5ea0-513a-a937-477a7d3b8f1b"
+ },
+ "animal_moths__1": {
+  "job": "73d5c66d-ec83-4d40-82e4-382b5e7f2651",
+  "image": "9246e26c-8351-5d97-abbe-b4edd4089094"
+ },
+ "animal_woodlice__1": {
+  "job": "4571b68f-7c51-472d-b348-9be35ad279d4",
+  "image": "78ff39c7-f307-5382-ae1d-592f9739529a"
+ },
+ "animal_beetles__1": {
+  "job": "fac62449-0ee2-44cd-a6bf-2e381c71b7bf",
+  "image": "291a7a42-1f24-5a1f-8dd5-a3ef67d83d1e"
+ },
+ "animal_snails__1": {
+  "job": "c4a11988-c0a8-45ed-a20c-50ef4569d9ee",
+  "image": "fa415198-2f84-5ba5-b64d-ed6ba084e03d"
+ },
+ "animal_frogs__1": {
+  "job": "db85edfc-8564-4333-8341-fdecb147d842",
+  "image": "3b32d670-3bc3-5459-bcad-253109f66579"
+ },
+ "animal_sparrows__4": {
+  "job": "ffc67942-984a-4bea-8685-a0c97287ff82",
+  "image": "1fa4d77a-3a42-5f4e-8424-187daeb152c9"
+ },
+ "animal_squirrels__1": {
+  "job": "f2bd5b0b-fadc-4bb9-82cb-c167922be91e",
+  "image": "343f9add-fe63-55b7-8483-ef4d6f170fbf"
+ },
+ "animal_rabbits__1": {
+  "job": "911c2014-f7b8-4274-b58c-5dc755b3b3bf",
+  "image": "d34c3670-f989-5ccc-ae20-5cc1b58ef409"
+ },
+ "animal_geese__1": {
+  "job": "017d02d2-9e55-42ac-a1c6-b2c3019227a6",
+  "image": "c2b3ef4f-ec3b-5373-921b-38a3501ae558"
+ },
+ "animal_swallows__1": {
+  "job": "c8af39bd-bdf1-4cd7-b136-08031ab8d078",
+  "image": "3e4af3d5-7086-5157-8f49-43f68e3f4b0e"
+ },
+ "animal_bats__1": {
+  "job": "f9645aaf-e5d1-456c-b233-f4fa78e71016",
+  "image": "7fa2cebd-1abb-56e1-b11f-cc5f588f67eb"
+ },
+ "animal_fox__1": {
+  "job": "fa59241a-1027-444c-86ff-2a7dd24614a2",
+  "image": "4d24a398-586d-542b-a134-72ba08cd52c7"
+ },
+ "animal_owl__1": {
+  "job": "8d9b4e73-f7f6-462a-a587-9548cc77039c",
+  "image": "2c3bb17d-9258-550f-884e-d7b11c14574e"
+ },
+ "animal_heron__1": {
+  "job": "bd1b5b70-4a74-4a21-943d-dcfd723e022e",
+  "image": "ebdf5671-6477-5dcd-b32c-a5c34cb78aa3"
+ },
+ "roof_cracked__2": {
+  "job": "9a404603-8ef0-45f1-9e68-0561782cbf1e",
+  "image": "68c088fe-71ed-5ad0-ace3-b689e77d2c17"
+ },
+ "roof_broken__2": {
+  "job": "f11c80a9-3667-4875-9772-5c3a7e938697",
+  "image": "9e9d8f71-e07f-5ad2-80d8-e84037da396e"
+ },
+ "slab_cracked__1": {
+  "job": "3c0da713-f36c-4102-be7e-38e2f41727f9",
+  "image": "f2642518-0fbb-50aa-ae05-7ded5cc1e001"
+ },
+ "slab_broken__1": {
+  "job": "ad4724b5-5c5e-485e-ac93-2692e7303def",
+  "image": "cf74c343-842e-566a-8247-750123aaeee9"
+ },
+ "track_cracked__1": {
+  "job": "121a3fac-022e-45bf-9876-0a5effbe64d6",
+  "image": "fd861c4f-18b4-586f-b0e7-69752096019b"
+ },
+ "track_broken__1": {
+  "job": "90a88bf7-eadb-4a56-a076-c09b85242ffc",
+  "image": "d45d3676-8667-597f-86c1-0fb2aea2aa28"
+ },
+ "animal_moths__2": {
+  "job": "b29ef959-dc9b-4368-a378-95969732795b",
+  "image": "f7365724-5df3-50b2-8798-b14deb6f7b41"
+ },
+ "animal_squirrels__2": {
+  "job": "0a0044cd-19cb-4df7-a61e-9c99350fa8af",
+  "image": "f871ab5a-c10b-59ef-b261-bdad6f45e8af"
+ },
+ "animal_rabbits__2": {
+  "job": "9a5249aa-e841-4c8b-bfba-0374e2649f63",
+  "image": "bf8cb877-fd9a-5ed8-95e1-9212cf5a306b"
+ },
+ "animal_geese__2": {
+  "job": "4240d154-ced4-4682-bf3a-a98b2c3ef71a",
+  "image": "7f8c7eab-134b-5330-9812-a95b269f5f0e"
+ },
+ "animal_owl__2": {
+  "job": "0274d833-2fc8-4f47-825d-db824817b398",
+  "image": "54ccb4be-1d06-501a-b142-aa604e3a8b44"
+ },
+ "animal_heron__2": {
+  "job": "58c943ae-9bc6-4335-9bcb-4b4826a9432d",
+  "image": "f221f671-8a52-5e14-8907-220b127b868f"
+ },
+ "animal_bees__3": {
+  "job": "e60faafa-fcdc-44c3-b0c3-1e031db452cd",
+  "image": "a5e66218-e615-58ab-9fa5-43343b606256"
+ },
+ "animal_woodlice__2": {
+  "job": "c18e7d1a-f636-4826-8951-4e4218a56673",
+  "image": "df87464d-0cb5-51eb-aa52-2b4f7f7b699a"
+ },
+ "animal_snails__2": {
+  "job": "0a1c7635-1066-4d7b-ac00-b9fbc9908b5f",
+  "image": "b38015cd-cf52-55fd-98fe-ec3b43e7c20f"
+ },
+ "bg_rail_yard_alive__2": {
+  "job": "6d5f14e3-e624-4a4f-b749-6fa9b0724514",
+  "image": "e580e423-e2d9-5002-9767-e53950800ee6"
+ },
+ "bg_rooftop_alive__2": {
+  "job": "f129f272-a6eb-4a43-aaad-11b09c73f56d",
+  "image": "873b9222-6353-5976-b7f4-c9e3141cf56b"
+ },
+ "roof_cracked__3": {
+  "job": "968b1064-ae39-4f38-a70e-8ee64a2aab00",
+  "image": "658013a2-696e-59bc-9a4c-1827e4129de0"
+ },
+ "roof_broken__3": {
+  "job": "8539d76c-e6e6-4224-a73b-164dac0ccf55",
+  "image": "c7acb16c-09f8-5b66-817b-685fd1cbe1ca"
+ },
+ "slab_broken__2": {
+  "job": "2f0e9955-3573-495f-9d13-79237306ee66",
+  "image": "22532278-cf6f-525a-a989-f6ff322e9810"
+ },
+ "animal_squirrels__3": {
+  "job": "2dcbb552-7570-443e-b105-acf565386f7a",
+  "image": "015dc31b-28ec-5bef-aca0-04e06379a072"
+ },
+ "animal_rabbits__3": {
+  "job": "111439bc-7edf-4240-ad42-735b1ba0f631",
+  "image": "915c32fe-0ed3-52eb-ab1a-297734e6e9c5"
+ },
+ "animal_heron__3": {
+  "job": "f6b0468d-5805-42bd-92f6-00148060aced",
+  "image": "ace384ff-7181-57a7-9e45-5abc50c09e48"
+ },
+ "org_lichen__1": {
+  "job": "7c76b7c0-f344-48d9-bb7e-5b502cbef6ca",
+  "image": "875a812e-1517-51d7-995c-012fac338d1d"
+ },
+ "org_shrub__1": {
+  "job": "e291ef95-e7ab-48ba-91f0-17e5156402a1",
+  "image": "7e46873b-f2d4-563a-adbe-8916ba229480"
+ },
+ "org_fern__1": {
+  "job": "8c78421e-1b93-4d36-89d4-fc6ae24bc39b",
+  "image": "db5e06d4-abec-5248-9018-368bcf957747"
+ },
+ "org_sedge__1": {
+  "job": "8cacb454-5e08-4a3e-aea3-c1864a2dd447",
+  "image": "2ea81b45-fe06-58fc-b658-9500ff6c6c73"
+ },
+ "under_toxin__1": {
+  "job": "cd229b4b-0965-475a-b1d7-e809b9f21208",
+  "image": "b5acc344-6497-5894-b17d-cbb69e16d9f2"
+ },
+ "arrival_migration__1": {
+  "job": "db35e1c4-e3d9-410a-93cd-c04f9922a316",
+  "image": "d9cc3d92-5ca2-5f35-b0bb-d0798109f2e4"
+ },
+ "arrival_nesting__1": {
+  "job": "2b8c8a37-d97a-409b-9816-0f9c449fe86d",
+  "image": "e0b18486-ba2f-55ae-81b3-40f5de6f2b63"
+ },
+ "icon_org_lichen__1": {
+  "job": "08764b2a-a5d9-4259-be77-db2c551cda00",
+  "image": "1f02d9ba-fb93-5128-8bc1-69f49a8e5618"
+ },
+ "icon_org_shrubs__1": {
+  "job": "b89994a1-650c-4446-a35a-992f07898d25",
+  "image": "d4c07344-0fde-51ff-9f96-47a6ffc44038"
+ },
+ "icon_org_ferns__1": {
+  "job": "86066c51-3456-4df7-acaa-04264ee5af0f",
+  "image": "a975c723-b6a2-585a-9459-c3a819ee0cd6"
+ },
+ "icon_org_sedges__1": {
+  "job": "18ef1711-9d75-43f9-ad98-4d18c4a89911",
+  "image": "315194cf-efc2-5dff-a1c6-0c3215ca6ed6"
+ },
+ "icon_role_detritivore__1": {
+  "job": "db90ed2f-d005-4cfd-ab38-54dc98f20fea",
+  "image": "47f3aee3-51e4-5f4f-a582-e7581b717928"
+ },
+ "icon_role_seed_disperser__1": {
+  "job": "743a4d1b-28ee-4c3f-bde1-7914895aa3ab",
+  "image": "a4c1b8f0-508f-5fb7-bf38-84c75856be12"
+ },
+ "icon_role_grazer__1": {
+  "job": "e702f9f8-98c3-46a2-9a81-15d601782fd8",
+  "image": "41a6deb9-609d-5ae7-b4cf-66654be30572"
+ },
+ "icon_role_insectivore__1": {
+  "job": "de7317c1-9731-4052-910a-8cdf5e90b0d1",
+  "image": "3fef0536-76a9-5560-b75c-760e47c489c2"
+ },
+ "icon_role_apex__1": {
+  "job": "84137f5e-b118-4fb0-addc-d5e2b155679a",
+  "image": "7b187496-e2ef-5309-8c0e-8533636ac170"
+ },
+ "icon_site_parking_lot__1": {
+  "job": "be905ca0-0296-49fa-95d9-d690fc3883fd",
+  "image": "8028f578-f840-51aa-9e02-b83353647553"
+ },
+ "icon_site_canal__1": {
+  "job": "a1b3d867-867a-4c53-95f3-f57a79e1f8e2",
+  "image": "0b357d79-db62-517d-92ae-7da05acc4f0c"
+ },
+ "icon_site_rooftop__1": {
+  "job": "e36558ad-c28e-423c-ac59-b262b3978c89",
+  "image": "b6cbc52a-b8e5-5e9a-a208-c79ec5bf1600"
+ },
+ "icon_site_brownfield__1": {
+  "job": "9858ad3d-2c92-4889-937d-91bf54053bcc",
+  "image": "aace9842-849c-53f1-8694-84a0c6549331"
+ },
+ "icon_site_rail_yard__1": {
+  "job": "2a3a9448-eac3-4bdb-b7a6-409058636e52",
+  "image": "d32fdcab-d357-543f-818c-accb328ef058"
+ },
+ "icon_medal__1": {
+  "job": "b7f7c6d8-06d2-497a-88c5-e617d41bb0b2",
+  "image": "338e9425-69c2-53b2-a28b-45d48e4c6ee5"
+ },
+ "icon_seed_packet__1": {
+  "job": "8874314e-e2c1-4330-aebd-fd1c9bd2419a",
+  "image": "ff7312d6-cecc-53eb-baa1-f4e563eb3c07"
+ },
+ "roof_cracked__4": {
+  "job": "faaa66c9-7a20-4a8c-955f-871aa02bbb28",
+  "image": "d69843e3-1f64-55e1-8ec6-67d5c56e0b73"
+ },
+ "roof_broken__4": {
+  "job": "da8576df-7b30-4811-b2ea-0c2801e88714",
+  "image": "930951e1-38c7-5d5a-83d8-59a960eb2311"
+ },
+ "icon_role_detritivore__2": {
+  "job": "cef70e40-d2f3-4e8e-b1bc-ac19b20ed1f4",
+  "image": "b7db98e5-6a89-5a62-91a4-47a38dddbcc9"
+ },
+ "icon_role_insectivore__2": {
+  "job": "e2b39757-717d-4f17-85da-acd76101a71c",
+  "image": "3947af06-eb58-50ab-bd2f-17f2e6978404"
+ },
+ "icon_site_parking_lot__2": {
+  "job": "5a621f74-9f3f-4984-8756-5a1dfd0e9add",
+  "image": "b2c2794f-6e36-5eda-b2b4-e7a74c95a21e"
+ },
+ "icon_site_canal__2": {
+  "job": "eda40565-933f-4d67-9bf2-e36294bc4c67",
+  "image": "162b5b26-3148-52e2-86b0-12b8d12f0a3b"
+ },
+ "icon_site_rooftop__2": {
+  "job": "3cdf51ff-d3e5-41a5-bf8f-0f85c4f039a8",
+  "image": "5047a7ab-f76b-54ae-bf3c-2218f1380bce"
+ },
+ "icon_site_brownfield__2": {
+  "job": "652d1714-e4c4-479a-ac6b-ce5c8e2123b5",
+  "image": "df8fb651-8f3e-5fc1-9f19-80c75c741953"
+ },
+ "icon_site_rail_yard__2": {
+  "job": "daac3e91-9abc-4879-8feb-5d9f0c7a4e09",
+  "image": "e513f175-a77d-5667-8cba-55cc5f947020"
+ },
+ "arrival_migration__2": {
+  "job": "7b297ee4-cc32-40ba-9103-c863f9b8bb42",
+  "image": "f2a447f2-aea4-57db-a83f-3035eceff6af"
+ },
+ "org_sedge__2": {
+  "job": "cc727a85-bcbe-4147-af8a-a4044795367c",
+  "image": "ed32a168-6422-59f3-a378-97daf040e88a"
+ },
+ "icon_medal_locked__1": {
+  "job": "0696fb6e-6f17-4a09-8234-e86ada0007c8",
+  "image": "e0655e7d-42f1-56cb-90db-8fd13b83222f"
+ },
+ "roof_cracked__5": {
+  "job": "2597dd94-bc3f-4ee6-8610-7ba65720b238",
+  "image": "0b22468f-2687-5cf6-8b96-150b517ce7da"
+ },
+ "roof_broken__5": {
+  "job": "4fbd5f66-d92f-48ea-8204-ae6466b7b145",
+  "image": "10664d5f-3f37-558e-8977-aca88d41d704"
+ },
+ "icon_role_insectivore__3": {
+  "job": "1b74e65e-9998-4644-9d52-717b97ff6456",
+  "image": "903f7929-71e3-5433-9a79-815a0e182e66"
+ },
+ "icon_site_frame__1": {
+  "job": "46d3f5e6-ac86-4788-9663-b84c8a714830",
+  "image": "0e632377-256a-580b-b1db-b96e2e0979d3"
+ },
+ "icon_site_parking_lot__3": {
+  "job": "c4387323-afab-47a3-9bac-c8e13650e493",
+  "image": "00ae8d64-9232-5462-84ce-e91abd07ead1"
+ },
+ "arrival_migration__3": {
+  "job": "64bf13b8-5be3-4194-af3b-eed6f184ecc1",
+  "image": "d618758a-c4a2-5787-ab25-d8fdad95ad52"
+ },
+ "org_sedge__3": {
+  "job": "9be4a9ca-7d40-4a67-8828-41367064a509",
+  "image": "1c2abf71-e968-55fa-b0af-7c10df74d76e"
+ },
+ "icon_site_parking_lot__4": {
+  "job": "ecc35457-2956-44d6-b126-9ab7fa93394a",
+  "image": "fb2293a9-16f3-5257-9d9a-d95fcd4d8a4f"
+ },
+ "icon_site_canal__3": {
+  "job": "8316e6ee-d9b4-4537-bb7f-27a43674296b",
+  "image": "306f61b4-d3d5-5ed1-9f90-59ace1f28eb7"
+ },
+ "icon_site_rooftop__3": {
+  "job": "699dee0f-23d6-428e-ac9a-f1335e986a5e",
+  "image": "0decd467-6669-5401-b57f-fb707ea74116"
+ },
+ "icon_site_brownfield__3": {
+  "job": "7db201e7-9d3a-4eea-b5c2-ae72cf4ebf9c",
+  "image": "c82f6414-a670-5b48-9659-b704c95e332b"
+ },
+ "icon_site_rail_yard__3": {
+  "job": "8fc5efdd-9ec5-4678-8705-0ca2772e42a3",
+  "image": "a05083b3-38a7-53ac-85ce-6f5edfe7cb03"
+ },
+ "icon_site_canal__4": {
+  "job": "d9ad3218-bb03-4e0a-92ad-4a8bd7ac26b1",
+  "image": "4078d1b9-1b7a-5667-9407-e2941fc11dd9"
+ },
+ "icon_site_brownfield__4": {
+  "job": "4448ec10-45a8-4b32-8785-3422ecff8861",
+  "image": "374c8fa1-33af-597d-b084-ebfa0e8ee9e7"
+ },
+ "icon_site_rail_yard__4": {
+  "job": "c86790f8-f9e3-4d07-8021-2399c1f98c24",
+  "image": "c5906f6f-689e-546d-a9bd-558b07f6c8f8"
+ },
+ "icon_site_rail_yard__5": {
+  "job": "46219aed-b9b1-4089-8074-fbd192b2421d",
+  "image": "987dfd3f-372a-53f5-9395-b5b0a60eb464"
+ },
+ "animal_squirrels__4": {
+  "job": "142564c3-9636-4922-a6a3-ac2d75a2c344",
+  "image": "c2ad750f-6634-5d9d-8494-3f78a2a24f26"
+ },
+ "animal_rabbits__4": {
+  "job": "c12b3670-56d9-47b2-b7ce-06457d607015",
+  "image": "90cfc803-ccec-516e-a8d8-5724191bf2ff"
+ },
+ "icon_site_rail_yard__6": {
+  "job": "b310641b-8621-4c26-b570-860016148b61",
+  "image": "7a560815-49af-5462-b5ab-9b8fae10f0f1"
+ },
+ "animal_squirrels__5": {
+  "job": "125078fb-f901-4153-bc5b-4754f5cd58be",
+  "image": "5fc725b7-08eb-5024-8e46-82c69c101b60"
+ },
+ "icon_site_rail_yard__7": {
+  "job": "0a0a6ff8-442c-4ec0-94ae-5c906ccabf1a",
+  "image": "cbe947a1-8433-5209-9dfe-2d5bfc5e87b1"
+ },
+ "icon_site_rail_yard__8": {
+  "job": "9ab653fd-ce5a-4c25-89c3-8edad5bd6d43",
+  "image": "c25a029f-d91b-501b-b950-8a73c44637cb"
+ }
+}
